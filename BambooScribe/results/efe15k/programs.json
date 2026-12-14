@@ -1,0 +1,382 @@
+{
+  "candidates": 1647,
+  "primitives": [
+    "mix_cos",
+    "mix_overlap",
+    "mix_shared",
+    "mix_common_peak",
+    "mix_min_peak",
+    "mix_max_peak",
+    "mix_peak_gap",
+    "mix_affinity",
+    "mix_agreement",
+    "mix_sharp",
+    "gray_cos",
+    "gray_overlap",
+    "gray_shared",
+    "gray_common_peak",
+    "gray_min_peak",
+    "gray_max_peak",
+    "gray_peak_gap",
+    "gray_affinity",
+    "gray_agreement",
+    "gray_sharp",
+    "ink_cos",
+    "ink_overlap",
+    "ink_shared",
+    "ink_common_peak",
+    "ink_min_peak",
+    "ink_max_peak",
+    "ink_peak_gap",
+    "ink_affinity",
+    "ink_agreement",
+    "ink_sharp",
+    "local_cos",
+    "local_overlap",
+    "local_shared",
+    "local_common_peak",
+    "local_min_peak",
+    "local_max_peak",
+    "local_peak_gap",
+    "local_affinity",
+    "local_agreement",
+    "local_sharp",
+    "texture_cos",
+    "texture_overlap",
+    "texture_shared",
+    "texture_common_peak",
+    "texture_min_peak",
+    "texture_max_peak",
+    "texture_peak_gap",
+    "texture_affinity",
+    "texture_agreement",
+    "texture_sharp",
+    "hog_cosine",
+    "hog_orientation_hellinger",
+    "hog_block_hellinger_mean",
+    "hog_block_hellinger_q75",
+    "hog_block_chi2_mean",
+    "hog_block_intersection_loss",
+    "hog_center_hellinger",
+    "hog_outer_hellinger",
+    "lbp_fine_hellinger_mean",
+    "lbp_fine_hellinger_q75",
+    "lbp_fine_chi2_mean",
+    "lbp_fine_intersection_loss",
+    "lbp_coarse_hellinger_mean",
+    "lbp_coarse_hellinger_q75",
+    "lbp_coarse_chi2_mean",
+    "lbp_coarse_intersection_loss",
+    "ink_fraction_abs",
+    "skeleton_length_rel",
+    "endpoint_rate_abs",
+    "junction_rate_abs",
+    "component_count_rel",
+    "largest_component_abs",
+    "width_mean_rel",
+    "width_mean_min",
+    "width_mean_max",
+    "width_q10_rel",
+    "width_median_rel",
+    "width_q90_rel",
+    "width_iqr_rel",
+    "width_quantiles_rel_mean",
+    "contour_direction_hellinger",
+    "contour_direction_chi2",
+    "contour_turn_hellinger",
+    "contour_turn_chi2",
+    "pixel_o_avg6",
+    "pixel_o_cls6",
+    "pixel_o_std6",
+    "pixel_o_avg3",
+    "pixel_o_cls9",
+    "pixel_o_std3",
+    "pixel_o_avg9",
+    "pixel_i_hinge",
+    "pixel_b_avg6",
+    "pixel_b_avg9"
+  ],
+  "path": [
+    {
+      "added": "mul(mix_max_peak,mix_affinity)",
+      "gain": 0.05714582895720493,
+      "seed_gains": [
+        0.05715048746063874,
+        0.056976956314319836,
+        0.05751670222897086
+      ]
+    },
+    {
+      "added": "gap(mix_min_peak,mix_agreement)",
+      "gain": 0.014884693998966195,
+      "seed_gains": [
+        0.014972215970501685,
+        0.014490920255152062,
+        0.015613230249883866
+      ]
+    },
+    {
+      "added": "sq(mix_overlap)",
+      "gain": 0.012100529758089668,
+      "seed_gains": [
+        0.012222283579148268,
+        0.01192226715841049,
+        0.012309336904052207
+      ]
+    },
+    {
+      "added": "rel(mix_cos,mix_shared)",
+      "gain": 0.005458349994201105,
+      "seed_gains": [
+        0.005758324208293887,
+        0.005578848706854092,
+        0.005236651365658942
+      ]
+    },
+    {
+      "added": "sqrt(gray_overlap)",
+      "gain": 0.002932855059871532,
+      "seed_gains": [
+        0.0026638273127901663,
+        0.003265282026186994,
+        0.003102811427844881
+      ]
+    },
+    {
+      "added": "gap(mix_shared,ink_peak_gap)",
+      "gain": 0.0018716180700247874,
+      "seed_gains": [
+        0.0013627700889536577,
+        0.00215427871520641,
+        0.002551766660316977
+      ]
+    },
+    {
+      "added": "rel(mix_overlap,texture_max_peak)",
+      "gain": 0.0020944004093203378,
+      "seed_gains": [
+        0.0021086775193848006,
+        0.0020744210221921348,
+        0.002117039389388426
+      ]
+    },
+    {
+      "added": "rel(mix_overlap,pixel_o_avg3)",
+      "gain": 0.0013739626230834473,
+      "seed_gains": [
+        0.0012934686831633615,
+        0.0013038533543363586,
+        0.001697168622464256
+      ]
+    },
+    {
+      "added": "gap(mix_cos,ink_shared)",
+      "gain": 0.001388257886873558,
+      "seed_gains": [
+        0.001284126318675877,
+        0.0014600672535232107,
+        0.0015093911404796682
+      ]
+    },
+    {
+      "added": "rel(mix_max_peak,endpoint_rate_abs)",
+      "gain": 0.0011315494329516525,
+      "seed_gains": [
+        0.001346254060633069,
+        0.0010320626127485635,
+        0.0011363517308682072
+      ]
+    },
+    {
+      "added": "mul(mix_max_peak,endpoint_rate_abs)",
+      "gain": 0.0015406074831694962,
+      "seed_gains": [
+        0.0019538792211137163,
+        0.0011046021094265992,
+        0.0019249981672444906
+      ]
+    },
+    {
+      "added": "gap(mix_cos,gray_min_peak)",
+      "gain": 0.0010674294733298182,
+      "seed_gains": [
+        0.0010585230942186637,
+        0.0008572672406959221,
+        0.001556440667254536
+      ]
+    },
+    {
+      "added": "rel(mix_shared,hog_cosine)",
+      "gain": 0.0013460007749431717,
+      "seed_gains": [
+        0.0015940906026149862,
+        0.001864093729199406,
+        0.000937308593775667
+      ]
+    },
+    {
+      "added": "mul(mix_cos,hog_block_hellinger_q75)",
+      "gain": 0.0009493195561591282,
+      "seed_gains": [
+        0.0013031704558094147,
+        0.0011407434981418293,
+        0.0006563994509589247
+      ]
+    }
+  ],
+  "plan": {
+    "control": [
+      "mix_cos",
+      "mix_overlap"
+    ],
+    "manual": [
+      "mix_cos",
+      "mix_overlap",
+      "mix_min_peak",
+      "mix_max_peak"
+    ],
+    "primitive8": [
+      "mix_cos",
+      "mix_overlap",
+      "mix_max_peak",
+      "gray_agreement",
+      "gray_min_peak",
+      "mix_affinity",
+      "mix_common_peak",
+      "gray_overlap"
+    ],
+    "auto4": [
+      "mix_cos",
+      "mix_overlap",
+      "mul(mix_max_peak,mix_affinity)",
+      "gap(mix_min_peak,mix_agreement)"
+    ],
+    "auto8": [
+      "mix_cos",
+      "mix_overlap",
+      "mul(mix_max_peak,mix_affinity)",
+      "gap(mix_min_peak,mix_agreement)",
+      "sq(mix_overlap)",
+      "rel(mix_cos,mix_shared)",
+      "sqrt(gray_overlap)",
+      "gap(mix_shared,ink_peak_gap)"
+    ],
+    "auto16": [
+      "mix_cos",
+      "mix_overlap",
+      "mul(mix_max_peak,mix_affinity)",
+      "gap(mix_min_peak,mix_agreement)",
+      "sq(mix_overlap)",
+      "rel(mix_cos,mix_shared)",
+      "sqrt(gray_overlap)",
+      "gap(mix_shared,ink_peak_gap)",
+      "rel(mix_overlap,texture_max_peak)",
+      "rel(mix_overlap,pixel_o_avg3)",
+      "gap(mix_cos,ink_shared)",
+      "rel(mix_max_peak,endpoint_rate_abs)",
+      "mul(mix_max_peak,endpoint_rate_abs)",
+      "gap(mix_cos,gray_min_peak)",
+      "rel(mix_shared,hog_cosine)",
+      "mul(mix_cos,hog_block_hellinger_q75)"
+    ],
+    "all94": [
+      "mix_cos",
+      "mix_overlap",
+      "mix_shared",
+      "mix_common_peak",
+      "mix_min_peak",
+      "mix_max_peak",
+      "mix_peak_gap",
+      "mix_affinity",
+      "mix_agreement",
+      "mix_sharp",
+      "gray_cos",
+      "gray_overlap",
+      "gray_shared",
+      "gray_common_peak",
+      "gray_min_peak",
+      "gray_max_peak",
+      "gray_peak_gap",
+      "gray_affinity",
+      "gray_agreement",
+      "gray_sharp",
+      "ink_cos",
+      "ink_overlap",
+      "ink_shared",
+      "ink_common_peak",
+      "ink_min_peak",
+      "ink_max_peak",
+      "ink_peak_gap",
+      "ink_affinity",
+      "ink_agreement",
+      "ink_sharp",
+      "local_cos",
+      "local_overlap",
+      "local_shared",
+      "local_common_peak",
+      "local_min_peak",
+      "local_max_peak",
+      "local_peak_gap",
+      "local_affinity",
+      "local_agreement",
+      "local_sharp",
+      "texture_cos",
+      "texture_overlap",
+      "texture_shared",
+      "texture_common_peak",
+      "texture_min_peak",
+      "texture_max_peak",
+      "texture_peak_gap",
+      "texture_affinity",
+      "texture_agreement",
+      "texture_sharp",
+      "hog_cosine",
+      "hog_orientation_hellinger",
+      "hog_block_hellinger_mean",
+      "hog_block_hellinger_q75",
+      "hog_block_chi2_mean",
+      "hog_block_intersection_loss",
+      "hog_center_hellinger",
+      "hog_outer_hellinger",
+      "lbp_fine_hellinger_mean",
+      "lbp_fine_hellinger_q75",
+      "lbp_fine_chi2_mean",
+      "lbp_fine_intersection_loss",
+      "lbp_coarse_hellinger_mean",
+      "lbp_coarse_hellinger_q75",
+      "lbp_coarse_chi2_mean",
+      "lbp_coarse_intersection_loss",
+      "ink_fraction_abs",
+      "skeleton_length_rel",
+      "endpoint_rate_abs",
+      "junction_rate_abs",
+      "component_count_rel",
+      "largest_component_abs",
+      "width_mean_rel",
+      "width_mean_min",
+      "width_mean_max",
+      "width_q10_rel",
+      "width_median_rel",
+      "width_q90_rel",
+      "width_iqr_rel",
+      "width_quantiles_rel_mean",
+      "contour_direction_hellinger",
+      "contour_direction_chi2",
+      "contour_turn_hellinger",
+      "contour_turn_chi2",
+      "pixel_o_avg6",
+      "pixel_o_cls6",
+      "pixel_o_std6",
+      "pixel_o_avg3",
+      "pixel_o_cls9",
+      "pixel_o_std3",
+      "pixel_o_avg9",
+      "pixel_i_hinge",
+      "pixel_b_avg6",
+      "pixel_b_avg9"
+    ],
+    "background": [
+      "pixel_background"
+    ]
+  }
+}

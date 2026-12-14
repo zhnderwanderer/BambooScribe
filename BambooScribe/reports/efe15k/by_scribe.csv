@@ -1,0 +1,210 @@
+name,scribe,positive_pairs,recall
+all94_lr,Bao Xun,118,1.0
+all94_lr,Bie Gua,15,1.0
+all94_lr,Cheng Wu,118,0.9915254237288136
+all94_lr,Chu Ju,119,0.9915966386554622
+all94_lr,Feng Xu Zhi Ming,119,0.9327731092436975
+all94_lr,Guan Zhong,119,0.9411764705882353
+all94_lr,Huang Men,118,0.7429378531073446
+all94_lr,Liang Chen,119,1.0
+all94_lr,Ming Xun,118,0.96045197740113
+all94_lr,Shi Fa,119,0.7086834733893558
+all94_lr,Yin Zhi,118,0.5254237288135594
+auto16_lr,Bao Xun,118,1.0
+auto16_lr,Bie Gua,15,1.0
+auto16_lr,Cheng Wu,118,0.9971751412429378
+auto16_lr,Chu Ju,119,0.9943977591036415
+auto16_lr,Feng Xu Zhi Ming,119,0.9411764705882353
+auto16_lr,Guan Zhong,119,0.9551820728291317
+auto16_lr,Huang Men,118,0.7457627118644068
+auto16_lr,Liang Chen,119,1.0
+auto16_lr,Ming Xun,118,0.9830508474576272
+auto16_lr,Shi Fa,119,0.7226890756302521
+auto16_lr,Yin Zhi,118,0.4858757062146893
+auto16_svm,Bao Xun,118,1.0
+auto16_svm,Bie Gua,15,1.0
+auto16_svm,Cheng Wu,118,0.9915254237288136
+auto16_svm,Chu Ju,119,0.9915966386554622
+auto16_svm,Feng Xu Zhi Ming,119,0.938375350140056
+auto16_svm,Guan Zhong,119,0.9327731092436975
+auto16_svm,Huang Men,118,0.6638418079096046
+auto16_svm,Liang Chen,119,1.0
+auto16_svm,Ming Xun,118,0.9774011299435028
+auto16_svm,Shi Fa,119,0.6218487394957983
+auto16_svm,Yin Zhi,118,0.3700564971751412
+auto4_lr,Bao Xun,118,1.0
+auto4_lr,Bie Gua,15,1.0
+auto4_lr,Cheng Wu,118,0.9830508474576272
+auto4_lr,Chu Ju,119,0.9943977591036415
+auto4_lr,Feng Xu Zhi Ming,119,0.927170868347339
+auto4_lr,Guan Zhong,119,0.9523809523809523
+auto4_lr,Huang Men,118,0.7288135593220338
+auto4_lr,Liang Chen,119,1.0
+auto4_lr,Ming Xun,118,0.9830508474576272
+auto4_lr,Shi Fa,119,0.7507002801120448
+auto4_lr,Yin Zhi,118,0.5225988700564972
+auto4_svm,Bao Xun,118,1.0
+auto4_svm,Bie Gua,15,1.0
+auto4_svm,Cheng Wu,118,0.9858757062146892
+auto4_svm,Chu Ju,119,0.9943977591036415
+auto4_svm,Feng Xu Zhi Ming,119,0.9299719887955182
+auto4_svm,Guan Zhong,119,0.938375350140056
+auto4_svm,Huang Men,118,0.6186440677966102
+auto4_svm,Liang Chen,119,1.0
+auto4_svm,Ming Xun,118,0.9858757062146892
+auto4_svm,Shi Fa,119,0.6442577030812325
+auto4_svm,Yin Zhi,118,0.4152542372881356
+auto8_lr,Bao Xun,118,1.0
+auto8_lr,Bie Gua,15,1.0
+auto8_lr,Cheng Wu,118,1.0
+auto8_lr,Chu Ju,119,0.9915966386554622
+auto8_lr,Feng Xu Zhi Ming,119,0.9523809523809523
+auto8_lr,Guan Zhong,119,0.9551820728291317
+auto8_lr,Huang Men,118,0.731638418079096
+auto8_lr,Liang Chen,119,1.0
+auto8_lr,Ming Xun,118,0.9858757062146892
+auto8_lr,Shi Fa,119,0.7170868347338936
+auto8_lr,Yin Zhi,118,0.4887005649717514
+auto8_svm,Bao Xun,118,1.0
+auto8_svm,Bie Gua,15,1.0
+auto8_svm,Cheng Wu,118,0.9943502824858758
+auto8_svm,Chu Ju,119,1.0
+auto8_svm,Feng Xu Zhi Ming,119,0.957983193277311
+auto8_svm,Guan Zhong,119,0.9523809523809523
+auto8_svm,Huang Men,118,0.711864406779661
+auto8_svm,Liang Chen,119,1.0
+auto8_svm,Ming Xun,118,0.9830508474576272
+auto8_svm,Shi Fa,119,0.7002801120448179
+auto8_svm,Yin Zhi,118,0.5141242937853108
+background_lr,Bao Xun,118,0.6779661016949152
+background_lr,Bie Gua,15,0.8666666666666667
+background_lr,Cheng Wu,118,0.9067796610169492
+background_lr,Chu Ju,119,0.7142857142857143
+background_lr,Feng Xu Zhi Ming,119,0.6470588235294118
+background_lr,Guan Zhong,119,0.5042016806722689
+background_lr,Huang Men,118,0.3813559322033898
+background_lr,Liang Chen,119,0.6218487394957983
+background_lr,Ming Xun,118,0.4745762711864407
+background_lr,Shi Fa,119,0.7142857142857143
+background_lr,Yin Zhi,118,0.3220338983050847
+control_lr,Bao Xun,118,1.0
+control_lr,Bie Gua,15,1.0
+control_lr,Cheng Wu,118,0.9971751412429378
+control_lr,Chu Ju,119,0.9943977591036415
+control_lr,Feng Xu Zhi Ming,119,0.9523809523809523
+control_lr,Guan Zhong,119,0.9327731092436975
+control_lr,Huang Men,118,0.4406779661016949
+control_lr,Liang Chen,119,1.0
+control_lr,Ming Xun,118,0.9717514124293786
+control_lr,Shi Fa,119,0.6330532212885154
+control_lr,Yin Zhi,118,0.3898305084745763
+control_svm,Bao Xun,118,1.0
+control_svm,Bie Gua,15,1.0
+control_svm,Cheng Wu,118,0.9971751412429378
+control_svm,Chu Ju,119,1.0
+control_svm,Feng Xu Zhi Ming,119,0.957983193277311
+control_svm,Guan Zhong,119,0.9411764705882353
+control_svm,Huang Men,118,0.423728813559322
+control_svm,Liang Chen,119,1.0
+control_svm,Ming Xun,118,0.9858757062146892
+control_svm,Shi Fa,119,0.6190476190476191
+control_svm,Yin Zhi,118,0.3700564971751412
+manual_lr,Bao Xun,118,1.0
+manual_lr,Bie Gua,15,1.0
+manual_lr,Cheng Wu,118,0.9943502824858758
+manual_lr,Chu Ju,119,0.988795518207283
+manual_lr,Feng Xu Zhi Ming,119,0.9411764705882353
+manual_lr,Guan Zhong,119,0.9467787114845938
+manual_lr,Huang Men,118,0.6101694915254238
+manual_lr,Liang Chen,119,1.0
+manual_lr,Ming Xun,118,0.9519774011299436
+manual_lr,Shi Fa,119,0.6638655462184874
+manual_lr,Yin Zhi,118,0.4463276836158192
+manual_svm,Bao Xun,118,1.0
+manual_svm,Bie Gua,15,1.0
+manual_svm,Cheng Wu,118,0.9971751412429378
+manual_svm,Chu Ju,119,1.0
+manual_svm,Feng Xu Zhi Ming,119,0.938375350140056
+manual_svm,Guan Zhong,119,0.9439775910364145
+manual_svm,Huang Men,118,0.672316384180791
+manual_svm,Liang Chen,119,1.0
+manual_svm,Ming Xun,118,0.9858757062146892
+manual_svm,Shi Fa,119,0.6946778711484594
+manual_svm,Yin Zhi,118,0.4717514124293785
+primitive8_lr,Bao Xun,118,1.0
+primitive8_lr,Bie Gua,15,1.0
+primitive8_lr,Cheng Wu,118,1.0
+primitive8_lr,Chu Ju,119,0.9915966386554622
+primitive8_lr,Feng Xu Zhi Ming,119,0.957983193277311
+primitive8_lr,Guan Zhong,119,0.969187675070028
+primitive8_lr,Huang Men,118,0.7401129943502824
+primitive8_lr,Liang Chen,119,1.0
+primitive8_lr,Ming Xun,118,0.980225988700565
+primitive8_lr,Shi Fa,119,0.7142857142857143
+primitive8_lr,Yin Zhi,118,0.5254237288135594
+primitive8_svm,Bao Xun,118,1.0
+primitive8_svm,Bie Gua,15,1.0
+primitive8_svm,Cheng Wu,118,0.9971751412429378
+primitive8_svm,Chu Ju,119,0.9943977591036415
+primitive8_svm,Feng Xu Zhi Ming,119,0.9495798319327731
+primitive8_svm,Guan Zhong,119,0.9635854341736695
+primitive8_svm,Huang Men,118,0.7457627118644068
+primitive8_svm,Liang Chen,119,1.0
+primitive8_svm,Ming Xun,118,0.9830508474576272
+primitive8_svm,Shi Fa,119,0.7507002801120448
+primitive8_svm,Yin Zhi,118,0.5225988700564972
+published_svm,Bao Xun,118,1.0
+published_svm,Bie Gua,15,1.0
+published_svm,Cheng Wu,118,0.9943502824858758
+published_svm,Chu Ju,119,0.9971988795518207
+published_svm,Feng Xu Zhi Ming,119,0.938375350140056
+published_svm,Guan Zhong,119,0.9187675070028011
+published_svm,Huang Men,118,0.3757062146892655
+published_svm,Liang Chen,119,1.0
+published_svm,Ming Xun,118,0.980225988700565
+published_svm,Shi Fa,119,0.5686274509803921
+published_svm,Yin Zhi,118,0.3135593220338983
+classic_efe,Bao Xun,118,0.8728813559322034
+classic_efe,Bie Gua,15,0.9555555555555556
+classic_efe,Cheng Wu,118,0.9378531073446328
+classic_efe,Chu Ju,119,0.9327731092436975
+classic_efe,Feng Xu Zhi Ming,119,0.8487394957983193
+classic_efe,Guan Zhong,119,0.834733893557423
+classic_efe,Huang Men,118,0.6242937853107344
+classic_efe,Liang Chen,119,0.9047619047619048
+classic_efe,Ming Xun,118,0.827683615819209
+classic_efe,Shi Fa,119,0.5574229691876751
+classic_efe,Yin Zhi,118,0.6299435028248588
+classic_raw,Bao Xun,118,0.8531073446327684
+classic_raw,Bie Gua,15,0.8888888888888888
+classic_raw,Cheng Wu,118,0.9152542372881356
+classic_raw,Chu Ju,119,0.8907563025210085
+classic_raw,Feng Xu Zhi Ming,119,0.8263305322128851
+classic_raw,Guan Zhong,119,0.8123249299719888
+classic_raw,Huang Men,118,0.5988700564971752
+classic_raw,Liang Chen,119,0.8823529411764706
+classic_raw,Ming Xun,118,0.8220338983050848
+classic_raw,Shi Fa,119,0.5574229691876751
+classic_raw,Yin Zhi,118,0.615819209039548
+fusion_efe,Bao Xun,118,0.8502824858757062
+fusion_efe,Bie Gua,15,0.9333333333333333
+fusion_efe,Cheng Wu,118,0.923728813559322
+fusion_efe,Chu Ju,119,0.8627450980392157
+fusion_efe,Feng Xu Zhi Ming,119,0.7338935574229691
+fusion_efe,Guan Zhong,119,0.7170868347338936
+fusion_efe,Huang Men,118,0.5112994350282486
+fusion_efe,Liang Chen,119,0.9299719887955182
+fusion_efe,Ming Xun,118,0.7796610169491526
+fusion_efe,Shi Fa,119,0.5098039215686274
+fusion_efe,Yin Zhi,118,0.4858757062146893
+fusion_raw,Bao Xun,118,0.9067796610169492
+fusion_raw,Bie Gua,15,0.9333333333333333
+fusion_raw,Cheng Wu,118,0.9689265536723164
+fusion_raw,Chu Ju,119,0.9243697478991597
+fusion_raw,Feng Xu Zhi Ming,119,0.8235294117647058
+fusion_raw,Guan Zhong,119,0.7955182072829131
+fusion_raw,Huang Men,118,0.6073446327683616
+fusion_raw,Liang Chen,119,0.9607843137254902
+fusion_raw,Ming Xun,118,0.8361581920903954
+fusion_raw,Shi Fa,119,0.5966386554621849
+fusion_raw,Yin Zhi,118,0.5677966101694916

@@ -1,0 +1,162 @@
+{
+  "rule": "mean validation BA, then AUC. All arms reported.",
+  "winner": "auto16_svm",
+  "auc_leader": "auto16_lr",
+  "val": {
+    "auto16_svm": {
+      "accuracy": 0.9002777777777777,
+      "auc": 0.9471055555555555
+    },
+    "auto8_svm": {
+      "accuracy": 0.898888888888889,
+      "auc": 0.9501203703703704
+    },
+    "auto16_lr": {
+      "accuracy": 0.8986111111111111,
+      "auc": 0.9633546296296297
+    },
+    "auto8_lr": {
+      "accuracy": 0.8972222222222221,
+      "auc": 0.9621333333333334
+    },
+    "all94_lr": {
+      "accuracy": 0.8966666666666666,
+      "auc": 0.9619
+    },
+    "auto4_lr": {
+      "accuracy": 0.8966666666666666,
+      "auc": 0.9601768518518519
+    },
+    "auto4_svm": {
+      "accuracy": 0.8952777777777778,
+      "auc": 0.9491981481481481
+    },
+    "manual_svm": {
+      "accuracy": 0.893611111111111,
+      "auc": 0.9450796296296295
+    },
+    "primitive8_lr": {
+      "accuracy": 0.8933333333333334,
+      "auc": 0.9585416666666666
+    },
+    "primitive8_svm": {
+      "accuracy": 0.8925000000000001,
+      "auc": 0.9483388888888888
+    },
+    "manual_lr": {
+      "accuracy": 0.8913888888888888,
+      "auc": 0.9544009259259258
+    },
+    "control_svm": {
+      "accuracy": 0.8686111111111111,
+      "auc": 0.928475
+    },
+    "control_lr": {
+      "accuracy": 0.8666666666666666,
+      "auc": 0.9408638888888889
+    },
+    "background_lr": {
+      "accuracy": 0.5933333333333334,
+      "auc": 0.6174777777777778
+    }
+  },
+  "thresholds": {
+    "control_lr_42": -0.32370981071560867,
+    "control_lr_123": -0.03661343000012168,
+    "control_lr_2026": -0.014057200851481932,
+    "manual_lr_42": 0.18401535483420195,
+    "manual_lr_123": -0.4086672710661763,
+    "manual_lr_2026": -0.08291551312296878,
+    "primitive8_lr_42": -0.21563586245375643,
+    "primitive8_lr_123": -0.7310392833952795,
+    "primitive8_lr_2026": -0.5340457802011804,
+    "auto4_lr_42": -0.3404168127532516,
+    "auto4_lr_123": -0.6526572758043714,
+    "auto4_lr_2026": -0.38862187038953905,
+    "auto8_lr_42": -0.4908641272323718,
+    "auto8_lr_123": -0.3358846280150426,
+    "auto8_lr_2026": -0.5088658416708436,
+    "auto16_lr_42": -0.022048114712907352,
+    "auto16_lr_123": -0.8528727815126986,
+    "auto16_lr_2026": -0.27206617155808377,
+    "all94_lr_42": -0.17853420907958586,
+    "all94_lr_123": -0.5732273298805816,
+    "all94_lr_2026": -0.36659603304483884,
+    "background_lr_42": 0.2605313790727471,
+    "background_lr_123": 0.23109063678004058,
+    "background_lr_2026": 0.2569896290278741,
+    "control_svm_42": -0.3200742144800024,
+    "control_svm_123": -0.049463675712368954,
+    "control_svm_2026": -0.17573972817436018,
+    "manual_svm_42": -0.36837852008367805,
+    "manual_svm_123": -0.13627066315639183,
+    "manual_svm_2026": -0.1739383983882009,
+    "primitive8_svm_42": -0.03166134449308742,
+    "primitive8_svm_123": -0.5758763495099661,
+    "primitive8_svm_2026": -0.6925316574286471,
+    "auto4_svm_42": -0.017050757016984677,
+    "auto4_svm_123": -0.1148455124417827,
+    "auto4_svm_2026": 0.015163512733706808,
+    "auto8_svm_42": -0.12197599985631491,
+    "auto8_svm_123": -0.41736722023610096,
+    "auto8_svm_2026": -0.48673155012158276,
+    "auto16_svm_42": 0.006639189071365029,
+    "auto16_svm_123": -0.0018212758098854198,
+    "auto16_svm_2026": 0.13258212159251725
+  },
+  "models": {
+    "control_lr_42.joblib": "e7302d27b9df08ecfabcb3a550a291a0c4301dda9e73b8ae734af4c0dcd889bf",
+    "control_lr_123.joblib": "e7553709db43929ad524743781dc579461a77148de8d6142b49d976c64e5ff6b",
+    "control_lr_2026.joblib": "4b32985a6da6f6fdcfd02ffd1e43ce0e7701b4680c4bea72bfeb3ff471a1565e",
+    "manual_lr_42.joblib": "7a215275a9fd938676560ec2dadc2b6a5c84db5ea48ec833db77b056654b23b0",
+    "manual_lr_123.joblib": "cc1729c14cc93f5cbcdd4ec49d1346c5a1d761a5a89a2ada0cb2d8ae84926954",
+    "manual_lr_2026.joblib": "b01d4937d3fc2b7904fb23073a99504a58908381628eadf2540ac35b2032a06f",
+    "primitive8_lr_42.joblib": "976eb910ac2c65d403bc33feecf7654ad9110519b87f29c533fa05e23c3dece3",
+    "primitive8_lr_123.joblib": "004e1c6a15329b334fd7a55baaa458d538b2f8304a94ab2c3d77a6fe3f6b4b47",
+    "primitive8_lr_2026.joblib": "b7290459e2dc017761cfc3b04469296776c0fe045607adbcd48110fef3e2ed5a",
+    "auto4_lr_42.joblib": "e309b5c0642ea88a34d20b85523eafc35782ad66fe0aaa9e37855845b103fdf1",
+    "auto4_lr_123.joblib": "1a678ff0a1ced30d88066795eda30879b1c85d558f897dee304c980c1b7919d3",
+    "auto4_lr_2026.joblib": "367dfbb20217ca1722a13458842463db0dbf3b0b1667fdaf95edc82c18ab2ae2",
+    "auto8_lr_42.joblib": "842e36339e487d893f244cd611d09385510c976b254754c5c8e14aaa9c4176c3",
+    "auto8_lr_123.joblib": "a22cbae1e009be888bcdc8a95b278b002c8013b06a25912b704bc1ba122427ca",
+    "auto8_lr_2026.joblib": "c512838f38492cfdeced9648c5caf040b367f8576e98bddda6fe2ff7d48c95bd",
+    "auto16_lr_42.joblib": "6e46f0e133545a0e83b30b5079f5405b1b462e60d1fdd1f2b9b82ee4c42aa50e",
+    "auto16_lr_123.joblib": "f280b29ae32455811b6468239a9c36ac9ee1f497d8de7175cd3002ea35e01907",
+    "auto16_lr_2026.joblib": "e165a334a1c8c07e1a4dc42660981cbd4f3bd8d6d7b7c0f655c820af4e6511a5",
+    "all94_lr_42.joblib": "3eb27a58d7e13b6f43650f72ca3b0a0482ef6080611a721d58dcf6ddd2f38db5",
+    "all94_lr_123.joblib": "efb068728df1243150acc615ea6cfa33a64fbbb5304c84e38aae11d8405c7ad4",
+    "all94_lr_2026.joblib": "9debf0394d607b62f1bf609972cb1c8bd49d83e34d3c806e192b1b6a57e8c8b6",
+    "background_lr_42.joblib": "a45d44fe4999a4b2d5809ef086f2139407652144c150062eed78c25294dce9a7",
+    "background_lr_123.joblib": "c622ff3bb651f0ae82aad4dc70c9a01474cb63ba208d999e0770a9607816c702",
+    "background_lr_2026.joblib": "f0badb7bd039aea40a4b8fc12d14d470817a2054786be264b67e3fe8876f83d0",
+    "control_svm_42.joblib": "3513f387be163fa1534cee42293a23195755b885617aeed5cd103ee5f94a9f3f",
+    "control_svm_123.joblib": "a2d5290e16bce370dbf6b67d861ffa900a1679e59a479cc884a9ae0c20d20d50",
+    "control_svm_2026.joblib": "63433357d9ec8e12b47b722fbfe799c467d852c7f04c33878f19b5b3785bb965",
+    "manual_svm_42.joblib": "73e9e1a18baf2f007ce62c01e220bf066621709ac6d51d93c599aa88561383f5",
+    "manual_svm_123.joblib": "3557c0ba6a0f1b8d4467a7cb48a04ab530da14bbf144e852df43006150dfabf7",
+    "manual_svm_2026.joblib": "2b16d7cecda011776ce771310807ee397998bb45dfe231519cf4a4d0697275a8",
+    "primitive8_svm_42.joblib": "9dfa0e26a9870f3548315ea02183cad10e29c79460cb05f025f904aab41c9ade",
+    "primitive8_svm_123.joblib": "91515d9273d8e96ca58450f2295693a40ab146b5b00d7a2509542b5e0113fa1c",
+    "primitive8_svm_2026.joblib": "d7280df21d447cbc513caa210ef638d568d987f5e465cc04ab3123c0a3cf5838",
+    "auto4_svm_42.joblib": "1827a1821137d691113b1ba03844765f3ba960cccaf33b0bdb628afc77339be5",
+    "auto4_svm_123.joblib": "30ecdf80c616b550b39a8ae243d62da1e58962cd7c3640d7929f46b923a69efe",
+    "auto4_svm_2026.joblib": "52694c8428820adc51c4f1819e70ada665e8f2559240617f229e0a28425812d8",
+    "auto8_svm_42.joblib": "a8d506fa9c390760e18ea485099c1f74aea3d2e0f1c2581134d29ac540472899",
+    "auto8_svm_123.joblib": "7b9500ff88cc1efb8a527fbb096d88f251a6245689d2075eebfd81647cec5a92",
+    "auto8_svm_2026.joblib": "82f279e361a22574dc6aa7f27b0533c91f0f50afe50bbcb5760ada749f09f614",
+    "auto16_svm_42.joblib": "4d09b0afc3f55d8d996835835a27a338fbdf07effb5fee7b5ccc3be827cd3876",
+    "auto16_svm_123.joblib": "5827118408746979380b8f33ee9c7696bd6539cae8ba3994d75521bddbf03ef3",
+    "auto16_svm_2026.joblib": "dcdedf4ac1788220e6a0a588ffe56406558c4d16359a4e7e0f1ab23adaac5361"
+  },
+  "files": {
+    "results/efe15k/search_val.json": "e54e7540079487c689dab6c878550fb86becdb28468064388ea4b9baf321fdf9",
+    "results/efe15k/programs.json": "8da71d84c703c803bf9f23726e37f7674d780c1383543cfa74d56a13f2789c98",
+    "gpu4060/checksums.json": "b2c0d57f7a59abc1cf7dedba69c65021be4b0f87d76a14353d2df897742ef243",
+    "artifacts/efe15k/classic.npz": "54579a6b7904de580063adbb5ac0a7d27537e958694e01d63459b8850f48cb2b",
+    "bambooscribe/efe15k_bank.py": "5c1f21a7e650512e0eae51ec3f3c8c9946984752e4336873f09f2d10f0e81d3b",
+    "bambooscribe/efe15k_features.py": "8eef8d29b004df4661e600ff848bd54874c7ce211f93284ea7470ea74d313956",
+    "bambooscribe/efe15k_legacy.py": "409562ed14c51ab012b292ac6a8e14c0bc1937a96b05642d1bcbe17f07d2fc91",
+    "bambooscribe/efe15k_search.py": "762b3805011566c07bb2848e551d737c2b377bcf07425585df575348b8b830c5",
+    "bambooscribe/efe15k_test.py": "f9db5cead16b66d17b5c025793007ddc223191ed2c689b038fef4a825ef5ff04"
+  }
+}

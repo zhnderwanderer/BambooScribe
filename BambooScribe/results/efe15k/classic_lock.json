@@ -1,0 +1,42 @@
+{
+  "rule": "mean validation BA, then AUC. All arms reported.",
+  "winner": "classic_efe",
+  "auc_leader": "classic_efe",
+  "val": {
+    "classic_efe": {
+      "accuracy": 0.7247222222222223,
+      "auc": 0.7902138888888889
+    },
+    "classic_raw": {
+      "accuracy": 0.7197222222222223,
+      "auc": 0.7877166666666667
+    }
+  },
+  "thresholds": {
+    "classic_efe_42": -0.03804252652569473,
+    "classic_efe_123": -0.23115719470242874,
+    "classic_efe_2026": -0.13676206561568272,
+    "classic_raw_42": -0.0620242987070565,
+    "classic_raw_123": -0.24965319295473087,
+    "classic_raw_2026": 0.014788031749645214
+  },
+  "models": {
+    "classic_efe_42.joblib": "d432bd51a18175ff714dba056928893ddae958a2fed7b57734ca6ee1398da7e4",
+    "classic_efe_123.joblib": "265d773518ebbab78575b206a3be242b71108a9fcc92c21b9bd56a037c455fa9",
+    "classic_efe_2026.joblib": "1098e2eea920ff203de64dbe734c0d31013e5b026f375efffcd768c0548dcf5c",
+    "classic_raw_42.joblib": "a020b4ed88672083fcf86d8e2e06e0dedca6ffbb0c0117492cb7b1a09a75c2c7",
+    "classic_raw_123.joblib": "72f2d0912f2df9d4e6e14bfd24989262d7a1e4468c60c60ff467cc06b1826318",
+    "classic_raw_2026.joblib": "c28a9e7027b3b9b15f382a046d55c8d48c88b333875f42d1dbffd308ba2318fe"
+  },
+  "files": {
+    "results/efe15k/classic_val.json": "81234c4c99030f61d07c6fc7f0f0a437778817d5b534c67a5f6b2794d61c8866",
+    "results/efe15k/classic_library.json": "587ff0884ae372b22d94796269d2452c2016efcff77f681b3ae7faa6c2a0aba2",
+    "gpu4060/checksums.json": "b2c0d57f7a59abc1cf7dedba69c65021be4b0f87d76a14353d2df897742ef243",
+    "artifacts/efe15k/classic.npz": "54579a6b7904de580063adbb5ac0a7d27537e958694e01d63459b8850f48cb2b",
+    "bambooscribe/efe15k_bank.py": "5c1f21a7e650512e0eae51ec3f3c8c9946984752e4336873f09f2d10f0e81d3b",
+    "bambooscribe/efe15k_features.py": "8eef8d29b004df4661e600ff848bd54874c7ce211f93284ea7470ea74d313956",
+    "bambooscribe/efe15k_legacy.py": "409562ed14c51ab012b292ac6a8e14c0bc1937a96b05642d1bcbe17f07d2fc91",
+    "bambooscribe/efe15k_search.py": "762b3805011566c07bb2848e551d737c2b377bcf07425585df575348b8b830c5",
+    "bambooscribe/efe15k_test.py": "f9db5cead16b66d17b5c025793007ddc223191ed2c689b038fef4a825ef5ff04"
+  }
+}

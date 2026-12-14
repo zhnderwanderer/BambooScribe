@@ -1,0 +1,43 @@
+{
+  "rule": "mean validation BA, then AUC. All arms reported.",
+  "winner": "fusion_efe",
+  "auc_leader": "fusion_efe",
+  "val": {
+    "fusion_efe": {
+      "accuracy": 0.788611111111111,
+      "auc": 0.865274074074074
+    },
+    "fusion_raw": {
+      "accuracy": 0.7875,
+      "auc": 0.8642638888888889
+    }
+  },
+  "thresholds": {
+    "fusion_efe_42": 0.253728922646242,
+    "fusion_efe_123": 0.0012259071951470912,
+    "fusion_efe_2026": 0.14190101027772015,
+    "fusion_raw_42": -0.026965151228741824,
+    "fusion_raw_123": 0.026056093556481696,
+    "fusion_raw_2026": -0.06021293803824784
+  },
+  "models": {
+    "fusion_efe_42.joblib": "bc83f22c87efae5faebc3b6b83f71caa58e7bba01c2ecd6c0fd690e2a698312a",
+    "fusion_efe_123.joblib": "b879a3f2340c3c68e670f660bd7e31f5cfa0ae95ca4137deace26a6509d326a1",
+    "fusion_efe_2026.joblib": "9098c3b85dd139e33eea78e78d22e644d6e8ff6cadfd5572430a276b986a6401",
+    "fusion_raw_42.joblib": "2a7f4038abba5e306fa84d1a6ceae63509ef0b79d40b1d88d599a54ad458bbd2",
+    "fusion_raw_123.joblib": "198a6e762096863234cb096718899598fd1b04639948dd37ad3e3809ca3b07c5",
+    "fusion_raw_2026.joblib": "fb0eb2c3187a55bef5d1c8a685428a77b69e87da29b8d2e407813015e5fdc11d"
+  },
+  "files": {
+    "results/efe15k/fusion_val.json": "40ecac8cce96ce9aaca8ebc4e9886ea4e776e67d04ec3f8982825ba29b52d126",
+    "results/efe15k/fusion_library.json": "2e0d68f72967fb8353dd2d20cfb5986cf86ce9aa8e31206345d100272a29434c",
+    "gpu4060/checksums.json": "b2c0d57f7a59abc1cf7dedba69c65021be4b0f87d76a14353d2df897742ef243",
+    "artifacts/efe15k/classic.npz": "54579a6b7904de580063adbb5ac0a7d27537e958694e01d63459b8850f48cb2b",
+    "bambooscribe/efe15k_bank.py": "5c1f21a7e650512e0eae51ec3f3c8c9946984752e4336873f09f2d10f0e81d3b",
+    "bambooscribe/efe15k_features.py": "8eef8d29b004df4661e600ff848bd54874c7ce211f93284ea7470ea74d313956",
+    "bambooscribe/efe15k_legacy.py": "409562ed14c51ab012b292ac6a8e14c0bc1937a96b05642d1bcbe17f07d2fc91",
+    "bambooscribe/efe15k_search.py": "762b3805011566c07bb2848e551d737c2b377bcf07425585df575348b8b830c5",
+    "bambooscribe/efe15k_test.py": "f9db5cead16b66d17b5c025793007ddc223191ed2c689b038fef4a825ef5ff04",
+    "artifacts/efe15k/dinov2.npz": "fe9fc1fce492231eba8f772d401e1dcda26ac04c112c697294a46c534dacd0a4"
+  }
+}

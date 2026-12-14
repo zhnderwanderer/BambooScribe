@@ -1,6 +1,16 @@
 # BambooScribe · 清华简单字书手验证
 
-输入两张单字裁图，模型预测它们是否归属同一书手。当前主模型将局部图像特征与训练集同手关系结合，用两个比较量训练 RBF-SVM。在同一批 2,400 个均衡测试对上，三个种子的平均准确率为 84.14%。[主模型报告](reports/style_search/report.md)和[图论与拓扑实验](reports/topology/report.md)记录了模型选择、消融与局限。
+输入两张单字裁图，模型预测它们是否归属同一书手。
+
+## 10 分钟汇报与 CHUBS 重建实验
+
+[汇报 PPT](reports/BambooID-10min.pptx) · [三人讲稿与答辩问答](reports/简验BambooID_10分钟答辩讲稿.docx) · [重建数据与标签依据](gpu4060/BUILD.md) · [Windows 运行指南](gpu4060/README.md)
+
+在 15,000 张字图的重建集上，验证集选出的 16 特征 SVM 在固定 2,400 对上的平均准确率为 88.51%，按论文图示重训的孪生网络为 80.96%。书手标签按篇目推定。详见[自动特征工程与复现步骤](reports/efe15k/README.md)、[回传结果与跨篇分析](reports/efe15k/returned/README.md)和[逐种子实验记录](results/efe15k)。
+
+## 早期实验与双特征模型
+
+下文使用 3,322 张历史字图，测试对与重建集不同。早期主模型将局部图像特征与训练集同手关系结合，用两个比较量训练 RBF-SVM。在同一批 2,400 个均衡测试对上，三个种子的平均准确率为 84.14%。[主模型报告](reports/style_search/report.md)和[图论与拓扑实验](reports/topology/report.md)记录了模型选择、消融与局限。
 
 [中文实验报告](reports/experiment_report.md) · [EFE 与重训孪生网络的同对比较](reports/efe/comparison.md) · [数据及标签审计](reports/data_audit.md) · [原论文评测协议](reports/protocol_review.md) · [答辩提纲](reports/defense_outline.md)
 
