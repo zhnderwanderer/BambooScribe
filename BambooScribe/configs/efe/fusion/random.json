@@ -1,0 +1,383 @@
+[
+  {
+    "id": "fusion-r01",
+    "program": [
+      "sq(width_mean_max)",
+      "gap(hog_block_intersection_loss,lbp_fine_intersection_loss)",
+      "rel(hog_orientation_hellinger,lbp_coarse_intersection_loss)",
+      "skeleton_length_rel",
+      "hog_block_chi2_mean"
+    ],
+    "parent": null,
+    "change": "seeded random draw",
+    "rationale": "Fixed random policy before inner scores."
+  },
+  {
+    "id": "fusion-r02",
+    "program": [
+      "sq(lbp_fine_intersection_loss)",
+      "mul(hog_block_hellinger_q75,hog_orientation_hellinger)",
+      "sq(contour_direction_hellinger)",
+      "contour_direction_hellinger",
+      "mean(largest_component_abs,lbp_fine_hellinger_q75)",
+      "ink_fraction_abs"
+    ],
+    "parent": null,
+    "change": "seeded random draw",
+    "rationale": "Fixed random policy before inner scores."
+  },
+  {
+    "id": "fusion-r03",
+    "program": [
+      "sq(width_quantiles_rel_mean)",
+      "lbp_coarse_hellinger_q75",
+      "hog_block_chi2_mean"
+    ],
+    "parent": null,
+    "change": "seeded random draw",
+    "rationale": "Fixed random policy before inner scores."
+  },
+  {
+    "id": "fusion-r04",
+    "program": [
+      "mean(lbp_coarse_chi2_mean,width_q10_rel)"
+    ],
+    "parent": null,
+    "change": "seeded random draw",
+    "rationale": "Fixed random policy before inner scores."
+  },
+  {
+    "id": "fusion-r05",
+    "program": [
+      "hog_block_chi2_mean",
+      "dinov2_cosine"
+    ],
+    "parent": null,
+    "change": "seeded random draw",
+    "rationale": "Fixed random policy before inner scores."
+  },
+  {
+    "id": "fusion-r06",
+    "program": [
+      "lbp_coarse_chi2_mean",
+      "width_median_rel",
+      "sq(dinov2_l2_rel)",
+      "hog_block_hellinger_mean",
+      "contour_direction_chi2"
+    ],
+    "parent": null,
+    "change": "seeded random draw",
+    "rationale": "Fixed random policy before inner scores."
+  },
+  {
+    "id": "fusion-r07",
+    "program": [
+      "sq(ink_fraction_abs)"
+    ],
+    "parent": null,
+    "change": "seeded random draw",
+    "rationale": "Fixed random policy before inner scores."
+  },
+  {
+    "id": "fusion-r08",
+    "program": [
+      "sqrt(width_mean_max)",
+      "gap(width_iqr_rel,width_median_rel)",
+      "mul(lbp_coarse_hellinger_q75,width_iqr_rel)"
+    ],
+    "parent": null,
+    "change": "seeded random draw",
+    "rationale": "Fixed random policy before inner scores."
+  },
+  {
+    "id": "fusion-r09",
+    "program": [
+      "lbp_fine_hellinger_q75",
+      "lbp_fine_hellinger_mean",
+      "gap(hog_cosine,lbp_coarse_chi2_mean)",
+      "width_iqr_rel",
+      "mean(hog_block_chi2_mean,hog_block_intersection_loss)",
+      "sqrt(skeleton_length_rel)",
+      "junction_rate_abs",
+      "width_median_rel"
+    ],
+    "parent": null,
+    "change": "seeded random draw",
+    "rationale": "Fixed random policy before inner scores."
+  },
+  {
+    "id": "fusion-r10",
+    "program": [
+      "endpoint_rate_abs",
+      "sq(junction_rate_abs)",
+      "width_mean_max",
+      "width_mean_min",
+      "skeleton_length_rel",
+      "mul(contour_direction_hellinger,skeleton_length_rel)",
+      "mul(contour_turn_chi2,dinov2_cosine)",
+      "hog_block_hellinger_mean"
+    ],
+    "parent": null,
+    "change": "seeded random draw",
+    "rationale": "Fixed random policy before inner scores."
+  },
+  {
+    "id": "fusion-r11",
+    "program": [
+      "width_median_rel",
+      "sqrt(hog_block_chi2_mean)",
+      "sq(width_iqr_rel)",
+      "width_mean_min"
+    ],
+    "parent": null,
+    "change": "seeded random draw",
+    "rationale": "Fixed random policy before inner scores."
+  },
+  {
+    "id": "fusion-r12",
+    "program": [
+      "mul(lbp_fine_intersection_loss,width_q10_rel)",
+      "lbp_fine_intersection_loss",
+      "mean(hog_cosine,width_mean_rel)",
+      "junction_rate_abs",
+      "lbp_fine_chi2_mean",
+      "lbp_fine_hellinger_q75",
+      "gap(hog_block_hellinger_q75,lbp_coarse_intersection_loss)"
+    ],
+    "parent": null,
+    "change": "seeded random draw",
+    "rationale": "Fixed random policy before inner scores."
+  },
+  {
+    "id": "fusion-r13",
+    "program": [
+      "rel(endpoint_rate_abs,width_median_rel)",
+      "dinov2_cosine",
+      "sqrt(contour_turn_chi2)",
+      "sqrt(lbp_coarse_hellinger_mean)",
+      "width_mean_min",
+      "sqrt(width_q90_rel)",
+      "endpoint_rate_abs"
+    ],
+    "parent": null,
+    "change": "seeded random draw",
+    "rationale": "Fixed random policy before inner scores."
+  },
+  {
+    "id": "fusion-r14",
+    "program": [
+      "lbp_coarse_chi2_mean",
+      "sq(junction_rate_abs)",
+      "gap(lbp_coarse_hellinger_q75,width_mean_min)",
+      "mul(contour_turn_chi2,lbp_coarse_intersection_loss)",
+      "hog_block_hellinger_mean",
+      "gap(lbp_coarse_hellinger_q75,width_mean_max)",
+      "mul(hog_block_hellinger_q75,hog_center_hellinger)",
+      "hog_block_intersection_loss"
+    ],
+    "parent": null,
+    "change": "seeded random draw",
+    "rationale": "Fixed random policy before inner scores."
+  },
+  {
+    "id": "fusion-r15",
+    "program": [
+      "mean(junction_rate_abs,width_quantiles_rel_mean)",
+      "width_quantiles_rel_mean",
+      "width_q10_rel",
+      "sq(lbp_fine_intersection_loss)",
+      "sq(hog_block_intersection_loss)",
+      "width_q90_rel",
+      "ink_fraction_abs",
+      "sqrt(hog_block_chi2_mean)"
+    ],
+    "parent": null,
+    "change": "seeded random draw",
+    "rationale": "Fixed random policy before inner scores."
+  },
+  {
+    "id": "fusion-r16",
+    "program": [
+      "gap(dinov2_l2_rel,width_mean_rel)",
+      "sqrt(hog_outer_hellinger)",
+      "gap(hog_cosine,lbp_coarse_hellinger_mean)"
+    ],
+    "parent": null,
+    "change": "seeded random draw",
+    "rationale": "Fixed random policy before inner scores."
+  },
+  {
+    "id": "fusion-r17",
+    "program": [
+      "rel(hog_block_chi2_mean,lbp_fine_intersection_loss)",
+      "lbp_coarse_hellinger_mean",
+      "hog_center_hellinger",
+      "hog_block_intersection_loss",
+      "mul(contour_turn_hellinger,hog_orientation_hellinger)",
+      "sq(width_iqr_rel)",
+      "rel(hog_block_hellinger_q75,lbp_coarse_chi2_mean)"
+    ],
+    "parent": null,
+    "change": "seeded random draw",
+    "rationale": "Fixed random policy before inner scores."
+  },
+  {
+    "id": "fusion-r18",
+    "program": [
+      "hog_orientation_hellinger"
+    ],
+    "parent": null,
+    "change": "seeded random draw",
+    "rationale": "Fixed random policy before inner scores."
+  },
+  {
+    "id": "fusion-r19",
+    "program": [
+      "component_count_rel",
+      "rel(endpoint_rate_abs,width_iqr_rel)",
+      "dinov2_l2_rel",
+      "junction_rate_abs",
+      "sqrt(junction_rate_abs)"
+    ],
+    "parent": null,
+    "change": "seeded random draw",
+    "rationale": "Fixed random policy before inner scores."
+  },
+  {
+    "id": "fusion-r20",
+    "program": [
+      "mul(contour_direction_chi2,contour_turn_hellinger)",
+      "hog_block_hellinger_q75",
+      "gap(dinov2_l2_rel,hog_block_hellinger_q75)",
+      "hog_cosine",
+      "mean(largest_component_abs,width_mean_rel)",
+      "hog_center_hellinger",
+      "width_median_rel"
+    ],
+    "parent": null,
+    "change": "seeded random draw",
+    "rationale": "Fixed random policy before inner scores."
+  },
+  {
+    "id": "fusion-r21",
+    "program": [
+      "dinov2_cosine",
+      "mean(dinov2_l2_rel,lbp_fine_hellinger_mean)",
+      "lbp_fine_hellinger_mean",
+      "sqrt(hog_cosine)",
+      "sqrt(dinov2_cosine)",
+      "sqrt(skeleton_length_rel)",
+      "lbp_fine_hellinger_q75",
+      "sqrt(width_mean_rel)"
+    ],
+    "parent": null,
+    "change": "seeded random draw",
+    "rationale": "Fixed random policy before inner scores."
+  },
+  {
+    "id": "fusion-r22",
+    "program": [
+      "width_iqr_rel",
+      "dinov2_cosine"
+    ],
+    "parent": null,
+    "change": "seeded random draw",
+    "rationale": "Fixed random policy before inner scores."
+  },
+  {
+    "id": "fusion-r23",
+    "program": [
+      "sqrt(dinov2_cosine)",
+      "width_quantiles_rel_mean",
+      "lbp_fine_hellinger_q75",
+      "sq(ink_fraction_abs)",
+      "mul(contour_direction_hellinger,hog_block_hellinger_mean)"
+    ],
+    "parent": null,
+    "change": "seeded random draw",
+    "rationale": "Fixed random policy before inner scores."
+  },
+  {
+    "id": "fusion-r24",
+    "program": [
+      "mean(lbp_fine_chi2_mean,width_iqr_rel)"
+    ],
+    "parent": null,
+    "change": "seeded random draw",
+    "rationale": "Fixed random policy before inner scores."
+  },
+  {
+    "id": "fusion-r25",
+    "program": [
+      "component_count_rel",
+      "sq(contour_turn_hellinger)",
+      "mean(hog_block_intersection_loss,lbp_fine_hellinger_mean)",
+      "lbp_fine_hellinger_mean",
+      "sqrt(hog_block_intersection_loss)",
+      "sqrt(width_mean_rel)"
+    ],
+    "parent": null,
+    "change": "seeded random draw",
+    "rationale": "Fixed random policy before inner scores."
+  },
+  {
+    "id": "fusion-r26",
+    "program": [
+      "lbp_coarse_chi2_mean",
+      "mul(ink_fraction_abs,lbp_fine_hellinger_mean)",
+      "width_q90_rel",
+      "width_mean_rel",
+      "width_quantiles_rel_mean"
+    ],
+    "parent": null,
+    "change": "seeded random draw",
+    "rationale": "Fixed random policy before inner scores."
+  },
+  {
+    "id": "fusion-r27",
+    "program": [
+      "lbp_coarse_chi2_mean",
+      "sqrt(lbp_coarse_chi2_mean)",
+      "rel(width_mean_max,width_quantiles_rel_mean)",
+      "mul(component_count_rel,contour_turn_hellinger)",
+      "rel(lbp_coarse_chi2_mean,lbp_fine_hellinger_mean)"
+    ],
+    "parent": null,
+    "change": "seeded random draw",
+    "rationale": "Fixed random policy before inner scores."
+  },
+  {
+    "id": "fusion-r28",
+    "program": [
+      "hog_outer_hellinger"
+    ],
+    "parent": null,
+    "change": "seeded random draw",
+    "rationale": "Fixed random policy before inner scores."
+  },
+  {
+    "id": "fusion-r29",
+    "program": [
+      "gap(hog_block_hellinger_mean,lbp_fine_intersection_loss)",
+      "skeleton_length_rel",
+      "hog_block_intersection_loss",
+      "gap(contour_direction_chi2,endpoint_rate_abs)",
+      "mul(component_count_rel,dinov2_cosine)",
+      "dinov2_l2_rel",
+      "sq(width_quantiles_rel_mean)",
+      "gap(hog_block_hellinger_q75,lbp_fine_chi2_mean)"
+    ],
+    "parent": null,
+    "change": "seeded random draw",
+    "rationale": "Fixed random policy before inner scores."
+  },
+  {
+    "id": "fusion-r30",
+    "program": [
+      "hog_block_intersection_loss"
+    ],
+    "parent": null,
+    "change": "seeded random draw",
+    "rationale": "Fixed random policy before inner scores."
+  }
+]

@@ -1,0 +1,74 @@
+{
+  "historical_image_commit": "8bfcc7a9f35b9bfc537a5c0041637e1578db2670",
+  "tree_pixel_status": {
+    "train": {
+      "decoded": 1839,
+      "empty": 51
+    },
+    "test": {
+      "decoded": 1540,
+      "empty": 46
+    }
+  },
+  "manifest_path_match": {
+    "exact": 1532,
+    "case_only": 53,
+    "missing": 1555
+  },
+  "manifest_path_pixel_status": {
+    "decoded": 1539,
+    "empty": 46,
+    "missing": 1555
+  },
+  "matched_pairs_by_number_of_decodable_endpoints": {
+    "positive": {
+      "2": 10033,
+      "1": 3243,
+      "0": 1724
+    },
+    "negative": {
+      "2": 8927,
+      "1": 5422,
+      "0": 651
+    }
+  },
+  "unique_unordered_pairs_with_two_decodable_endpoints": {
+    "positive": 6299,
+    "negative": 8422
+  },
+  "filename_prefixes_by_scribe_lowercase": {
+    "bao xun": [
+      "保训"
+    ],
+    "bie gua": [
+      "别卦"
+    ],
+    "cheng wu": [
+      "程寤"
+    ],
+    "chu ju": [
+      "楚居"
+    ],
+    "feng xu zhi ming": [
+      "封许"
+    ],
+    "guan zhong": [
+      "管仲"
+    ],
+    "huang men": [
+      "皇门"
+    ],
+    "liang chen": [
+      "良臣"
+    ],
+    "ming xun": [
+      "命训"
+    ],
+    "shi fa": [
+      "筮法"
+    ],
+    "yin zhi": [
+      "尹至"
+    ]
+  }
+}

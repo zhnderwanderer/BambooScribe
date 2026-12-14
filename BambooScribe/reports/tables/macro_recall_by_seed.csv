@@ -1,0 +1,7 @@
+route,candidate,seed,macro_positive_recall
+classic,E2_classic_kissme_svm,42,0.8031629387561591
+classic,E2_classic_kissme_svm,123,0.8157454598132563
+classic,E2_classic_kissme_svm,2026,0.7786798888493803
+frozen,fusion_dinov2_svm,42,0.7069324272714103
+frozen,fusion_dinov2_svm,123,0.7308219087880105
+frozen,fusion_dinov2_svm,2026,0.6830429457548102

@@ -1,0 +1,42 @@
+route,arm,program_id,position,token,meaning
+classic,evolution,classic-e26,1,width_mean_rel,平均笔宽相对差
+classic,evolution,classic-e26,2,contour_turn_hellinger,轮廓转角分布的Hellinger 距离
+classic,evolution,classic-e26,3,lbp_fine_hellinger_mean,细尺度 LBP 四个象限的平均 Hellinger 距离
+classic,evolution,classic-e26,4,lbp_coarse_hellinger_mean,粗尺度 LBP 四个象限的平均 Hellinger 距离
+classic,evolution,classic-e26,5,"gap(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",「细尺度 LBP 四个象限的平均 Hellinger 距离」与「粗尺度 LBP 四个象限的平均 Hellinger 距离」的绝对差
+classic,evolution,classic-e26,6,"rel(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",「细尺度 LBP 四个象限的平均 Hellinger 距离」与「粗尺度 LBP 四个象限的平均 Hellinger 距离」的相对差
+classic,evolution,classic-e26,7,"mul(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",「细尺度 LBP 四个象限的平均 Hellinger 距离」与「粗尺度 LBP 四个象限的平均 Hellinger 距离」的乘积
+classic,evolution,classic-e26,8,sqrt(contour_turn_hellinger),对「轮廓转角分布的Hellinger 距离」取平方根
+classic,oneshot,classic-o27,1,hog_block_hellinger_mean,49 个 HOG 块的平均 Hellinger 距离
+classic,oneshot,classic-o27,2,lbp_fine_hellinger_mean,细尺度 LBP 四个象限的平均 Hellinger 距离
+classic,oneshot,classic-o27,3,lbp_coarse_hellinger_mean,粗尺度 LBP 四个象限的平均 Hellinger 距离
+classic,oneshot,classic-o27,4,width_mean_rel,平均笔宽相对差
+classic,oneshot,classic-o27,5,contour_direction_hellinger,轮廓方向分布的Hellinger 距离
+classic,oneshot,classic-o27,6,contour_turn_hellinger,轮廓转角分布的Hellinger 距离
+classic,oneshot,classic-o27,7,component_count_rel,连通域数量相对差
+classic,oneshot,classic-o27,8,largest_component_abs,最大连通域占比差
+classic,random,classic-r08,1,lbp_fine_intersection_loss,细尺度 LBP 四个象限的平均直方图不重合量
+classic,random,classic-r08,2,contour_direction_chi2,轮廓方向分布的卡方距离
+classic,random,classic-r08,3,hog_block_chi2_mean,HOG 块平均卡方距离
+classic,random,classic-r08,4,width_iqr_rel,笔宽四分位距相对差
+classic,random,classic-r08,5,"mul(hog_block_chi2_mean,lbp_coarse_hellinger_q75)",「HOG 块平均卡方距离」与「粗尺度 LBP 四个象限的Hellinger 距离的上四分位数」的乘积
+classic,random,classic-r08,6,contour_turn_chi2,轮廓转角分布的卡方距离
+classic,random,classic-r08,7,largest_component_abs,最大连通域占比差
+fusion,evolution,fusion-e24,1,"mul(dinov2_cosine,contour_turn_hellinger)",「冻结 DINOv2 向量的余弦距离」与「轮廓转角分布的Hellinger 距离」的乘积
+fusion,evolution,fusion-e24,2,"mul(dinov2_l2_rel,width_quantiles_rel_mean)",「冻结 DINOv2 向量的相对欧氏距离」与「五个笔宽分位数的平均相对差」的乘积
+fusion,evolution,fusion-e24,3,"gap(dinov2_cosine,hog_block_hellinger_q75)",「冻结 DINOv2 向量的余弦距离」与「49 个 HOG 块距离的上四分位数」的绝对差
+fusion,evolution,fusion-e24,4,lbp_fine_hellinger_mean,细尺度 LBP 四个象限的平均 Hellinger 距离
+fusion,evolution,fusion-e24,5,lbp_coarse_hellinger_mean,粗尺度 LBP 四个象限的平均 Hellinger 距离
+fusion,evolution,fusion-e24,6,"gap(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",「细尺度 LBP 四个象限的平均 Hellinger 距离」与「粗尺度 LBP 四个象限的平均 Hellinger 距离」的绝对差
+fusion,evolution,fusion-e24,7,"rel(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",「细尺度 LBP 四个象限的平均 Hellinger 距离」与「粗尺度 LBP 四个象限的平均 Hellinger 距离」的相对差
+fusion,evolution,fusion-e24,8,contour_turn_chi2,轮廓转角分布的卡方距离
+fusion,oneshot,fusion-o08,1,dinov2_l2_rel,冻结 DINOv2 向量的相对欧氏距离
+fusion,oneshot,fusion-o08,2,lbp_fine_hellinger_mean,细尺度 LBP 四个象限的平均 Hellinger 距离
+fusion,oneshot,fusion-o08,3,lbp_coarse_hellinger_mean,粗尺度 LBP 四个象限的平均 Hellinger 距离
+fusion,oneshot,fusion-o08,4,"mean(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",「细尺度 LBP 四个象限的平均 Hellinger 距离」与「粗尺度 LBP 四个象限的平均 Hellinger 距离」的均值
+fusion,random,fusion-r25,1,component_count_rel,连通域数量相对差
+fusion,random,fusion-r25,2,sq(contour_turn_hellinger),对「轮廓转角分布的Hellinger 距离」取平方
+fusion,random,fusion-r25,3,"mean(hog_block_intersection_loss,lbp_fine_hellinger_mean)",「HOG 块直方图不重合量」与「细尺度 LBP 四个象限的平均 Hellinger 距离」的均值
+fusion,random,fusion-r25,4,lbp_fine_hellinger_mean,细尺度 LBP 四个象限的平均 Hellinger 距离
+fusion,random,fusion-r25,5,sqrt(hog_block_intersection_loss),对「HOG 块直方图不重合量」取平方根
+fusion,random,fusion-r25,6,sqrt(width_mean_rel),对「平均笔宽相对差」取平方根

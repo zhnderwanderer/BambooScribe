@@ -1,0 +1,52 @@
+{
+  "checked_at": "2026-12-08T22:14:38+08:00",
+  "paper": "https://www.nature.com/articles/s40494-026-02416-8",
+  "repository": "https://github.com/LMJ557557/Dataset-of-Tsinghua-Bamboo-Slip-Scribe-Verification-Using-Siamese-Networks",
+  "commit": "19ec700915f538b40a9c5b303407345107d4da85",
+  "documents": [
+    {
+      "file": "data/raw/upstream_README.md",
+      "url": "https://raw.githubusercontent.com/LMJ557557/Dataset-of-Tsinghua-Bamboo-Slip-Scribe-Verification-Using-Siamese-Networks/19ec700915f538b40a9c5b303407345107d4da85/README.md",
+      "bytes": 3118,
+      "sha256": "2fe722195ff12eed095d27188c5d768bf291adecb92eb35ff7b7cbc0ffea7315"
+    },
+    {
+      "file": "data/raw/upstream_LICENSE",
+      "url": "https://raw.githubusercontent.com/LMJ557557/Dataset-of-Tsinghua-Bamboo-Slip-Scribe-Verification-Using-Siamese-Networks/19ec700915f538b40a9c5b303407345107d4da85/LICENSE",
+      "bytes": 1067,
+      "sha256": "d7c5b27105629d4fee859dbd27260edffe51e5cdc5a1beb900d41b73b0b0223c"
+    }
+  ],
+  "public_checks": [
+    {
+      "url": "https://drive.google.com/file/d/1D6E47pCHbLsjhLQJjIu7UuWGumsbar_u/view?usp=drive_link",
+      "http": 401,
+      "download_http": 200,
+      "download_final_host": "accounts.google.com",
+      "download_is_html": true
+    },
+    {
+      "url": "https://drive.google.com/file/d/1gtVxEnk1iBs7OP1CDIclcMa28GD3WKCr/view?usp=drive_link",
+      "http": 401,
+      "download_http": 200,
+      "download_final_host": "accounts.google.com",
+      "download_is_html": true
+    },
+    {
+      "url": "https://pan.baidu.com/s/1fV0Sbhys0KE_SzZw7ZCLWw?pwd=7ghx",
+      "http": 200,
+      "title": "百度网盘-链接不存在",
+      "verify_errno": 0,
+      "list_errno": -21,
+      "list_message": "来晚啦，该分享已被取消"
+    },
+    {
+      "url": "https://pan.baidu.com/s/19BudUNEqStoAemdKSBzGUA?pwd=9999",
+      "http": 200,
+      "title": "百度网盘-链接不存在",
+      "verify_errno": 0,
+      "list_errno": -21,
+      "list_message": "来晚啦，该分享已被取消"
+    }
+  ]
+}

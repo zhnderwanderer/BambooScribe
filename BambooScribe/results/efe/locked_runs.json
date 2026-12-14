@@ -1,0 +1,1228 @@
+{
+  "routes": {
+    "classic": {
+      "raw": {
+        "42": {
+          "program_id": "classic-raw",
+          "threshold": 0.06076086669792623,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": 0.06076086669792623,
+            "auc": 0.8072361111111113,
+            "balanced_accuracy": 0.7316666666666667,
+            "accuracy": 0.7316666666666667,
+            "f1": 0.7238421955403087,
+            "far": 0.24,
+            "frr": 0.29666666666666663,
+            "eer": 0.27666666666666667
+          },
+          "fit_seconds": 1.114334209007211,
+          "validation_seconds": 0.5202645829413086,
+          "bytes": 2251405,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/classic/raw/seed-42/model.joblib": "1191f3ad4d43de4b6c9676f4102597ac56391395196a962a796ffb5fea39567e",
+            "results/efe/models/classic/raw/seed-42/validation.parquet": "0f8b2065f8191cfd661e80ca3d0044d0096d906afdfd0812b27eea84093e5c36"
+          }
+        },
+        "123": {
+          "program_id": "classic-raw",
+          "threshold": 0.14700258000017313,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": 0.14700258000017313,
+            "auc": 0.8229333333333334,
+            "balanced_accuracy": 0.7508333333333332,
+            "accuracy": 0.7508333333333334,
+            "f1": 0.7429062768701634,
+            "far": 0.21833333333333332,
+            "frr": 0.28,
+            "eer": 0.2616666666666667
+          },
+          "fit_seconds": 0.6838762500556186,
+          "validation_seconds": 0.40778849995695055,
+          "bytes": 2216116,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/classic/raw/seed-123/model.joblib": "fded29392a932d692b1965b80cf25946496260d6be1ba8f3f69b7e2b99b910c6",
+            "results/efe/models/classic/raw/seed-123/validation.parquet": "e533bc63e3b5b7330b43794d06b65bbbd7aae5aca850aa193866fc36b8df4ae8"
+          }
+        },
+        "2026": {
+          "program_id": "classic-raw",
+          "threshold": 0.02398915449150131,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": 0.02398915449150131,
+            "auc": 0.8077138888888888,
+            "balanced_accuracy": 0.7424999999999999,
+            "accuracy": 0.7425,
+            "f1": 0.7435684647302905,
+            "far": 0.26166666666666666,
+            "frr": 0.2533333333333333,
+            "eer": 0.26
+          },
+          "fit_seconds": 0.9228887499775738,
+          "validation_seconds": 0.5273118340410292,
+          "bytes": 2192526,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/classic/raw/seed-2026/model.joblib": "73f8c055c1db9a8f0a1e59ed22eb9bb1f80f8a0142c1764d20a071f0f85b47e2",
+            "results/efe/models/classic/raw/seed-2026/validation.parquet": "6172ac0b8b455e9b828a554e688fcd770cdaffde9672c67771a21e6cd6c628a0"
+          }
+        }
+      },
+      "manual": {
+        "42": {
+          "program_id": "classic-manual",
+          "threshold": 0.011273131315342327,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": 0.011273131315342327,
+            "auc": 0.8262333333333334,
+            "balanced_accuracy": 0.7558333333333334,
+            "accuracy": 0.7558333333333334,
+            "f1": 0.7560366361365529,
+            "far": 0.245,
+            "frr": 0.2433333333333333,
+            "eer": 0.245
+          },
+          "fit_seconds": 0.963000415940769,
+          "validation_seconds": 0.5134536669356748,
+          "bytes": 3663331,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/classic/manual/seed-42/model.joblib": "d6a759d9f106b1cf8ed562d06592ed0c2310e4b50ea5cc2f476ef78ed6c9d369",
+            "results/efe/models/classic/manual/seed-42/validation.parquet": "e1bcf61bc6216d1a7401a4832cd3a162adc86e0c21896d91fa07d4b05b729dd5"
+          }
+        },
+        "123": {
+          "program_id": "classic-manual",
+          "threshold": -0.05655182436878309,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": -0.05655182436878309,
+            "auc": 0.8405055555555556,
+            "balanced_accuracy": 0.7708333333333333,
+            "accuracy": 0.7708333333333334,
+            "f1": 0.783974862529458,
+            "far": 0.29,
+            "frr": 0.16833333333333333,
+            "eer": 0.23666666666666666
+          },
+          "fit_seconds": 0.8574350000126287,
+          "validation_seconds": 0.43675783392973244,
+          "bytes": 3585240,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/classic/manual/seed-123/model.joblib": "e4f7ab5b2832e322f6981f914216ed1ad479cdc7c1c99a87c98e7090cd255ad4",
+            "results/efe/models/classic/manual/seed-123/validation.parquet": "2de6b20b38ea7c6adae9b6c2af8fbe4e67aa3160fe5d7726f6a3b4c033e3f2d8"
+          }
+        },
+        "2026": {
+          "program_id": "classic-manual",
+          "threshold": -0.01917899710534618,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": -0.01917899710534618,
+            "auc": 0.8264805555555556,
+            "balanced_accuracy": 0.7583333333333333,
+            "accuracy": 0.7583333333333333,
+            "f1": 0.7646103896103896,
+            "far": 0.2683333333333333,
+            "frr": 0.21499999999999997,
+            "eer": 0.25166666666666665
+          },
+          "fit_seconds": 1.0776590420864522,
+          "validation_seconds": 0.4806155830156058,
+          "bytes": 3552186,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/classic/manual/seed-2026/model.joblib": "a4b2693e78e2a4195cc569295a81143aedc16b141f0bb7632f95e7d5c2ba3d93",
+            "results/efe/models/classic/manual/seed-2026/validation.parquet": "8bbb3acc90a296c0e27ecdac4df49c4b9ac91f107bb216f64445b10bb8b5478c"
+          }
+        }
+      },
+      "random": {
+        "42": {
+          "program_id": "classic-r08",
+          "threshold": 0.045002993448038556,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": 0.045002993448038556,
+            "auc": 0.8237777777777777,
+            "balanced_accuracy": 0.7491666666666666,
+            "accuracy": 0.7491666666666666,
+            "f1": 0.7468460891505467,
+            "far": 0.24166666666666667,
+            "frr": 0.26,
+            "eer": 0.255
+          },
+          "fit_seconds": 0.9281287909252569,
+          "validation_seconds": 0.5560867079766467,
+          "bytes": 3658328,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/classic/random/seed-42/model.joblib": "2e6b45fac9b751ef1479b007e2b975a5e8b6a7dc81398132ca19fe46e4859de0",
+            "results/efe/models/classic/random/seed-42/validation.parquet": "3d687d0d2d4a5053960529d437d78af8aa4ca2b637c6390693acdfdb5833789c"
+          }
+        },
+        "123": {
+          "program_id": "classic-r08",
+          "threshold": 0.10214975796164763,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": 0.10214975796164763,
+            "auc": 0.8385111111111111,
+            "balanced_accuracy": 0.7675,
+            "accuracy": 0.7675,
+            "f1": 0.7641589180050719,
+            "far": 0.21833333333333332,
+            "frr": 0.2466666666666667,
+            "eer": 0.2366666666666667
+          },
+          "fit_seconds": 0.7817867079284042,
+          "validation_seconds": 0.4861098330002278,
+          "bytes": 3578857,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/classic/random/seed-123/model.joblib": "9543cfacefc9ae699d0cc26da35392549712eb578738a19f307877e5241688c9",
+            "results/efe/models/classic/random/seed-123/validation.parquet": "19bf0b5c40bbb6abacdf1a276689fb9d8423e76f5090fb39f03bddd0b6e94f48"
+          }
+        },
+        "2026": {
+          "program_id": "classic-r08",
+          "threshold": -0.02929483795569785,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": -0.02929483795569785,
+            "auc": 0.8215805555555556,
+            "balanced_accuracy": 0.7558333333333334,
+            "accuracy": 0.7558333333333334,
+            "f1": 0.7635189669087974,
+            "far": 0.27666666666666667,
+            "frr": 0.21166666666666667,
+            "eer": 0.24833333333333332
+          },
+          "fit_seconds": 0.6477670409949496,
+          "validation_seconds": 0.4215161659521982,
+          "bytes": 3546307,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/classic/random/seed-2026/model.joblib": "981ecb89adf7fd3e6877d9e75702ed7d27259135ccfce084cb6aa83889c7ffbc",
+            "results/efe/models/classic/random/seed-2026/validation.parquet": "09d6956e2055d5772bdda82616bb8ddbbbc78ed1491225b104259e9c71b6994d"
+          }
+        }
+      },
+      "oneshot": {
+        "42": {
+          "program_id": "classic-o27",
+          "threshold": 0.05941358838609777,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": 0.05941358838609777,
+            "auc": 0.8263916666666665,
+            "balanced_accuracy": 0.7508333333333334,
+            "accuracy": 0.7508333333333334,
+            "f1": 0.7481044650379107,
+            "far": 0.23833333333333334,
+            "frr": 0.26,
+            "eer": 0.255
+          },
+          "fit_seconds": 0.8471279999939725,
+          "validation_seconds": 0.52553058299236,
+          "bytes": 3645927,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/classic/oneshot/seed-42/model.joblib": "3616b7962917406da6e6e2fbfdf32b89303d6d37c58296d93b1bdd49389cd538",
+            "results/efe/models/classic/oneshot/seed-42/validation.parquet": "c31c8425d3462ad1726b58b616f42fd80ebd7869bc475027e014cee7c4517d30"
+          }
+        },
+        "123": {
+          "program_id": "classic-o27",
+          "threshold": 0.05923597426915837,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": 0.05923597426915837,
+            "auc": 0.841013888888889,
+            "balanced_accuracy": 0.7691666666666667,
+            "accuracy": 0.7691666666666667,
+            "f1": 0.7716405605935697,
+            "far": 0.24166666666666667,
+            "frr": 0.21999999999999997,
+            "eer": 0.23666666666666666
+          },
+          "fit_seconds": 0.8800264579476789,
+          "validation_seconds": 0.4565159999765456,
+          "bytes": 3584137,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/classic/oneshot/seed-123/model.joblib": "73d8f0370f53b0585243f670123cf0a2dfaf9cc9e9333af2634edf1cd72cb4e0",
+            "results/efe/models/classic/oneshot/seed-123/validation.parquet": "073a4230ced4aad2c11718b0532fd892e82c0563597876957d689f6a6bb0b83d"
+          }
+        },
+        "2026": {
+          "program_id": "classic-o27",
+          "threshold": -0.15279171448107987,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": -0.15279171448107987,
+            "auc": 0.8250138888888889,
+            "balanced_accuracy": 0.7566666666666666,
+            "accuracy": 0.7566666666666667,
+            "f1": 0.7767584097859327,
+            "far": 0.3333333333333333,
+            "frr": 0.15333333333333332,
+            "eer": 0.245
+          },
+          "fit_seconds": 0.7530513750389218,
+          "validation_seconds": 0.4316970419604331,
+          "bytes": 3553057,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/classic/oneshot/seed-2026/model.joblib": "1ae6df1c806cb35c8457b98a234124d408f19fef16e25e22e1a92e5a7c6474e6",
+            "results/efe/models/classic/oneshot/seed-2026/validation.parquet": "6be2c49df92ceeac48b373f935882e2402295d5fb140bb39d4a831c391280aba"
+          }
+        }
+      },
+      "evolution": {
+        "42": {
+          "program_id": "classic-e26",
+          "threshold": 0.07412936752017363,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": 0.07412936752017363,
+            "auc": 0.8398388888888889,
+            "balanced_accuracy": 0.7725,
+            "accuracy": 0.7725,
+            "f1": 0.7664670658682635,
+            "far": 0.20166666666666666,
+            "frr": 0.2533333333333333,
+            "eer": 0.24
+          },
+          "fit_seconds": 0.9669925420312211,
+          "validation_seconds": 0.5860037499805912,
+          "bytes": 3585994,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/classic/evolution/seed-42/model.joblib": "174f49993633a9c865acbcab3020f207338a88723530052b24d7d3654c9660d5",
+            "results/efe/models/classic/evolution/seed-42/validation.parquet": "a062ea094742fd9f9e81f5093d4d0ee7302f2ef4c4f88688053b752b4f104901"
+          }
+        },
+        "123": {
+          "program_id": "classic-e26",
+          "threshold": 0.13036938930019795,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": 0.13036938930019795,
+            "auc": 0.8499000000000001,
+            "balanced_accuracy": 0.78,
+            "accuracy": 0.78,
+            "f1": 0.7747440273037542,
+            "far": 0.19666666666666666,
+            "frr": 0.2433333333333333,
+            "eer": 0.2283333333333334
+          },
+          "fit_seconds": 0.7290554579813033,
+          "validation_seconds": 0.4233742079231888,
+          "bytes": 3542711,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/classic/evolution/seed-123/model.joblib": "a993901f340eb3e06da3f953adbf86320a43a1b205141c0becf4e57e47503819",
+            "results/efe/models/classic/evolution/seed-123/validation.parquet": "cd8fb7ff50d441ad0322b6a8315740530ac5945deae122975400f73cb6119d85"
+          }
+        },
+        "2026": {
+          "program_id": "classic-e26",
+          "threshold": -0.06806069807417169,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": -0.06806069807417169,
+            "auc": 0.8359583333333334,
+            "balanced_accuracy": 0.77,
+            "accuracy": 0.77,
+            "f1": 0.7795527156549521,
+            "far": 0.2733333333333333,
+            "frr": 0.18666666666666665,
+            "eer": 0.24
+          },
+          "fit_seconds": 0.720334209036082,
+          "validation_seconds": 0.41034054197371006,
+          "bytes": 3466378,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/classic/evolution/seed-2026/model.joblib": "8aaa858ee1212dd6aa556cc561cca130558104abde5213317a3a8ac0995eb320",
+            "results/efe/models/classic/evolution/seed-2026/validation.parquet": "bcafb3d7416e927cb4866d01163d7a3938712d3f65efa0ec300ca9f0f6970d10"
+          }
+        }
+      },
+      "raw_kissme": {
+        "42": {
+          "program_id": "classic-raw",
+          "threshold": -0.11610811761190298,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": -0.11610811761190298,
+            "auc": 0.8868,
+            "balanced_accuracy": 0.81,
+            "accuracy": 0.81,
+            "f1": 0.8235294117647058,
+            "far": 0.26666666666666666,
+            "frr": 0.11333333333333329,
+            "eer": 0.19666666666666666
+          },
+          "fit_seconds": 0.7735299590276554,
+          "validation_seconds": 0.4116791249252856,
+          "bytes": 3311840,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/classic/raw_kissme/seed-42/model.joblib": "14059faa110f0e3fe3576a7296f7771930339640adcec165a70939a07a3206e1",
+            "results/efe/models/classic/raw_kissme/seed-42/validation.parquet": "2aba99e1b9194215cb54ddd995ec453659f86c75cd87d6cc9d139b4783030a86"
+          }
+        },
+        "123": {
+          "program_id": "classic-raw",
+          "threshold": -0.11917243370352934,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": -0.11917243370352934,
+            "auc": 0.8970166666666667,
+            "balanced_accuracy": 0.8283333333333334,
+            "accuracy": 0.8283333333333334,
+            "f1": 0.8403100775193798,
+            "far": 0.24666666666666667,
+            "frr": 0.09666666666666668,
+            "eer": 0.19
+          },
+          "fit_seconds": 0.5834821249591187,
+          "validation_seconds": 0.3353153329808265,
+          "bytes": 3210690,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/classic/raw_kissme/seed-123/model.joblib": "efcfc2a02f3fce644b8a7c54f315ff29b1f51667cf0527b2356ff02d27f692f5",
+            "results/efe/models/classic/raw_kissme/seed-123/validation.parquet": "c3bcaed2423694547b04affbcee106ac1c09eb92dbfcd87fd45e8f971305ab67"
+          }
+        },
+        "2026": {
+          "program_id": "classic-raw",
+          "threshold": -0.007114483400201793,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": -0.007114483400201793,
+            "auc": 0.8821805555555556,
+            "balanced_accuracy": 0.8166666666666667,
+            "accuracy": 0.8166666666666667,
+            "f1": 0.8237179487179487,
+            "far": 0.22333333333333333,
+            "frr": 0.1433333333333333,
+            "eer": 0.19833333333333333
+          },
+          "fit_seconds": 0.5893647499615327,
+          "validation_seconds": 0.31117287499364465,
+          "bytes": 3224924,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/classic/raw_kissme/seed-2026/model.joblib": "0d2035a979eb02e19d58a0370091bc1dc1ddd4166bc15f73090ccb8a113fdcef",
+            "results/efe/models/classic/raw_kissme/seed-2026/validation.parquet": "8e531f19bac786e06e63510b5e0ec78c9aa9851b05963b67af9e600563cd2fe4"
+          }
+        }
+      },
+      "evolution_kissme": {
+        "42": {
+          "program_id": "classic-e26",
+          "threshold": -0.043059206382156295,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": -0.043059206382156295,
+            "auc": 0.8936638888888889,
+            "balanced_accuracy": 0.8175,
+            "accuracy": 0.8175,
+            "f1": 0.8240963855421687,
+            "far": 0.22,
+            "frr": 0.14500000000000002,
+            "eer": 0.18999999999999995
+          },
+          "fit_seconds": 0.970234541920945,
+          "validation_seconds": 0.5037438329309225,
+          "bytes": 3380944,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/classic/evolution_kissme/seed-42/model.joblib": "75f7719fe28f2e7551832cf65767bff72b4f17ec4e35920674fda84cf712e841",
+            "results/efe/models/classic/evolution_kissme/seed-42/validation.parquet": "2f4a44d01254e133657b67b228045cecd5830f44f38200eada2760d4875443eb"
+          }
+        },
+        "123": {
+          "program_id": "classic-e26",
+          "threshold": -0.048869071343420306,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": -0.048869071343420306,
+            "auc": 0.9006583333333332,
+            "balanced_accuracy": 0.83,
+            "accuracy": 0.83,
+            "f1": 0.8370607028753994,
+            "far": 0.21333333333333335,
+            "frr": 0.1266666666666667,
+            "eer": 0.17666666666666667
+          },
+          "fit_seconds": 0.7612818329362199,
+          "validation_seconds": 0.5380511248949915,
+          "bytes": 3305611,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/classic/evolution_kissme/seed-123/model.joblib": "4b6789ec36f3eef4377fd2f80c5bb056e2446da936a07963eefe659c2f53d382",
+            "results/efe/models/classic/evolution_kissme/seed-123/validation.parquet": "ec4084129642bfa376d303a691cd6fbf5917efc9ca072153a457f94982bb374b"
+          }
+        },
+        "2026": {
+          "program_id": "classic-e26",
+          "threshold": -0.01969456568045333,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": -0.01969456568045333,
+            "auc": 0.8866361111111112,
+            "balanced_accuracy": 0.8241666666666667,
+            "accuracy": 0.8241666666666667,
+            "f1": 0.8326724821570183,
+            "far": 0.22666666666666666,
+            "frr": 0.125,
+            "eer": 0.19
+          },
+          "fit_seconds": 0.6855415420141071,
+          "validation_seconds": 0.4019618750317022,
+          "bytes": 3282542,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/classic/evolution_kissme/seed-2026/model.joblib": "2f83dfb6f713c0c6587724f04f08f63973891c4e6a33df586df53d3c3bb7435c",
+            "results/efe/models/classic/evolution_kissme/seed-2026/validation.parquet": "963ac48da639168139da016d00b0178b87f92773594fc8a7d6a76f7faedb1fe3"
+          }
+        }
+      }
+    },
+    "fusion": {
+      "raw": {
+        "42": {
+          "program_id": "fusion-raw",
+          "threshold": 0.03792301269486451,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": 0.03792301269486451,
+            "auc": 0.8414611111111112,
+            "balanced_accuracy": 0.7691666666666667,
+            "accuracy": 0.7691666666666667,
+            "f1": 0.7689741451209341,
+            "far": 0.23,
+            "frr": 0.2316666666666667,
+            "eer": 0.23166666666666666
+          },
+          "fit_seconds": 0.7259058749768883,
+          "validation_seconds": 0.45710241596680135,
+          "bytes": 2894670,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/fusion/raw/seed-42/model.joblib": "942ac02b19a57c40484081c2da9da56d4545bc689cdb858f8a5eb466a8a686d4",
+            "results/efe/models/fusion/raw/seed-42/validation.parquet": "99e352e05bd64801fc2c4549c7a3534306af8c1efe1647124276a0992d3427f2"
+          }
+        },
+        "123": {
+          "program_id": "fusion-raw",
+          "threshold": 0.029951738001990927,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": 0.029951738001990927,
+            "auc": 0.8532555555555557,
+            "balanced_accuracy": 0.7791666666666667,
+            "accuracy": 0.7791666666666667,
+            "f1": 0.7843775427176566,
+            "far": 0.245,
+            "frr": 0.19666666666666666,
+            "eer": 0.22666666666666666
+          },
+          "fit_seconds": 0.7415887080132961,
+          "validation_seconds": 0.5270733749493957,
+          "bytes": 2861558,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/fusion/raw/seed-123/model.joblib": "b8f07ee5d2c849833652393f02b89ac99065231bee9ae50a6574528a7f6e186e",
+            "results/efe/models/fusion/raw/seed-123/validation.parquet": "7d07aa095a59c7cfda3b2f5344e042ac122e604db45cf2ef7ae573da13b9be53"
+          }
+        },
+        "2026": {
+          "program_id": "fusion-raw",
+          "threshold": 0.09403811968297318,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": 0.09403811968297318,
+            "auc": 0.8459500000000001,
+            "balanced_accuracy": 0.78,
+            "accuracy": 0.78,
+            "f1": 0.7751277683134583,
+            "far": 0.19833333333333333,
+            "frr": 0.2416666666666667,
+            "eer": 0.22833333333333333
+          },
+          "fit_seconds": 0.9305153329623863,
+          "validation_seconds": 0.5707950840005651,
+          "bytes": 2821390,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/fusion/raw/seed-2026/model.joblib": "a584e58c5b23ff6a66b3258378bd2ae9d4dd68fa1fedbeaf2b4fe3acbf0a90d3",
+            "results/efe/models/fusion/raw/seed-2026/validation.parquet": "6cd59df5a580d6e3e0876d46777b6898a5f70e58811fdbe006b3717eadcc5580"
+          }
+        }
+      },
+      "manual": {
+        "42": {
+          "program_id": "fusion-manual",
+          "threshold": 0.16127661647455352,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": 0.16127661647455352,
+            "auc": 0.8524916666666668,
+            "balanced_accuracy": 0.775,
+            "accuracy": 0.775,
+            "f1": 0.7602131438721137,
+            "far": 0.16333333333333333,
+            "frr": 0.2866666666666666,
+            "eer": 0.2316666666666667
+          },
+          "fit_seconds": 1.6063255409244448,
+          "validation_seconds": 0.7027714579598978,
+          "bytes": 4703874,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/fusion/manual/seed-42/model.joblib": "bcd05a43d907ee3f5fec904bc696dcfcbdb0aca5273904781c7d6cb739ef7021",
+            "results/efe/models/fusion/manual/seed-42/validation.parquet": "ccd580cb517487fd6672a31aa7635048de6a192c70a5436645f5ea41104bf8a9"
+          }
+        },
+        "123": {
+          "program_id": "fusion-manual",
+          "threshold": 0.08166556131323285,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": 0.08166556131323285,
+            "auc": 0.8642277777777778,
+            "balanced_accuracy": 0.7908333333333333,
+            "accuracy": 0.7908333333333334,
+            "f1": 0.7906588824020017,
+            "far": 0.20833333333333334,
+            "frr": 0.20999999999999996,
+            "eer": 0.20999999999999996
+          },
+          "fit_seconds": 1.047370292013511,
+          "validation_seconds": 0.6003268329659477,
+          "bytes": 4664465,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/fusion/manual/seed-123/model.joblib": "d92d1e83f5d87a3f0ae90d625f534df2e02da2d4f9abcd9499f23316c09af911",
+            "results/efe/models/fusion/manual/seed-123/validation.parquet": "f7752f6f2ded8fe39a9effbc360bd6311f1822c2a993169783711b409d8abab0"
+          }
+        },
+        "2026": {
+          "program_id": "fusion-manual",
+          "threshold": 0.007460196944318294,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": 0.007460196944318294,
+            "auc": 0.8554833333333333,
+            "balanced_accuracy": 0.7866666666666666,
+            "accuracy": 0.7866666666666666,
+            "f1": 0.791869918699187,
+            "far": 0.23833333333333334,
+            "frr": 0.18833333333333335,
+            "eer": 0.22333333333333333
+          },
+          "fit_seconds": 1.1134076670277864,
+          "validation_seconds": 0.6353866660501808,
+          "bytes": 4539307,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/fusion/manual/seed-2026/model.joblib": "64aa4935a8caf473d7d2a93c267082bb0d567a1326dd6cb0cbea11facc484fa0",
+            "results/efe/models/fusion/manual/seed-2026/validation.parquet": "d04a197dbd279260bf7a4a5ecfda62d00cfb7af6f1f28687bce91aefd7919604"
+          }
+        }
+      },
+      "random": {
+        "42": {
+          "program_id": "fusion-r25",
+          "threshold": 0.11530909245847791,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": 0.11530909245847791,
+            "auc": 0.8535416666666668,
+            "balanced_accuracy": 0.7808333333333333,
+            "accuracy": 0.7808333333333334,
+            "f1": 0.7746358183376179,
+            "far": 0.19166666666666668,
+            "frr": 0.2466666666666667,
+            "eer": 0.22666666666666666
+          },
+          "fit_seconds": 0.9613177920691669,
+          "validation_seconds": 0.5596868749707937,
+          "bytes": 4645283,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/fusion/random/seed-42/model.joblib": "147ab8c4a5891a0752068d458e7e77ca2648e643720f74d81c686fce4f903a08",
+            "results/efe/models/fusion/random/seed-42/validation.parquet": "1325bb4df2cb8951122bfd18cafc4b0dd56c2d4bfa0324f8bdcb30c83b39aff6"
+          }
+        },
+        "123": {
+          "program_id": "fusion-r25",
+          "threshold": 0.06876544506108755,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": 0.06876544506108755,
+            "auc": 0.8643416666666668,
+            "balanced_accuracy": 0.7858333333333334,
+            "accuracy": 0.7858333333333334,
+            "f1": 0.7867219917012448,
+            "far": 0.21833333333333332,
+            "frr": 0.20999999999999996,
+            "eer": 0.21666666666666667
+          },
+          "fit_seconds": 0.9395252499962226,
+          "validation_seconds": 0.5822462079813704,
+          "bytes": 4630433,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/fusion/random/seed-123/model.joblib": "4c0a83f1c9276e677687b65febc6e64b8bbae4d1cebdd535a1c67588c64e4773",
+            "results/efe/models/fusion/random/seed-123/validation.parquet": "7e9fb6e1bb5b9902d7224e157fde18e959ce0cf6d93e2b18523deecac07ec088"
+          }
+        },
+        "2026": {
+          "program_id": "fusion-r25",
+          "threshold": 0.17256142430602972,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": 0.17256142430602972,
+            "auc": 0.8562777777777778,
+            "balanced_accuracy": 0.7833333333333333,
+            "accuracy": 0.7833333333333333,
+            "f1": 0.7735191637630662,
+            "far": 0.17333333333333334,
+            "frr": 0.26,
+            "eer": 0.225
+          },
+          "fit_seconds": 0.8946401249850169,
+          "validation_seconds": 0.49218525004107505,
+          "bytes": 4550898,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/fusion/random/seed-2026/model.joblib": "88bbb450a6f4dcf85661a5b7866800902139d19e87c8e67dcf4be205d7d9e4ff",
+            "results/efe/models/fusion/random/seed-2026/validation.parquet": "abd8ed87c29c7815efc13df2035f653ec30c872764bd353c10a49433d45ff863"
+          }
+        }
+      },
+      "oneshot": {
+        "42": {
+          "program_id": "fusion-o08",
+          "threshold": 0.05611824874751013,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": 0.05611824874751013,
+            "auc": 0.8450416666666667,
+            "balanced_accuracy": 0.77,
+            "accuracy": 0.77,
+            "f1": 0.7688442211055276,
+            "far": 0.225,
+            "frr": 0.235,
+            "eer": 0.23333333333333328
+          },
+          "fit_seconds": 0.9025034160586074,
+          "validation_seconds": 0.5773283749585971,
+          "bytes": 4610631,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/fusion/oneshot/seed-42/model.joblib": "070caedd0ae6afa3890443e0070b31c9a3459da31e5463daad8726fd5199d943",
+            "results/efe/models/fusion/oneshot/seed-42/validation.parquet": "0e85faf482d0097fa3eb3e33e1d5521f6bba47912594040390545ec58c7d3541"
+          }
+        },
+        "123": {
+          "program_id": "fusion-o08",
+          "threshold": -0.03351914142262052,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": -0.03351914142262052,
+            "auc": 0.856125,
+            "balanced_accuracy": 0.7833333333333333,
+            "accuracy": 0.7833333333333333,
+            "f1": 0.7939778129952456,
+            "far": 0.2683333333333333,
+            "frr": 0.16500000000000004,
+            "eer": 0.22333333333333333
+          },
+          "fit_seconds": 0.8999031248968095,
+          "validation_seconds": 0.5342115829698741,
+          "bytes": 4552509,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/fusion/oneshot/seed-123/model.joblib": "8d17f8487f52d021af61bb950058e458d7cd33dc2a97eec94328724c8aa540d2",
+            "results/efe/models/fusion/oneshot/seed-123/validation.parquet": "e71b0e6a76e29e9f54af827e8fae63610e455c35408557e36be385e6768a4950"
+          }
+        },
+        "2026": {
+          "program_id": "fusion-o08",
+          "threshold": -0.0883826155864557,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": -0.0883826155864557,
+            "auc": 0.8466527777777777,
+            "balanced_accuracy": 0.775,
+            "accuracy": 0.775,
+            "f1": 0.7893915756630265,
+            "far": 0.29333333333333333,
+            "frr": 0.15666666666666662,
+            "eer": 0.22999999999999998
+          },
+          "fit_seconds": 0.7903029170120135,
+          "validation_seconds": 0.4781125000445172,
+          "bytes": 4494937,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/fusion/oneshot/seed-2026/model.joblib": "436e1598641f6990d7fb1f5977fcb0b234889a6c97588e175469dcc0162cc775",
+            "results/efe/models/fusion/oneshot/seed-2026/validation.parquet": "298ef4375bd4c2a2176703c8af310be320324449a6cbd3704577ecee4f02f03e"
+          }
+        }
+      },
+      "evolution": {
+        "42": {
+          "program_id": "fusion-e24",
+          "threshold": 0.152569860364306,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": 0.152569860364306,
+            "auc": 0.8629583333333334,
+            "balanced_accuracy": 0.7941666666666667,
+            "accuracy": 0.7941666666666667,
+            "f1": 0.7839020122484689,
+            "far": 0.15833333333333333,
+            "frr": 0.2533333333333333,
+            "eer": 0.21499999999999997
+          },
+          "fit_seconds": 0.994183958042413,
+          "validation_seconds": 0.5604517500614747,
+          "bytes": 4605967,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/fusion/evolution/seed-42/model.joblib": "2151626c0df1134c24f4800f43bebee262be08918d8d9d44894631559c2e9d9a",
+            "results/efe/models/fusion/evolution/seed-42/validation.parquet": "1e7546dccae475db17edba31300071fba7002c297f55723048d1f37f6246e605"
+          }
+        },
+        "123": {
+          "program_id": "fusion-e24",
+          "threshold": 0.11851051358777005,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": 0.11851051358777005,
+            "auc": 0.8712083333333334,
+            "balanced_accuracy": 0.7916666666666666,
+            "accuracy": 0.7916666666666666,
+            "f1": 0.7874149659863946,
+            "far": 0.18833333333333332,
+            "frr": 0.2283333333333334,
+            "eer": 0.21999999999999997
+          },
+          "fit_seconds": 0.9032864170148969,
+          "validation_seconds": 0.4982820419827476,
+          "bytes": 4596805,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/fusion/evolution/seed-123/model.joblib": "53cba04e013c72e59239b56925e729c3b334ba0e3ff1a071537410296d1d8377",
+            "results/efe/models/fusion/evolution/seed-123/validation.parquet": "5579dc70229e403a2579b3be87e40ff47edd3342aabbd5ca529773aaf4079b16"
+          }
+        },
+        "2026": {
+          "program_id": "fusion-e24",
+          "threshold": 0.11233381471197917,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": 0.11233381471197917,
+            "auc": 0.861875,
+            "balanced_accuracy": 0.7858333333333334,
+            "accuracy": 0.7858333333333334,
+            "f1": 0.7816482582837723,
+            "far": 0.195,
+            "frr": 0.23333333333333328,
+            "eer": 0.21666666666666667
+          },
+          "fit_seconds": 0.9193959999829531,
+          "validation_seconds": 0.5155407499987632,
+          "bytes": 4518939,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/fusion/evolution/seed-2026/model.joblib": "ef0ae4a6756a5e7541c0fb18083cdfe3438ce83a87f6530e31664aba6213dfc9",
+            "results/efe/models/fusion/evolution/seed-2026/validation.parquet": "be29c586999c0cfaa5841ae37f8de652aba8c7f0d086ef67c56e7aebf74807e8"
+          }
+        }
+      },
+      "raw_kissme": {
+        "42": {
+          "program_id": "fusion-raw",
+          "threshold": -0.01267671223743988,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": -0.01267671223743988,
+            "auc": 0.9161750000000001,
+            "balanced_accuracy": 0.8500000000000001,
+            "accuracy": 0.85,
+            "f1": 0.8517298187808896,
+            "far": 0.16166666666666665,
+            "frr": 0.1383333333333333,
+            "eer": 0.155
+          },
+          "fit_seconds": 0.7321712910197675,
+          "validation_seconds": 0.3974002089817077,
+          "bytes": 4339220,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/fusion/raw_kissme/seed-42/model.joblib": "ce41e13221711f0a43d62093c11f1a9d119ba2834b49ad04b0078f2b7f1661e2",
+            "results/efe/models/fusion/raw_kissme/seed-42/validation.parquet": "64c1dd808ffee8c1ca90ba4c416d76234523b4dde9f05e48bd8c7462a3992733"
+          }
+        },
+        "123": {
+          "program_id": "fusion-raw",
+          "threshold": -0.016070037216671496,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": -0.016070037216671496,
+            "auc": 0.9249500000000002,
+            "balanced_accuracy": 0.8591666666666666,
+            "accuracy": 0.8591666666666666,
+            "f1": 0.8631578947368421,
+            "far": 0.17,
+            "frr": 0.11166666666666669,
+            "eer": 0.15
+          },
+          "fit_seconds": 0.5903081250144169,
+          "validation_seconds": 0.3983695830684155,
+          "bytes": 4287965,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/fusion/raw_kissme/seed-123/model.joblib": "d21afe12c7a59c3e927f007e331408238526f004d4fd5f2c3eba205590c3cac2",
+            "results/efe/models/fusion/raw_kissme/seed-123/validation.parquet": "4b2a5e6d083fc89c4f54b8052687e5a261f91d66ff8dc57e55694a1add1731a1"
+          }
+        },
+        "2026": {
+          "program_id": "fusion-raw",
+          "threshold": -0.005331063832493613,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": -0.005331063832493613,
+            "auc": 0.9169416666666665,
+            "balanced_accuracy": 0.8516666666666667,
+            "accuracy": 0.8516666666666667,
+            "f1": 0.8557536466774717,
+            "far": 0.17666666666666667,
+            "frr": 0.12,
+            "eer": 0.15000000000000002
+          },
+          "fit_seconds": 0.6523603330133483,
+          "validation_seconds": 0.43954845797270536,
+          "bytes": 4277222,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/fusion/raw_kissme/seed-2026/model.joblib": "09f9cf9d0f181dd5a01d01338bd9c9c7229b1e4c791552a99988b605e9bdc52e",
+            "results/efe/models/fusion/raw_kissme/seed-2026/validation.parquet": "9074a768c1c11716d1d74e632cbca29d1c540997643127ae4ee4ab5994d400c5"
+          }
+        }
+      },
+      "evolution_kissme": {
+        "42": {
+          "program_id": "fusion-e24",
+          "threshold": -0.07439859543811167,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": -0.07439859543811167,
+            "auc": 0.9211666666666666,
+            "balanced_accuracy": 0.8533333333333333,
+            "accuracy": 0.8533333333333334,
+            "f1": 0.8589743589743589,
+            "far": 0.18666666666666668,
+            "frr": 0.10666666666666669,
+            "eer": 0.15166666666666662
+          },
+          "fit_seconds": 0.8734269579872489,
+          "validation_seconds": 0.5020114170620218,
+          "bytes": 4424914,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/fusion/evolution_kissme/seed-42/model.joblib": "ac580f9132d0143ebbdf17ea5f37f21058eb939d2c328524735a99fcc084759f",
+            "results/efe/models/fusion/evolution_kissme/seed-42/validation.parquet": "cb056089007d0c3d1d4e98a529debd34e09e926c1c49617a54c29e33ffdeaa7d"
+          }
+        },
+        "123": {
+          "program_id": "fusion-e24",
+          "threshold": -0.025053909376200695,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": -0.025053909376200695,
+            "auc": 0.92655,
+            "balanced_accuracy": 0.8600000000000001,
+            "accuracy": 0.86,
+            "f1": 0.8636363636363636,
+            "far": 0.16666666666666666,
+            "frr": 0.11333333333333329,
+            "eer": 0.15
+          },
+          "fit_seconds": 0.9003491250332445,
+          "validation_seconds": 0.5344391670078039,
+          "bytes": 4363940,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/fusion/evolution_kissme/seed-123/model.joblib": "af5fe7aab97253d621940d4d8d7612851d840d04503f8743f11ed51810f7071d",
+            "results/efe/models/fusion/evolution_kissme/seed-123/validation.parquet": "080280ad61ce275201ce6dd1d1812647ca1a5f4938c0f5544fcb6ecc77a56517"
+          }
+        },
+        "2026": {
+          "program_id": "fusion-e24",
+          "threshold": 0.06482969587961462,
+          "validation": {
+            "n": 1200,
+            "positives": 600,
+            "negatives": 600,
+            "threshold": 0.06482969587961462,
+            "auc": 0.9203138888888889,
+            "balanced_accuracy": 0.8583333333333334,
+            "accuracy": 0.8583333333333333,
+            "f1": 0.859271523178808,
+            "far": 0.14833333333333334,
+            "frr": 0.135,
+            "eer": 0.145
+          },
+          "fit_seconds": 0.893098667031154,
+          "validation_seconds": 0.5028422090690583,
+          "bytes": 4320191,
+          "swap_reload_max_abs": 0.0,
+          "sha256": {
+            "results/efe/models/fusion/evolution_kissme/seed-2026/model.joblib": "becf8c7b0b9134697a130c2fd3abc66f9dacf22f2f375af2aaa21a6e0c6f17e5",
+            "results/efe/models/fusion/evolution_kissme/seed-2026/validation.parquet": "16cfa5e040464693e93236aaa4942f8d44392a389857b1ba8e07227910f85e76"
+          }
+        }
+      }
+    }
+  },
+  "selected": {
+    "classic": {
+      "arm": "evolution_kissme",
+      "mean_validation": {
+        "previous": [
+          0.8211111111111111,
+          0.8903925925925926,
+          1
+        ],
+        "raw": [
+          0.7416666666666666,
+          0.8126277777777778,
+          0
+        ],
+        "manual": [
+          0.7616666666666667,
+          0.8310731481481483,
+          0
+        ],
+        "random": [
+          0.7575,
+          0.8279564814814816,
+          0
+        ],
+        "oneshot": [
+          0.7588888888888888,
+          0.8308064814814814,
+          0
+        ],
+        "evolution": [
+          0.7741666666666666,
+          0.841899074074074,
+          0
+        ],
+        "raw_kissme": [
+          0.8183333333333334,
+          0.8886657407407408,
+          0
+        ],
+        "evolution_kissme": [
+          0.8238888888888889,
+          0.8936527777777777,
+          0
+        ]
+      },
+      "previous_model": "E2_classic_kissme_svm"
+    },
+    "fusion": {
+      "arm": "evolution_kissme",
+      "mean_validation": {
+        "previous": [
+          0.7761111111111111,
+          0.846888888888889,
+          1
+        ],
+        "raw": [
+          0.7761111111111111,
+          0.846888888888889,
+          0
+        ],
+        "manual": [
+          0.7841666666666667,
+          0.857400925925926,
+          0
+        ],
+        "random": [
+          0.7833333333333333,
+          0.8580537037037037,
+          0
+        ],
+        "oneshot": [
+          0.7761111111111111,
+          0.8492731481481481,
+          0
+        ],
+        "evolution": [
+          0.7905555555555557,
+          0.8653472222222223,
+          0
+        ],
+        "raw_kissme": [
+          0.8536111111111112,
+          0.9193555555555557,
+          0
+        ],
+        "evolution_kissme": [
+          0.8572222222222222,
+          0.9226768518518518,
+          0
+        ]
+      },
+      "previous_model": "fusion_dinov2_svm"
+    }
+  },
+  "inputs": {
+    "configs/efe.yaml": "3c7d55a51a33fcf46553a44bb34594e1aea1cca8f2dd319d1f05813f4ee944c0",
+    "results/efe/inner_winners.json": "c2f61dabaaf5fca102271497b667408be0d92524c7213c488f9ab42484a12fbc",
+    "results/cohort_lock.json": "d6b69c98d2b9eb9ab879ed4d9ea1a0328ca119833c83afa4d027a944bb4c8a36",
+    "splits/archive_pilot/protocol.json": "63a679f1736c1abddaf48e82415b7b5e008ec83ce9d8686ac24c592a396e9076",
+    "splits/archive_pilot/images.csv": "20706aab7de884e7d7cb6fd74fa5d42c4c35b7ad936d1e1c9345804748a92e83",
+    "splits/archive_pilot/val.csv": "10fdb7485c3357cf4a9ad65677a48517fceda2ecb695b880e707d0bdef22e6c7",
+    "splits/archive_pilot/train_42.csv": "ed6c9cf3d1df3176e0621dc0a8003370c8856fcf6fa5e9de9258b4031b930eec",
+    "splits/archive_pilot/train_123.csv": "b1125316cb4132492e8cf5539310a84d54e6b0aa7129a07c0e9d8ec2e21642af",
+    "splits/archive_pilot/train_2026.csv": "420f29c7cc80a2f2941c3375efe4a51508a61d9ec85146457c90c20b0cc610ad",
+    "bambooscribe/efe_design.py": "748f49c93a6b89b91c69a709435b319c6421f86270897d9b2d6ad5c00677675e",
+    "bambooscribe/efe_eval.py": "f445a6ab7a56b254e8653b32257d3b075e5e28890c01b4e63a152b0331ab6fae",
+    "bambooscribe/efe_search.py": "4e4e476ddaf8a59d1f50c35cd9b72c817087d5501b5905181bffc8396075e115",
+    "bambooscribe/efe_outer.py": "7b6b5e739a5524fe586d334ad66b67485f707346ed4ffdc0f7edd643fd22838e",
+    "bambooscribe/evolutionary_features.py": "27a60f9f224788b6addcae8d50666cb1914f2c850aa65302c45a18514e34240e",
+    "bambooscribe/experiment.py": "09963ba6beb517b950d51f66f5abbc72582ab5bc5772aca76c516bc59a5f1ccb",
+    "bambooscribe/model.py": "ba8e5411eb040629d17b692d96915cc4ec0c56fdc0165709a64e42af76775c27",
+    "bambooscribe/metric_learning.py": "f786f614bc5a77ddaa503dd4a654e800a7ce7b07c667f94be843f9533cf0a71f",
+    "results/efe/candidate_archive.jsonl": "ef0447f8626f8b45696e4df10c288db4c4b31ff5d346c88aba139cc0664eee8a",
+    "splits/efe_inner/protocol.json": "f9a6fefcb19622aa5cb5ec3635bdbf025611e8739217e78b03b00b13c2a65efd",
+    "results/efe/design_locks/fixed.json": "ebc2913a6b6d7c445f771dcd064a5291649d84616cbe7eb27588c6b1a56cee7b",
+    "results/efe/design_locks/oneshot.json": "3f434744062284d02218085e27b9214572c7542a9ebfcba079e2cfc4c8f117e7",
+    "results/efe/design_locks/random.json": "5f879aba4c91c4e17f08eeeba62cad90613df7418afee31e6203e2f5b0912aed",
+    "results/efe/design_locks/round1.json": "c1560cf347e20292cd53d1156f5559fe3005fe9cd181b4b4f444c0c2d069cb80",
+    "results/efe/design_locks/round2.json": "c0ea7ee31bca66cd2266f46a7bb1b467f13fa9b38873a3e6a6944f4a955a8344",
+    "results/efe/design_locks/round3.json": "4ff56a6a3ce16857a585ad1654bc00e8f8e2e8c0aa8ac4948927ec6896f795a9",
+    "configs/efe/classic/fixed.json": "c00865489a6272f29c0b0b3808a424f17367e3d16b0e4256c68877c415eed67e",
+    "configs/efe/classic/oneshot.json": "005268cb63f8393ae35272cab607c4485237821c9da0355e4bc1a06b3d7c4270",
+    "configs/efe/classic/random.json": "fd292feba6b04bc41d383e6bcf1f07ff25cdd9efdce7405aaf62126094a4368f",
+    "configs/efe/classic/round1.json": "1832ced4b62a8fe1f9e4f0f8218fc71067380c38980e64037125bcab7d533fd5",
+    "configs/efe/classic/round2.json": "80876fd0a33d0b687f26d0ebd4c3a9ae35cfe12604091c449a8bfaa0e47d5de9",
+    "configs/efe/classic/round3.json": "661fd22f34b606512759490a8156069ffd8747346686800016ed56f23ebbf539",
+    "configs/efe/fusion/fixed.json": "4c4b0f1c1c7182c9792ff9b03a0bd2899dca4cae66c2e1bd3aa92032cd06a497",
+    "configs/efe/fusion/oneshot.json": "f210272c3406ed209126047b32059d66898447c58e0d68a85e6626d0633eb88a",
+    "configs/efe/fusion/random.json": "6d2a39d15fe5b84a96e362e3da4cd38deef57175ee776a02526649af3bf37196",
+    "configs/efe/fusion/round1.json": "22a8e15a5aa4d1a9d56ee9e1dbcb36ef92da92a6d3cc1bd039f8cb7f2bec93d3",
+    "configs/efe/fusion/round2.json": "76afe96d9f65bef0cd5e6e25d90f9f1f9dc262288b71c8056b635e6d5475bd7f",
+    "configs/efe/fusion/round3.json": "e0cbb14b6d2e43913f07e923fc5aa3301aacb86c376fca46f626c28fa732dd1d"
+  },
+  "caches": {
+    "classic": "1929103ef04bfb40a25ae9345cd16e92cc68c028a4f8ab3f9be7e212d2922f63",
+    "dinov2": "f1084d243ef9975d22b0d31406b5b38141fb188d826e1231564b746297bf590e"
+  },
+  "test_manifests": {
+    "test_balanced": "6ae99d618cb7ca96e83bd79398ed9eb860ac59bbf7e8d9fa0f3c727b82e8b0b1",
+    "test_natural": "0b0bfd09382bd7abc6761eb82d5da74dad05200166736fdcfab42513e3f0ece6"
+  },
+  "threshold_rule": "maximize per-seed validation BA"
+}

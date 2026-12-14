@@ -1,0 +1,722 @@
+{
+  "lock_sha256": "4093560a40d802ab4af52fbd4433156f03accd1fc9e35a5e0df62367e8d70e37",
+  "inner_winners": [
+    {
+      "route": "classic",
+      "arm": "random",
+      "id": "classic-r08",
+      "folds": 3,
+      "max_error": 0.0
+    },
+    {
+      "route": "classic",
+      "arm": "oneshot",
+      "id": "classic-o27",
+      "folds": 3,
+      "max_error": 0.0
+    },
+    {
+      "route": "classic",
+      "arm": "evolution",
+      "id": "classic-e26",
+      "folds": 3,
+      "max_error": 0.0
+    },
+    {
+      "route": "fusion",
+      "arm": "random",
+      "id": "fusion-r25",
+      "folds": 3,
+      "max_error": 0.0
+    },
+    {
+      "route": "fusion",
+      "arm": "oneshot",
+      "id": "fusion-o08",
+      "folds": 3,
+      "max_error": 0.0
+    },
+    {
+      "route": "fusion",
+      "arm": "evolution",
+      "id": "fusion-e24",
+      "folds": 3,
+      "max_error": 0.0
+    }
+  ],
+  "replayed_scores": 201600,
+  "outputs": [
+    {
+      "split": "test_balanced",
+      "route": "classic",
+      "arm": "raw",
+      "seed": 42,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "classic",
+      "arm": "raw",
+      "seed": 123,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "classic",
+      "arm": "raw",
+      "seed": 2026,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "classic",
+      "arm": "manual",
+      "seed": 42,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "classic",
+      "arm": "manual",
+      "seed": 123,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "classic",
+      "arm": "manual",
+      "seed": 2026,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "classic",
+      "arm": "random",
+      "seed": 42,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "classic",
+      "arm": "random",
+      "seed": 123,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "classic",
+      "arm": "random",
+      "seed": 2026,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "classic",
+      "arm": "oneshot",
+      "seed": 42,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "classic",
+      "arm": "oneshot",
+      "seed": 123,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "classic",
+      "arm": "oneshot",
+      "seed": 2026,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "classic",
+      "arm": "evolution",
+      "seed": 42,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "classic",
+      "arm": "evolution",
+      "seed": 123,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "classic",
+      "arm": "evolution",
+      "seed": 2026,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "classic",
+      "arm": "raw_kissme",
+      "seed": 42,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "classic",
+      "arm": "raw_kissme",
+      "seed": 123,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "classic",
+      "arm": "raw_kissme",
+      "seed": 2026,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "classic",
+      "arm": "evolution_kissme",
+      "seed": 42,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "classic",
+      "arm": "evolution_kissme",
+      "seed": 123,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "classic",
+      "arm": "evolution_kissme",
+      "seed": 2026,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "fusion",
+      "arm": "raw",
+      "seed": 42,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "fusion",
+      "arm": "raw",
+      "seed": 123,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "fusion",
+      "arm": "raw",
+      "seed": 2026,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "fusion",
+      "arm": "manual",
+      "seed": 42,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "fusion",
+      "arm": "manual",
+      "seed": 123,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "fusion",
+      "arm": "manual",
+      "seed": 2026,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "fusion",
+      "arm": "random",
+      "seed": 42,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "fusion",
+      "arm": "random",
+      "seed": 123,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "fusion",
+      "arm": "random",
+      "seed": 2026,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "fusion",
+      "arm": "oneshot",
+      "seed": 42,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "fusion",
+      "arm": "oneshot",
+      "seed": 123,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "fusion",
+      "arm": "oneshot",
+      "seed": 2026,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "fusion",
+      "arm": "evolution",
+      "seed": 42,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "fusion",
+      "arm": "evolution",
+      "seed": 123,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "fusion",
+      "arm": "evolution",
+      "seed": 2026,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "fusion",
+      "arm": "raw_kissme",
+      "seed": 42,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "fusion",
+      "arm": "raw_kissme",
+      "seed": 123,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "fusion",
+      "arm": "raw_kissme",
+      "seed": 2026,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "fusion",
+      "arm": "evolution_kissme",
+      "seed": 42,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "fusion",
+      "arm": "evolution_kissme",
+      "seed": 123,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_balanced",
+      "route": "fusion",
+      "arm": "evolution_kissme",
+      "seed": 2026,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "classic",
+      "arm": "raw",
+      "seed": 42,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "classic",
+      "arm": "raw",
+      "seed": 123,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "classic",
+      "arm": "raw",
+      "seed": 2026,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "classic",
+      "arm": "manual",
+      "seed": 42,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "classic",
+      "arm": "manual",
+      "seed": 123,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "classic",
+      "arm": "manual",
+      "seed": 2026,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "classic",
+      "arm": "random",
+      "seed": 42,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "classic",
+      "arm": "random",
+      "seed": 123,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "classic",
+      "arm": "random",
+      "seed": 2026,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "classic",
+      "arm": "oneshot",
+      "seed": 42,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "classic",
+      "arm": "oneshot",
+      "seed": 123,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "classic",
+      "arm": "oneshot",
+      "seed": 2026,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "classic",
+      "arm": "evolution",
+      "seed": 42,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "classic",
+      "arm": "evolution",
+      "seed": 123,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "classic",
+      "arm": "evolution",
+      "seed": 2026,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "classic",
+      "arm": "raw_kissme",
+      "seed": 42,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "classic",
+      "arm": "raw_kissme",
+      "seed": 123,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "classic",
+      "arm": "raw_kissme",
+      "seed": 2026,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "classic",
+      "arm": "evolution_kissme",
+      "seed": 42,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "classic",
+      "arm": "evolution_kissme",
+      "seed": 123,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "classic",
+      "arm": "evolution_kissme",
+      "seed": 2026,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "fusion",
+      "arm": "raw",
+      "seed": 42,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "fusion",
+      "arm": "raw",
+      "seed": 123,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "fusion",
+      "arm": "raw",
+      "seed": 2026,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "fusion",
+      "arm": "manual",
+      "seed": 42,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "fusion",
+      "arm": "manual",
+      "seed": 123,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "fusion",
+      "arm": "manual",
+      "seed": 2026,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "fusion",
+      "arm": "random",
+      "seed": 42,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "fusion",
+      "arm": "random",
+      "seed": 123,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "fusion",
+      "arm": "random",
+      "seed": 2026,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "fusion",
+      "arm": "oneshot",
+      "seed": 42,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "fusion",
+      "arm": "oneshot",
+      "seed": 123,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "fusion",
+      "arm": "oneshot",
+      "seed": 2026,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "fusion",
+      "arm": "evolution",
+      "seed": 42,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "fusion",
+      "arm": "evolution",
+      "seed": 123,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "fusion",
+      "arm": "evolution",
+      "seed": 2026,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "fusion",
+      "arm": "raw_kissme",
+      "seed": 42,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "fusion",
+      "arm": "raw_kissme",
+      "seed": 123,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "fusion",
+      "arm": "raw_kissme",
+      "seed": 2026,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "fusion",
+      "arm": "evolution_kissme",
+      "seed": 42,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "fusion",
+      "arm": "evolution_kissme",
+      "seed": 123,
+      "pairs": 2400,
+      "max_error": 0.0
+    },
+    {
+      "split": "test_natural",
+      "route": "fusion",
+      "arm": "evolution_kissme",
+      "seed": 2026,
+      "pairs": 2400,
+      "max_error": 0.0
+    }
+  ]
+}

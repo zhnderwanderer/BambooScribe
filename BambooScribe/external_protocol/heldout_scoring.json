@@ -1,0 +1,15 @@
+{
+  "cohort_lock_sha256": "d6b69c98d2b9eb9ab879ed4d9ea1a0328ca119833c83afa4d027a944bb4c8a36",
+  "coverage_sha256": "a819d1ab468f8238fe5ac40a6fe8a178a878b443ffc90a9e55573a2d0ef963e8",
+  "metrics_sha256": "abb3278533aa9ed56509c2f99c3f8bf1b3e22da8ae4ff2647b7cb705e555d74a",
+  "source_rows": "external_protocol/final_coverage_rows.csv",
+  "unique_pairs": "external_protocol/final_coverage_unique.csv",
+  "predictions_sha256": {
+    "classic_123.parquet": "bf99b8f4429c52176b61f5f8c19656b55dd4027077cbb27ce9c0296c99c8e196",
+    "classic_2026.parquet": "3d77c0bdd85412aee25b0a6aca0f3109535becc8483301435cfcc831bb729950",
+    "classic_42.parquet": "afb42e7ac7d6503e76ea5c7174ec607e05b3094403e7ab8ee4ab720df7d3e365",
+    "frozen_123.parquet": "57132524afc3d3c0f79a5ec63c418c4798714804eb24d708addd0df5a54c1319",
+    "frozen_2026.parquet": "8a937554148888662f86d3ac840d1889a4f7b0e472fc1d7189d98215a26adeef",
+    "frozen_42.parquet": "0cec005b51fe26a8b21b2ad581acae3746d4d06f182db7b050580873ad396996"
+  }
+}

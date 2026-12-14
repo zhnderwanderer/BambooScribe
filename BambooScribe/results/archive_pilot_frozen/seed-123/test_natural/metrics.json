@@ -1,0 +1,67 @@
+{
+  "models": {
+    "resnet50_svm": {
+      "n": 2400,
+      "positives": 358,
+      "negatives": 2042,
+      "threshold": -0.19287817298509435,
+      "auc": 0.5912814143215929,
+      "balanced_accuracy": 0.5485106068647783,
+      "accuracy": 0.52375,
+      "f1": 0.267777065983344,
+      "far": 0.48677766895200786,
+      "frr": 0.4162011173184358,
+      "eer": 0.4397649363369246,
+      "score_seconds": 0.35218554199673235,
+      "accuracy_at_zero": 0.6120833333333333
+    },
+    "fusion_resnet50_svm": {
+      "n": 2400,
+      "positives": 358,
+      "negatives": 2042,
+      "threshold": -0.09941511743831231,
+      "auc": 0.6402475391088811,
+      "balanced_accuracy": 0.6069605327234227,
+      "accuracy": 0.5683333333333334,
+      "f1": 0.31390728476821195,
+      "far": 0.44809010773751223,
+      "frr": 0.33798882681564246,
+      "eer": 0.3938547486033519,
+      "score_seconds": 0.8031886249082163,
+      "accuracy_at_zero": 0.6083333333333333
+    },
+    "dinov2_svm": {
+      "n": 2400,
+      "positives": 358,
+      "negatives": 2042,
+      "threshold": 0.15254319297564117,
+      "auc": 0.5982017301473526,
+      "balanced_accuracy": 0.5754709754375982,
+      "accuracy": 0.6166666666666667,
+      "f1": 0.2868217054263566,
+      "far": 0.36581782566111654,
+      "frr": 0.4832402234636871,
+      "eer": 0.4301675977653632,
+      "score_seconds": 0.3212937079370022,
+      "accuracy_at_zero": 0.5608333333333333
+    },
+    "fusion_dinov2_svm": {
+      "n": 2400,
+      "positives": 358,
+      "negatives": 2042,
+      "threshold": 0.029951738001990927,
+      "auc": 0.6460461591494812,
+      "balanced_accuracy": 0.6082203885991935,
+      "accuracy": 0.5979166666666667,
+      "f1": 0.3160878809355067,
+      "far": 0.40646425073457393,
+      "frr": 0.3770949720670391,
+      "eer": 0.3910614525139665,
+      "score_seconds": 0.7082210419466719,
+      "accuracy_at_zero": 0.5820833333333333
+    }
+  },
+  "test_pairs": "splits/archive_pilot/test_natural.csv",
+  "test_pairs_sha256": "0b0bfd09382bd7abc6761eb82d5da74dad05200166736fdcfab42513e3f0ece6",
+  "validation_lock_sha256": "4dbf0030de9a035bc812926a45434f29555ca5762152887e166eb46a6248f3e3"
+}

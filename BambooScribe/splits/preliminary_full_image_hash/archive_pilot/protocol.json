@@ -1,0 +1,59 @@
+{
+  "protocol": "archive_pilot",
+  "split_seed": 42,
+  "train_seeds": [
+    42,
+    123,
+    2026
+  ],
+  "val_seed": 271,
+  "test_balanced_seed": 811,
+  "test_natural_seed": 1279,
+  "metadata_sha256": "dec223120d0e09dcaca5462636fe26680e3af8ecb74b5e8ec65f5081c4ae9c4a",
+  "image_counts": {
+    "test": 1536,
+    "train": 1466,
+    "val": 367
+  },
+  "excluded": {
+    "other_copy_in_family": 8,
+    "spans_archive_folders": 2
+  },
+  "pair_counts": {
+    "val": {
+      "0": 600,
+      "1": 600
+    },
+    "test_balanced": {
+      "1": 1200,
+      "0": 1200
+    },
+    "test_natural": {
+      "0": 1994,
+      "1": 406
+    },
+    "train_42": {
+      "0": 1500,
+      "1": 1500
+    },
+    "train_123": {
+      "1": 1500,
+      "0": 1500
+    },
+    "train_2026": {
+      "1": 1500,
+      "0": 1500
+    }
+  },
+  "sha256": {
+    "counts.csv": "57cdaff53a13854abaa7650e2c8c48461aa9e633798ca4261ede398e11e1c5fd",
+    "excluded.csv": "1fe16d1550d625e521d5b80d4c02267877632a09b90a304c6e262e11a10a736e",
+    "images.csv": "2e44a3b78482b4557541e374fdde5eee41cc915ed367768065158dfa52e0e52f",
+    "test_balanced.csv": "44a3046269f10cb3e0240f86fd4e47e30877ea204bc689a376bdcc1755f44d38",
+    "test_natural.csv": "89c1532a5f2b5abf5308c2480145d9e4764a1645ff5a54db09f2858aae774a9c",
+    "train_123.csv": "e961a884a0344315df3a12cf67bbbed83e986edbb924c22a6d46ff9b240706f9",
+    "train_2026.csv": "7f7d720237735b7c95c62e806b29bfd95bca072a42bb9c4921db5e8e5bcaad86",
+    "train_42.csv": "e2c54c6ff157c91edfb6aa0f1c04e318deed419c1fd2c18594fcc0f5acdd7457",
+    "val.csv": "a79113308b358085b07adb51fb9eaa7b91109d09706c355e118f8f10cd132543"
+  }
+}

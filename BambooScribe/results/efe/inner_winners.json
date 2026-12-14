@@ -1,0 +1,422 @@
+{
+  "classic": {
+    "random": {
+      "id": "classic-r08",
+      "program": [
+        "lbp_fine_intersection_loss",
+        "contour_direction_chi2",
+        "hog_block_chi2_mean",
+        "width_iqr_rel",
+        "mul(hog_block_chi2_mean,lbp_coarse_hellinger_q75)",
+        "contour_turn_chi2",
+        "largest_component_abs"
+      ],
+      "stage": "random",
+      "mean_auc": 0.8268111111111112,
+      "mean_ba": 0.7483333333333334,
+      "std_auc": 0.00959081994203277,
+      "folds": [
+        {
+          "fold": 0,
+          "auc": 0.8362888888888889,
+          "balanced_accuracy": 0.7466666666666666,
+          "features": 193,
+          "program_features": 7,
+          "feature_names": [
+            "lbp_fine_intersection_loss",
+            "contour_direction_chi2",
+            "hog_block_chi2_mean",
+            "width_iqr_rel",
+            "mul(hog_block_chi2_mean,lbp_coarse_hellinger_q75)",
+            "contour_turn_chi2",
+            "largest_component_abs"
+          ],
+          "seconds": 0.25391133304219693
+        },
+        {
+          "fold": 1,
+          "auc": 0.8171111111111111,
+          "balanced_accuracy": 0.745,
+          "features": 193,
+          "program_features": 7,
+          "feature_names": [
+            "lbp_fine_intersection_loss",
+            "contour_direction_chi2",
+            "hog_block_chi2_mean",
+            "width_iqr_rel",
+            "mul(hog_block_chi2_mean,lbp_coarse_hellinger_q75)",
+            "contour_turn_chi2",
+            "largest_component_abs"
+          ],
+          "seconds": 0.2751290409360081
+        },
+        {
+          "fold": 2,
+          "auc": 0.8270333333333334,
+          "balanced_accuracy": 0.7533333333333334,
+          "features": 193,
+          "program_features": 7,
+          "feature_names": [
+            "lbp_fine_intersection_loss",
+            "contour_direction_chi2",
+            "hog_block_chi2_mean",
+            "width_iqr_rel",
+            "mul(hog_block_chi2_mean,lbp_coarse_hellinger_q75)",
+            "contour_turn_chi2",
+            "largest_component_abs"
+          ],
+          "seconds": 0.25754962500650436
+        }
+      ],
+      "trial": 8
+    },
+    "oneshot": {
+      "id": "classic-o27",
+      "program": [
+        "hog_block_hellinger_mean",
+        "lbp_fine_hellinger_mean",
+        "lbp_coarse_hellinger_mean",
+        "width_mean_rel",
+        "contour_direction_hellinger",
+        "contour_turn_hellinger",
+        "component_count_rel",
+        "largest_component_abs"
+      ],
+      "stage": "oneshot",
+      "mean_auc": 0.828788888888889,
+      "mean_ba": 0.7488888888888888,
+      "std_auc": 0.009459288987452899,
+      "folds": [
+        {
+          "fold": 0,
+          "auc": 0.8373111111111111,
+          "balanced_accuracy": 0.7383333333333333,
+          "features": 194,
+          "program_features": 8,
+          "feature_names": [
+            "hog_block_hellinger_mean",
+            "lbp_fine_hellinger_mean",
+            "lbp_coarse_hellinger_mean",
+            "width_mean_rel",
+            "contour_direction_hellinger",
+            "contour_turn_hellinger",
+            "component_count_rel",
+            "largest_component_abs"
+          ],
+          "seconds": 0.30107266607228667
+        },
+        {
+          "fold": 1,
+          "auc": 0.8186111111111112,
+          "balanced_accuracy": 0.7516666666666667,
+          "features": 194,
+          "program_features": 8,
+          "feature_names": [
+            "hog_block_hellinger_mean",
+            "lbp_fine_hellinger_mean",
+            "lbp_coarse_hellinger_mean",
+            "width_mean_rel",
+            "contour_direction_hellinger",
+            "contour_turn_hellinger",
+            "component_count_rel",
+            "largest_component_abs"
+          ],
+          "seconds": 0.27785637497436255
+        },
+        {
+          "fold": 2,
+          "auc": 0.8304444444444445,
+          "balanced_accuracy": 0.7566666666666667,
+          "features": 194,
+          "program_features": 8,
+          "feature_names": [
+            "hog_block_hellinger_mean",
+            "lbp_fine_hellinger_mean",
+            "lbp_coarse_hellinger_mean",
+            "width_mean_rel",
+            "contour_direction_hellinger",
+            "contour_turn_hellinger",
+            "component_count_rel",
+            "largest_component_abs"
+          ],
+          "seconds": 0.3250180420000106
+        }
+      ],
+      "trial": 27
+    },
+    "evolution": {
+      "id": "classic-e26",
+      "program": [
+        "width_mean_rel",
+        "contour_turn_hellinger",
+        "lbp_fine_hellinger_mean",
+        "lbp_coarse_hellinger_mean",
+        "gap(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",
+        "rel(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",
+        "mul(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",
+        "sqrt(contour_turn_hellinger)"
+      ],
+      "stage": "round3",
+      "mean_auc": 0.837362962962963,
+      "mean_ba": 0.7661111111111111,
+      "std_auc": 0.008997155471834627,
+      "folds": [
+        {
+          "fold": 0,
+          "auc": 0.8460000000000001,
+          "balanced_accuracy": 0.7666666666666666,
+          "features": 194,
+          "program_features": 8,
+          "feature_names": [
+            "width_mean_rel",
+            "contour_turn_hellinger",
+            "lbp_fine_hellinger_mean",
+            "lbp_coarse_hellinger_mean",
+            "gap(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",
+            "rel(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",
+            "mul(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",
+            "sqrt(contour_turn_hellinger)"
+          ],
+          "seconds": 0.6860347089823335
+        },
+        {
+          "fold": 1,
+          "auc": 0.8280444444444444,
+          "balanced_accuracy": 0.7633333333333334,
+          "features": 194,
+          "program_features": 8,
+          "feature_names": [
+            "width_mean_rel",
+            "contour_turn_hellinger",
+            "lbp_fine_hellinger_mean",
+            "lbp_coarse_hellinger_mean",
+            "gap(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",
+            "rel(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",
+            "mul(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",
+            "sqrt(contour_turn_hellinger)"
+          ],
+          "seconds": 0.28322129196021706
+        },
+        {
+          "fold": 2,
+          "auc": 0.8380444444444446,
+          "balanced_accuracy": 0.7683333333333333,
+          "features": 194,
+          "program_features": 8,
+          "feature_names": [
+            "width_mean_rel",
+            "contour_turn_hellinger",
+            "lbp_fine_hellinger_mean",
+            "lbp_coarse_hellinger_mean",
+            "gap(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",
+            "rel(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",
+            "mul(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",
+            "sqrt(contour_turn_hellinger)"
+          ],
+          "seconds": 0.29793658410198987
+        }
+      ],
+      "trial": 26
+    }
+  },
+  "fusion": {
+    "random": {
+      "id": "fusion-r25",
+      "program": [
+        "component_count_rel",
+        "sq(contour_turn_hellinger)",
+        "mean(hog_block_intersection_loss,lbp_fine_hellinger_mean)",
+        "lbp_fine_hellinger_mean",
+        "sqrt(hog_block_intersection_loss)",
+        "sqrt(width_mean_rel)"
+      ],
+      "stage": "random",
+      "mean_auc": 0.8478555555555555,
+      "mean_ba": 0.775,
+      "std_auc": 0.015284669152818202,
+      "folds": [
+        {
+          "fold": 0,
+          "auc": 0.8589555555555556,
+          "balanced_accuracy": 0.7683333333333333,
+          "features": 256,
+          "program_features": 6,
+          "feature_names": [
+            "component_count_rel",
+            "sq(contour_turn_hellinger)",
+            "mean(hog_block_intersection_loss,lbp_fine_hellinger_mean)",
+            "lbp_fine_hellinger_mean",
+            "sqrt(hog_block_intersection_loss)",
+            "sqrt(width_mean_rel)"
+          ],
+          "seconds": 0.32290916703641415
+        },
+        {
+          "fold": 1,
+          "auc": 0.8304222222222222,
+          "balanced_accuracy": 0.7716666666666667,
+          "features": 256,
+          "program_features": 6,
+          "feature_names": [
+            "component_count_rel",
+            "sq(contour_turn_hellinger)",
+            "mean(hog_block_intersection_loss,lbp_fine_hellinger_mean)",
+            "lbp_fine_hellinger_mean",
+            "sqrt(hog_block_intersection_loss)",
+            "sqrt(width_mean_rel)"
+          ],
+          "seconds": 0.3016464590327814
+        },
+        {
+          "fold": 2,
+          "auc": 0.8541888888888889,
+          "balanced_accuracy": 0.7849999999999999,
+          "features": 256,
+          "program_features": 6,
+          "feature_names": [
+            "component_count_rel",
+            "sq(contour_turn_hellinger)",
+            "mean(hog_block_intersection_loss,lbp_fine_hellinger_mean)",
+            "lbp_fine_hellinger_mean",
+            "sqrt(hog_block_intersection_loss)",
+            "sqrt(width_mean_rel)"
+          ],
+          "seconds": 0.2969137909822166
+        }
+      ],
+      "trial": 25
+    },
+    "oneshot": {
+      "id": "fusion-o08",
+      "program": [
+        "dinov2_l2_rel",
+        "lbp_fine_hellinger_mean",
+        "lbp_coarse_hellinger_mean",
+        "mean(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)"
+      ],
+      "stage": "oneshot",
+      "mean_auc": 0.8453148148148149,
+      "mean_ba": 0.7722222222222221,
+      "std_auc": 0.014980531948117194,
+      "folds": [
+        {
+          "fold": 0,
+          "auc": 0.8579777777777778,
+          "balanced_accuracy": 0.7683333333333333,
+          "features": 254,
+          "program_features": 4,
+          "feature_names": [
+            "dinov2_l2_rel",
+            "lbp_fine_hellinger_mean",
+            "lbp_coarse_hellinger_mean",
+            "mean(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)"
+          ],
+          "seconds": 0.8056433750316501
+        },
+        {
+          "fold": 1,
+          "auc": 0.8287777777777778,
+          "balanced_accuracy": 0.77,
+          "features": 254,
+          "program_features": 4,
+          "feature_names": [
+            "dinov2_l2_rel",
+            "lbp_fine_hellinger_mean",
+            "lbp_coarse_hellinger_mean",
+            "mean(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)"
+          ],
+          "seconds": 0.7334578329464421
+        },
+        {
+          "fold": 2,
+          "auc": 0.849188888888889,
+          "balanced_accuracy": 0.7783333333333333,
+          "features": 254,
+          "program_features": 4,
+          "feature_names": [
+            "dinov2_l2_rel",
+            "lbp_fine_hellinger_mean",
+            "lbp_coarse_hellinger_mean",
+            "mean(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)"
+          ],
+          "seconds": 0.5169582499656826
+        }
+      ],
+      "trial": 8
+    },
+    "evolution": {
+      "id": "fusion-e24",
+      "program": [
+        "mul(dinov2_cosine,contour_turn_hellinger)",
+        "mul(dinov2_l2_rel,width_quantiles_rel_mean)",
+        "gap(dinov2_cosine,hog_block_hellinger_q75)",
+        "lbp_fine_hellinger_mean",
+        "lbp_coarse_hellinger_mean",
+        "gap(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",
+        "rel(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",
+        "contour_turn_chi2"
+      ],
+      "stage": "round3",
+      "mean_auc": 0.8523296296296298,
+      "mean_ba": 0.7866666666666667,
+      "std_auc": 0.014518665437654132,
+      "folds": [
+        {
+          "fold": 0,
+          "auc": 0.8646222222222222,
+          "balanced_accuracy": 0.79,
+          "features": 258,
+          "program_features": 8,
+          "feature_names": [
+            "mul(dinov2_cosine,contour_turn_hellinger)",
+            "mul(dinov2_l2_rel,width_quantiles_rel_mean)",
+            "gap(dinov2_cosine,hog_block_hellinger_q75)",
+            "lbp_fine_hellinger_mean",
+            "lbp_coarse_hellinger_mean",
+            "gap(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",
+            "rel(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",
+            "contour_turn_chi2"
+          ],
+          "seconds": 0.6320899999700487
+        },
+        {
+          "fold": 1,
+          "auc": 0.8363111111111112,
+          "balanced_accuracy": 0.7783333333333333,
+          "features": 258,
+          "program_features": 8,
+          "feature_names": [
+            "mul(dinov2_cosine,contour_turn_hellinger)",
+            "mul(dinov2_l2_rel,width_quantiles_rel_mean)",
+            "gap(dinov2_cosine,hog_block_hellinger_q75)",
+            "lbp_fine_hellinger_mean",
+            "lbp_coarse_hellinger_mean",
+            "gap(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",
+            "rel(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",
+            "contour_turn_chi2"
+          ],
+          "seconds": 0.4165682499296963
+        },
+        {
+          "fold": 2,
+          "auc": 0.8560555555555556,
+          "balanced_accuracy": 0.7916666666666667,
+          "features": 258,
+          "program_features": 8,
+          "feature_names": [
+            "mul(dinov2_cosine,contour_turn_hellinger)",
+            "mul(dinov2_l2_rel,width_quantiles_rel_mean)",
+            "gap(dinov2_cosine,hog_block_hellinger_q75)",
+            "lbp_fine_hellinger_mean",
+            "lbp_coarse_hellinger_mean",
+            "gap(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",
+            "rel(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",
+            "contour_turn_chi2"
+          ],
+          "seconds": 0.5782739999704063
+        }
+      ],
+      "trial": 24
+    }
+  }
+}

@@ -1,0 +1,144 @@
+[
+  {
+    "id": "fusion-e11",
+    "program": [
+      "dinov2_l2_rel",
+      "lbp_fine_hellinger_mean",
+      "lbp_coarse_hellinger_mean",
+      "gap(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",
+      "width_quantiles_rel_mean",
+      "contour_turn_hellinger"
+    ],
+    "parent": "fusion-e05",
+    "change": "追加轮廓转折",
+    "rationale": "e05 AUC 0.84795 居首且 BA 三折标准差为零；e10 的转折量可补充笔形。"
+  },
+  {
+    "id": "fusion-e12",
+    "program": [
+      "dinov2_l2_rel",
+      "lbp_fine_hellinger_mean",
+      "lbp_coarse_hellinger_mean",
+      "gap(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",
+      "width_quantiles_rel_mean",
+      "contour_direction_hellinger"
+    ],
+    "parent": "fusion-e05",
+    "change": "追加轮廓方向",
+    "rationale": "沿 e05 只添方向，和只添转折的分支做可解释的近邻比较。"
+  },
+  {
+    "id": "fusion-e13",
+    "program": [
+      "dinov2_l2_rel",
+      "lbp_fine_hellinger_mean",
+      "lbp_coarse_hellinger_mean",
+      "gap(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",
+      "width_quantiles_rel_mean",
+      "hog_cosine",
+      "lbp_coarse_hellinger_q75"
+    ],
+    "parent": "fusion-e05",
+    "change": "嫁接 e10 的角度与粗纹理尾部",
+    "rationale": "e10 BA 0.77667 超过 e05 的 0.77167；尝试用其两项补强 e05。"
+  },
+  {
+    "id": "fusion-e14",
+    "program": [
+      "dinov2_l2_rel",
+      "lbp_fine_hellinger_mean",
+      "lbp_coarse_hellinger_mean",
+      "width_quantiles_rel_mean"
+    ],
+    "parent": "fusion-e05",
+    "change": "删除跨尺度差异",
+    "rationale": "e05 在弱折仍有 AUC 0.8334；检查精简至四列后能否保留表现。"
+  },
+  {
+    "id": "fusion-e15",
+    "program": [
+      "dinov2_l2_rel",
+      "lbp_fine_chi2_mean",
+      "lbp_coarse_chi2_mean",
+      "gap(lbp_fine_chi2_mean,lbp_coarse_chi2_mean)",
+      "width_quantiles_rel_mean"
+    ],
+    "parent": "fusion-e05",
+    "change": "改变双尺度距离",
+    "rationale": "在 e05 的全局分位宽度及冻结距离锚点上检验不同纹理直方图距离。"
+  },
+  {
+    "id": "fusion-e16",
+    "program": [
+      "dinov2_l2_rel",
+      "hog_cosine",
+      "lbp_fine_hellinger_mean",
+      "lbp_coarse_hellinger_q75",
+      "width_mean_rel",
+      "contour_direction_hellinger",
+      "contour_turn_hellinger",
+      "gap(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)"
+    ],
+    "parent": "fusion-e10",
+    "change": "以尺度差替代冻结角度",
+    "rationale": "e10 与 e05 的 AUC 相差 0.00115；用首名的尺度差替换两个冻结量之一。"
+  },
+  {
+    "id": "fusion-e17",
+    "program": [
+      "dinov2_cosine",
+      "lbp_fine_hellinger_mean",
+      "lbp_coarse_hellinger_mean",
+      "lbp_coarse_hellinger_q75",
+      "width_quantiles_rel_mean",
+      "contour_direction_hellinger",
+      "contour_turn_hellinger"
+    ],
+    "parent": "fusion-e10",
+    "change": "精简冻结项并整合两个父代的纹理",
+    "rationale": "e10 的 BA 最佳，保留其轮廓线索，同时借用 e05 的宽度汇总与粗尺度均值。"
+  },
+  {
+    "id": "fusion-e18",
+    "program": [
+      "dinov2_l2_rel",
+      "lbp_coarse_hellinger_q75",
+      "contour_turn_chi2",
+      "width_quantiles_rel_mean",
+      "sq(dinov2_cosine)",
+      "lbp_fine_hellinger_mean",
+      "lbp_coarse_hellinger_mean",
+      "gap(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)"
+    ],
+    "parent": "fusion-e09",
+    "change": "移除梯度尾部并添加双尺度纹理",
+    "rationale": "e09 AUC 0.84323 且标准差 0.01478，保留表现不同的父代再引入更稳定的 e05 表达。"
+  },
+  {
+    "id": "fusion-e19",
+    "program": [
+      "mul(dinov2_cosine,contour_turn_hellinger)",
+      "mul(dinov2_l2_rel,width_quantiles_rel_mean)",
+      "gap(dinov2_cosine,hog_block_hellinger_q75)",
+      "lbp_fine_hellinger_mean",
+      "lbp_coarse_hellinger_mean",
+      "gap(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)"
+    ],
+    "parent": "fusion-e06",
+    "change": "将 e05 的尺度表征加入仅交互父代",
+    "rationale": "e06 的紧凑交互达 0.84206，检验跨模态交互与多尺度直接量是否互补。"
+  },
+  {
+    "id": "fusion-e20",
+    "program": [
+      "dinov2_cosine",
+      "width_quantiles_rel_mean",
+      "lbp_fine_hellinger_mean",
+      "lbp_coarse_hellinger_mean",
+      "gap(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)"
+    ],
+    "parent": "fusion-e01",
+    "change": "将 e05 的双尺度纹理加入最短父代",
+    "rationale": "e01 两列达 0.83952，和 e05 对照可直接评估冻结角度与欧氏量替换的影响。"
+  }
+]

@@ -1,0 +1,1696 @@
+{
+  "method": "fixed HOG cosine; bottom quintile for positive pairs, top quintile for negative pairs",
+  "image_manifest_sha256": "20706aab7de884e7d7cb6fd74fa5d42c4c35b7ad936d1e1c9345804748a92e83",
+  "cache_sha256": "1929103ef04bfb40a25ae9345cd16e92cc68c028a4f8ab3f9be7e212d2922f63",
+  "train_images": 1441,
+  "endpoint_cap": "maximum original incidences per image within writer",
+  "target_percent": 25,
+  "seeds": {
+    "42": {
+      "target_slots": 750,
+      "replacements": 747,
+      "writer_max_reuse_baseline": {
+        "Bao Xun": 15,
+        "Bie Gua": 107,
+        "Cheng Wu": 15,
+        "Chu Ju": 13,
+        "Feng Xu Zhi Ming": 13,
+        "Guan Zhong": 7,
+        "Huang Men": 7,
+        "Liang Chen": 15,
+        "Ming Xun": 12,
+        "Shi Fa": 7,
+        "Yin Zhi": 9
+      },
+      "writer_max_reuse_mined": {
+        "Bao Xun": 15,
+        "Bie Gua": 107,
+        "Cheng Wu": 15,
+        "Chu Ju": 13,
+        "Feng Xu Zhi Ming": 13,
+        "Guan Zhong": 7,
+        "Huang Men": 7,
+        "Liang Chen": 15,
+        "Ming Xun": 12,
+        "Shi Fa": 7,
+        "Yin Zhi": 9
+      },
+      "strata": [
+        {
+          "writer_a": "Bao Xun",
+          "writer_b": "Bao Xun",
+          "stratum_size": 149,
+          "hard_slots": 37,
+          "hard_replacements": 37,
+          "candidate_pool": 617
+        },
+        {
+          "writer_a": "Bao Xun",
+          "writer_b": "Bie Gua",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 48
+        },
+        {
+          "writer_a": "Bao Xun",
+          "writer_b": "Cheng Wu",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 1138
+        },
+        {
+          "writer_a": "Bao Xun",
+          "writer_b": "Chu Ju",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 1486
+        },
+        {
+          "writer_a": "Bao Xun",
+          "writer_b": "Feng Xu Zhi Ming",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 1264
+        },
+        {
+          "writer_a": "Bao Xun",
+          "writer_b": "Guan Zhong",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 3698
+        },
+        {
+          "writer_a": "Bao Xun",
+          "writer_b": "Huang Men",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 3524
+        },
+        {
+          "writer_a": "Bao Xun",
+          "writer_b": "Liang Chen",
+          "stratum_size": 27,
+          "hard_slots": 6,
+          "hard_replacements": 6,
+          "candidate_pool": 1312
+        },
+        {
+          "writer_a": "Bao Xun",
+          "writer_b": "Ming Xun",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 1691
+        },
+        {
+          "writer_a": "Bao Xun",
+          "writer_b": "Shi Fa",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 3761
+        },
+        {
+          "writer_a": "Bao Xun",
+          "writer_b": "Yin Zhi",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 3603
+        },
+        {
+          "writer_a": "Bie Gua",
+          "writer_b": "Bie Gua",
+          "stratum_size": 3,
+          "hard_slots": 1,
+          "hard_replacements": 0,
+          "candidate_pool": 1
+        },
+        {
+          "writer_a": "Bie Gua",
+          "writer_b": "Cheng Wu",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 44
+        },
+        {
+          "writer_a": "Bie Gua",
+          "writer_b": "Chu Ju",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 57
+        },
+        {
+          "writer_a": "Bie Gua",
+          "writer_b": "Feng Xu Zhi Ming",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 48
+        },
+        {
+          "writer_a": "Bie Gua",
+          "writer_b": "Guan Zhong",
+          "stratum_size": 27,
+          "hard_slots": 6,
+          "hard_replacements": 6,
+          "candidate_pool": 141
+        },
+        {
+          "writer_a": "Bie Gua",
+          "writer_b": "Huang Men",
+          "stratum_size": 27,
+          "hard_slots": 6,
+          "hard_replacements": 6,
+          "candidate_pool": 134
+        },
+        {
+          "writer_a": "Bie Gua",
+          "writer_b": "Liang Chen",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 50
+        },
+        {
+          "writer_a": "Bie Gua",
+          "writer_b": "Ming Xun",
+          "stratum_size": 27,
+          "hard_slots": 6,
+          "hard_replacements": 6,
+          "candidate_pool": 65
+        },
+        {
+          "writer_a": "Bie Gua",
+          "writer_b": "Shi Fa",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 143
+        },
+        {
+          "writer_a": "Bie Gua",
+          "writer_b": "Yin Zhi",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 137
+        },
+        {
+          "writer_a": "Cheng Wu",
+          "writer_b": "Cheng Wu",
+          "stratum_size": 150,
+          "hard_slots": 37,
+          "hard_replacements": 37,
+          "candidate_pool": 512
+        },
+        {
+          "writer_a": "Cheng Wu",
+          "writer_b": "Chu Ju",
+          "stratum_size": 27,
+          "hard_slots": 6,
+          "hard_replacements": 6,
+          "candidate_pool": 1354
+        },
+        {
+          "writer_a": "Cheng Wu",
+          "writer_b": "Feng Xu Zhi Ming",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 1152
+        },
+        {
+          "writer_a": "Cheng Wu",
+          "writer_b": "Guan Zhong",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 3370
+        },
+        {
+          "writer_a": "Cheng Wu",
+          "writer_b": "Huang Men",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 3212
+        },
+        {
+          "writer_a": "Cheng Wu",
+          "writer_b": "Liang Chen",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 1196
+        },
+        {
+          "writer_a": "Cheng Wu",
+          "writer_b": "Ming Xun",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 1541
+        },
+        {
+          "writer_a": "Cheng Wu",
+          "writer_b": "Shi Fa",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 3428
+        },
+        {
+          "writer_a": "Cheng Wu",
+          "writer_b": "Yin Zhi",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 3284
+        },
+        {
+          "writer_a": "Chu Ju",
+          "writer_b": "Chu Ju",
+          "stratum_size": 150,
+          "hard_slots": 37,
+          "hard_replacements": 37,
+          "candidate_pool": 875
+        },
+        {
+          "writer_a": "Chu Ju",
+          "writer_b": "Feng Xu Zhi Ming",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 1504
+        },
+        {
+          "writer_a": "Chu Ju",
+          "writer_b": "Guan Zhong",
+          "stratum_size": 27,
+          "hard_slots": 6,
+          "hard_replacements": 6,
+          "candidate_pool": 4400
+        },
+        {
+          "writer_a": "Chu Ju",
+          "writer_b": "Huang Men",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 4193
+        },
+        {
+          "writer_a": "Chu Ju",
+          "writer_b": "Liang Chen",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 1561
+        },
+        {
+          "writer_a": "Chu Ju",
+          "writer_b": "Ming Xun",
+          "stratum_size": 27,
+          "hard_slots": 6,
+          "hard_replacements": 6,
+          "candidate_pool": 2012
+        },
+        {
+          "writer_a": "Chu Ju",
+          "writer_b": "Shi Fa",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 4475
+        },
+        {
+          "writer_a": "Chu Ju",
+          "writer_b": "Yin Zhi",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 4287
+        },
+        {
+          "writer_a": "Feng Xu Zhi Ming",
+          "writer_b": "Feng Xu Zhi Ming",
+          "stratum_size": 149,
+          "hard_slots": 37,
+          "hard_replacements": 37,
+          "candidate_pool": 632
+        },
+        {
+          "writer_a": "Feng Xu Zhi Ming",
+          "writer_b": "Guan Zhong",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 3744
+        },
+        {
+          "writer_a": "Feng Xu Zhi Ming",
+          "writer_b": "Huang Men",
+          "stratum_size": 27,
+          "hard_slots": 6,
+          "hard_replacements": 6,
+          "candidate_pool": 3568
+        },
+        {
+          "writer_a": "Feng Xu Zhi Ming",
+          "writer_b": "Liang Chen",
+          "stratum_size": 27,
+          "hard_slots": 6,
+          "hard_replacements": 6,
+          "candidate_pool": 1328
+        },
+        {
+          "writer_a": "Feng Xu Zhi Ming",
+          "writer_b": "Ming Xun",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 1712
+        },
+        {
+          "writer_a": "Feng Xu Zhi Ming",
+          "writer_b": "Shi Fa",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 3808
+        },
+        {
+          "writer_a": "Feng Xu Zhi Ming",
+          "writer_b": "Yin Zhi",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 3648
+        },
+        {
+          "writer_a": "Guan Zhong",
+          "writer_b": "Guan Zhong",
+          "stratum_size": 150,
+          "hard_slots": 38,
+          "hard_replacements": 38,
+          "candidate_pool": 5453
+        },
+        {
+          "writer_a": "Guan Zhong",
+          "writer_b": "Huang Men",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 10437
+        },
+        {
+          "writer_a": "Guan Zhong",
+          "writer_b": "Liang Chen",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 3885
+        },
+        {
+          "writer_a": "Guan Zhong",
+          "writer_b": "Ming Xun",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 5008
+        },
+        {
+          "writer_a": "Guan Zhong",
+          "writer_b": "Shi Fa",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 11139
+        },
+        {
+          "writer_a": "Guan Zhong",
+          "writer_b": "Yin Zhi",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 10671
+        },
+        {
+          "writer_a": "Huang Men",
+          "writer_b": "Huang Men",
+          "stratum_size": 150,
+          "hard_slots": 38,
+          "hard_replacements": 38,
+          "candidate_pool": 4951
+        },
+        {
+          "writer_a": "Huang Men",
+          "writer_b": "Liang Chen",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 3702
+        },
+        {
+          "writer_a": "Huang Men",
+          "writer_b": "Ming Xun",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 4773
+        },
+        {
+          "writer_a": "Huang Men",
+          "writer_b": "Shi Fa",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 10615
+        },
+        {
+          "writer_a": "Huang Men",
+          "writer_b": "Yin Zhi",
+          "stratum_size": 27,
+          "hard_slots": 6,
+          "hard_replacements": 6,
+          "candidate_pool": 10169
+        },
+        {
+          "writer_a": "Liang Chen",
+          "writer_b": "Liang Chen",
+          "stratum_size": 150,
+          "hard_slots": 38,
+          "hard_replacements": 37,
+          "candidate_pool": 681
+        },
+        {
+          "writer_a": "Liang Chen",
+          "writer_b": "Ming Xun",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 1777
+        },
+        {
+          "writer_a": "Liang Chen",
+          "writer_b": "Shi Fa",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 3951
+        },
+        {
+          "writer_a": "Liang Chen",
+          "writer_b": "Yin Zhi",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 3785
+        },
+        {
+          "writer_a": "Ming Xun",
+          "writer_b": "Ming Xun",
+          "stratum_size": 150,
+          "hard_slots": 38,
+          "hard_replacements": 37,
+          "candidate_pool": 1135
+        },
+        {
+          "writer_a": "Ming Xun",
+          "writer_b": "Shi Fa",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 5094
+        },
+        {
+          "writer_a": "Ming Xun",
+          "writer_b": "Yin Zhi",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 4880
+        },
+        {
+          "writer_a": "Shi Fa",
+          "writer_b": "Shi Fa",
+          "stratum_size": 150,
+          "hard_slots": 37,
+          "hard_replacements": 37,
+          "candidate_pool": 5641
+        },
+        {
+          "writer_a": "Shi Fa",
+          "writer_b": "Yin Zhi",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 10853
+        },
+        {
+          "writer_a": "Yin Zhi",
+          "writer_b": "Yin Zhi",
+          "stratum_size": 149,
+          "hard_slots": 37,
+          "hard_replacements": 37,
+          "candidate_pool": 5176
+        }
+      ],
+      "baseline_sha256": "ed6c9cf3d1df3176e0621dc0a8003370c8856fcf6fa5e9de9258b4031b930eec",
+      "sha256": "56336b50cafae1567e3f1969bd843f0e0e1dec95dbcbf8dbf83caa2c6684a5a0"
+    },
+    "123": {
+      "target_slots": 750,
+      "replacements": 747,
+      "writer_max_reuse_baseline": {
+        "Bao Xun": 16,
+        "Bie Gua": 102,
+        "Cheng Wu": 18,
+        "Chu Ju": 14,
+        "Feng Xu Zhi Ming": 16,
+        "Guan Zhong": 7,
+        "Huang Men": 9,
+        "Liang Chen": 15,
+        "Ming Xun": 11,
+        "Shi Fa": 9,
+        "Yin Zhi": 8
+      },
+      "writer_max_reuse_mined": {
+        "Bao Xun": 16,
+        "Bie Gua": 102,
+        "Cheng Wu": 18,
+        "Chu Ju": 14,
+        "Feng Xu Zhi Ming": 16,
+        "Guan Zhong": 7,
+        "Huang Men": 9,
+        "Liang Chen": 15,
+        "Ming Xun": 11,
+        "Shi Fa": 9,
+        "Yin Zhi": 8
+      },
+      "strata": [
+        {
+          "writer_a": "Bao Xun",
+          "writer_b": "Bao Xun",
+          "stratum_size": 149,
+          "hard_slots": 37,
+          "hard_replacements": 36,
+          "candidate_pool": 617
+        },
+        {
+          "writer_a": "Bao Xun",
+          "writer_b": "Bie Gua",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 48
+        },
+        {
+          "writer_a": "Bao Xun",
+          "writer_b": "Cheng Wu",
+          "stratum_size": 27,
+          "hard_slots": 6,
+          "hard_replacements": 6,
+          "candidate_pool": 1138
+        },
+        {
+          "writer_a": "Bao Xun",
+          "writer_b": "Chu Ju",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 1486
+        },
+        {
+          "writer_a": "Bao Xun",
+          "writer_b": "Feng Xu Zhi Ming",
+          "stratum_size": 27,
+          "hard_slots": 6,
+          "hard_replacements": 6,
+          "candidate_pool": 1264
+        },
+        {
+          "writer_a": "Bao Xun",
+          "writer_b": "Guan Zhong",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 3698
+        },
+        {
+          "writer_a": "Bao Xun",
+          "writer_b": "Huang Men",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 3524
+        },
+        {
+          "writer_a": "Bao Xun",
+          "writer_b": "Liang Chen",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 1312
+        },
+        {
+          "writer_a": "Bao Xun",
+          "writer_b": "Ming Xun",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 1691
+        },
+        {
+          "writer_a": "Bao Xun",
+          "writer_b": "Shi Fa",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 3761
+        },
+        {
+          "writer_a": "Bao Xun",
+          "writer_b": "Yin Zhi",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 3603
+        },
+        {
+          "writer_a": "Bie Gua",
+          "writer_b": "Bie Gua",
+          "stratum_size": 3,
+          "hard_slots": 1,
+          "hard_replacements": 0,
+          "candidate_pool": 1
+        },
+        {
+          "writer_a": "Bie Gua",
+          "writer_b": "Cheng Wu",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 44
+        },
+        {
+          "writer_a": "Bie Gua",
+          "writer_b": "Chu Ju",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 57
+        },
+        {
+          "writer_a": "Bie Gua",
+          "writer_b": "Feng Xu Zhi Ming",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 48
+        },
+        {
+          "writer_a": "Bie Gua",
+          "writer_b": "Guan Zhong",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 141
+        },
+        {
+          "writer_a": "Bie Gua",
+          "writer_b": "Huang Men",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 134
+        },
+        {
+          "writer_a": "Bie Gua",
+          "writer_b": "Liang Chen",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 50
+        },
+        {
+          "writer_a": "Bie Gua",
+          "writer_b": "Ming Xun",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 6,
+          "candidate_pool": 65
+        },
+        {
+          "writer_a": "Bie Gua",
+          "writer_b": "Shi Fa",
+          "stratum_size": 27,
+          "hard_slots": 6,
+          "hard_replacements": 6,
+          "candidate_pool": 143
+        },
+        {
+          "writer_a": "Bie Gua",
+          "writer_b": "Yin Zhi",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 137
+        },
+        {
+          "writer_a": "Cheng Wu",
+          "writer_b": "Cheng Wu",
+          "stratum_size": 150,
+          "hard_slots": 38,
+          "hard_replacements": 38,
+          "candidate_pool": 512
+        },
+        {
+          "writer_a": "Cheng Wu",
+          "writer_b": "Chu Ju",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 1354
+        },
+        {
+          "writer_a": "Cheng Wu",
+          "writer_b": "Feng Xu Zhi Ming",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 1152
+        },
+        {
+          "writer_a": "Cheng Wu",
+          "writer_b": "Guan Zhong",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 3370
+        },
+        {
+          "writer_a": "Cheng Wu",
+          "writer_b": "Huang Men",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 3212
+        },
+        {
+          "writer_a": "Cheng Wu",
+          "writer_b": "Liang Chen",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 1196
+        },
+        {
+          "writer_a": "Cheng Wu",
+          "writer_b": "Ming Xun",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 1541
+        },
+        {
+          "writer_a": "Cheng Wu",
+          "writer_b": "Shi Fa",
+          "stratum_size": 27,
+          "hard_slots": 6,
+          "hard_replacements": 6,
+          "candidate_pool": 3428
+        },
+        {
+          "writer_a": "Cheng Wu",
+          "writer_b": "Yin Zhi",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 3284
+        },
+        {
+          "writer_a": "Chu Ju",
+          "writer_b": "Chu Ju",
+          "stratum_size": 150,
+          "hard_slots": 37,
+          "hard_replacements": 37,
+          "candidate_pool": 875
+        },
+        {
+          "writer_a": "Chu Ju",
+          "writer_b": "Feng Xu Zhi Ming",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 1504
+        },
+        {
+          "writer_a": "Chu Ju",
+          "writer_b": "Guan Zhong",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 4400
+        },
+        {
+          "writer_a": "Chu Ju",
+          "writer_b": "Huang Men",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 4193
+        },
+        {
+          "writer_a": "Chu Ju",
+          "writer_b": "Liang Chen",
+          "stratum_size": 27,
+          "hard_slots": 6,
+          "hard_replacements": 6,
+          "candidate_pool": 1561
+        },
+        {
+          "writer_a": "Chu Ju",
+          "writer_b": "Ming Xun",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 2012
+        },
+        {
+          "writer_a": "Chu Ju",
+          "writer_b": "Shi Fa",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 4475
+        },
+        {
+          "writer_a": "Chu Ju",
+          "writer_b": "Yin Zhi",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 4287
+        },
+        {
+          "writer_a": "Feng Xu Zhi Ming",
+          "writer_b": "Feng Xu Zhi Ming",
+          "stratum_size": 149,
+          "hard_slots": 37,
+          "hard_replacements": 37,
+          "candidate_pool": 632
+        },
+        {
+          "writer_a": "Feng Xu Zhi Ming",
+          "writer_b": "Guan Zhong",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 3744
+        },
+        {
+          "writer_a": "Feng Xu Zhi Ming",
+          "writer_b": "Huang Men",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 3568
+        },
+        {
+          "writer_a": "Feng Xu Zhi Ming",
+          "writer_b": "Liang Chen",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 1328
+        },
+        {
+          "writer_a": "Feng Xu Zhi Ming",
+          "writer_b": "Ming Xun",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 1712
+        },
+        {
+          "writer_a": "Feng Xu Zhi Ming",
+          "writer_b": "Shi Fa",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 3808
+        },
+        {
+          "writer_a": "Feng Xu Zhi Ming",
+          "writer_b": "Yin Zhi",
+          "stratum_size": 27,
+          "hard_slots": 6,
+          "hard_replacements": 6,
+          "candidate_pool": 3648
+        },
+        {
+          "writer_a": "Guan Zhong",
+          "writer_b": "Guan Zhong",
+          "stratum_size": 150,
+          "hard_slots": 38,
+          "hard_replacements": 38,
+          "candidate_pool": 5453
+        },
+        {
+          "writer_a": "Guan Zhong",
+          "writer_b": "Huang Men",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 10437
+        },
+        {
+          "writer_a": "Guan Zhong",
+          "writer_b": "Liang Chen",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 3885
+        },
+        {
+          "writer_a": "Guan Zhong",
+          "writer_b": "Ming Xun",
+          "stratum_size": 27,
+          "hard_slots": 6,
+          "hard_replacements": 6,
+          "candidate_pool": 5008
+        },
+        {
+          "writer_a": "Guan Zhong",
+          "writer_b": "Shi Fa",
+          "stratum_size": 27,
+          "hard_slots": 6,
+          "hard_replacements": 6,
+          "candidate_pool": 11139
+        },
+        {
+          "writer_a": "Guan Zhong",
+          "writer_b": "Yin Zhi",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 10671
+        },
+        {
+          "writer_a": "Huang Men",
+          "writer_b": "Huang Men",
+          "stratum_size": 149,
+          "hard_slots": 37,
+          "hard_replacements": 37,
+          "candidate_pool": 4951
+        },
+        {
+          "writer_a": "Huang Men",
+          "writer_b": "Liang Chen",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 3702
+        },
+        {
+          "writer_a": "Huang Men",
+          "writer_b": "Ming Xun",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 4773
+        },
+        {
+          "writer_a": "Huang Men",
+          "writer_b": "Shi Fa",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 10615
+        },
+        {
+          "writer_a": "Huang Men",
+          "writer_b": "Yin Zhi",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 10169
+        },
+        {
+          "writer_a": "Liang Chen",
+          "writer_b": "Liang Chen",
+          "stratum_size": 150,
+          "hard_slots": 38,
+          "hard_replacements": 38,
+          "candidate_pool": 681
+        },
+        {
+          "writer_a": "Liang Chen",
+          "writer_b": "Ming Xun",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 1777
+        },
+        {
+          "writer_a": "Liang Chen",
+          "writer_b": "Shi Fa",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 3951
+        },
+        {
+          "writer_a": "Liang Chen",
+          "writer_b": "Yin Zhi",
+          "stratum_size": 27,
+          "hard_slots": 6,
+          "hard_replacements": 6,
+          "candidate_pool": 3785
+        },
+        {
+          "writer_a": "Ming Xun",
+          "writer_b": "Ming Xun",
+          "stratum_size": 150,
+          "hard_slots": 37,
+          "hard_replacements": 37,
+          "candidate_pool": 1135
+        },
+        {
+          "writer_a": "Ming Xun",
+          "writer_b": "Shi Fa",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 5094
+        },
+        {
+          "writer_a": "Ming Xun",
+          "writer_b": "Yin Zhi",
+          "stratum_size": 27,
+          "hard_slots": 6,
+          "hard_replacements": 6,
+          "candidate_pool": 4880
+        },
+        {
+          "writer_a": "Shi Fa",
+          "writer_b": "Shi Fa",
+          "stratum_size": 150,
+          "hard_slots": 37,
+          "hard_replacements": 37,
+          "candidate_pool": 5641
+        },
+        {
+          "writer_a": "Shi Fa",
+          "writer_b": "Yin Zhi",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 10853
+        },
+        {
+          "writer_a": "Yin Zhi",
+          "writer_b": "Yin Zhi",
+          "stratum_size": 150,
+          "hard_slots": 38,
+          "hard_replacements": 38,
+          "candidate_pool": 5176
+        }
+      ],
+      "baseline_sha256": "b1125316cb4132492e8cf5539310a84d54e6b0aa7129a07c0e9d8ec2e21642af",
+      "sha256": "943ce311da4c2a7844da39bc55c41844f0a31f0f8ce4ddbe3d99000c936471c4"
+    },
+    "2026": {
+      "target_slots": 750,
+      "replacements": 745,
+      "writer_max_reuse_baseline": {
+        "Bao Xun": 13,
+        "Bie Gua": 102,
+        "Cheng Wu": 17,
+        "Chu Ju": 13,
+        "Feng Xu Zhi Ming": 14,
+        "Guan Zhong": 8,
+        "Huang Men": 8,
+        "Liang Chen": 13,
+        "Ming Xun": 12,
+        "Shi Fa": 6,
+        "Yin Zhi": 7
+      },
+      "writer_max_reuse_mined": {
+        "Bao Xun": 13,
+        "Bie Gua": 102,
+        "Cheng Wu": 17,
+        "Chu Ju": 13,
+        "Feng Xu Zhi Ming": 14,
+        "Guan Zhong": 8,
+        "Huang Men": 8,
+        "Liang Chen": 13,
+        "Ming Xun": 12,
+        "Shi Fa": 6,
+        "Yin Zhi": 7
+      },
+      "strata": [
+        {
+          "writer_a": "Bao Xun",
+          "writer_b": "Bao Xun",
+          "stratum_size": 150,
+          "hard_slots": 37,
+          "hard_replacements": 37,
+          "candidate_pool": 617
+        },
+        {
+          "writer_a": "Bao Xun",
+          "writer_b": "Bie Gua",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 48
+        },
+        {
+          "writer_a": "Bao Xun",
+          "writer_b": "Cheng Wu",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 1138
+        },
+        {
+          "writer_a": "Bao Xun",
+          "writer_b": "Chu Ju",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 1486
+        },
+        {
+          "writer_a": "Bao Xun",
+          "writer_b": "Feng Xu Zhi Ming",
+          "stratum_size": 27,
+          "hard_slots": 6,
+          "hard_replacements": 6,
+          "candidate_pool": 1264
+        },
+        {
+          "writer_a": "Bao Xun",
+          "writer_b": "Guan Zhong",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 3698
+        },
+        {
+          "writer_a": "Bao Xun",
+          "writer_b": "Huang Men",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 3524
+        },
+        {
+          "writer_a": "Bao Xun",
+          "writer_b": "Liang Chen",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 1312
+        },
+        {
+          "writer_a": "Bao Xun",
+          "writer_b": "Ming Xun",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 1691
+        },
+        {
+          "writer_a": "Bao Xun",
+          "writer_b": "Shi Fa",
+          "stratum_size": 27,
+          "hard_slots": 6,
+          "hard_replacements": 6,
+          "candidate_pool": 3761
+        },
+        {
+          "writer_a": "Bao Xun",
+          "writer_b": "Yin Zhi",
+          "stratum_size": 27,
+          "hard_slots": 6,
+          "hard_replacements": 6,
+          "candidate_pool": 3603
+        },
+        {
+          "writer_a": "Bie Gua",
+          "writer_b": "Bie Gua",
+          "stratum_size": 3,
+          "hard_slots": 1,
+          "hard_replacements": 0,
+          "candidate_pool": 1
+        },
+        {
+          "writer_a": "Bie Gua",
+          "writer_b": "Cheng Wu",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 44
+        },
+        {
+          "writer_a": "Bie Gua",
+          "writer_b": "Chu Ju",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 57
+        },
+        {
+          "writer_a": "Bie Gua",
+          "writer_b": "Feng Xu Zhi Ming",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 6,
+          "candidate_pool": 48
+        },
+        {
+          "writer_a": "Bie Gua",
+          "writer_b": "Guan Zhong",
+          "stratum_size": 27,
+          "hard_slots": 6,
+          "hard_replacements": 6,
+          "candidate_pool": 141
+        },
+        {
+          "writer_a": "Bie Gua",
+          "writer_b": "Huang Men",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 134
+        },
+        {
+          "writer_a": "Bie Gua",
+          "writer_b": "Liang Chen",
+          "stratum_size": 27,
+          "hard_slots": 6,
+          "hard_replacements": 6,
+          "candidate_pool": 50
+        },
+        {
+          "writer_a": "Bie Gua",
+          "writer_b": "Ming Xun",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 6,
+          "candidate_pool": 65
+        },
+        {
+          "writer_a": "Bie Gua",
+          "writer_b": "Shi Fa",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 143
+        },
+        {
+          "writer_a": "Bie Gua",
+          "writer_b": "Yin Zhi",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 137
+        },
+        {
+          "writer_a": "Cheng Wu",
+          "writer_b": "Cheng Wu",
+          "stratum_size": 150,
+          "hard_slots": 38,
+          "hard_replacements": 37,
+          "candidate_pool": 512
+        },
+        {
+          "writer_a": "Cheng Wu",
+          "writer_b": "Chu Ju",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 1354
+        },
+        {
+          "writer_a": "Cheng Wu",
+          "writer_b": "Feng Xu Zhi Ming",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 1152
+        },
+        {
+          "writer_a": "Cheng Wu",
+          "writer_b": "Guan Zhong",
+          "stratum_size": 27,
+          "hard_slots": 6,
+          "hard_replacements": 6,
+          "candidate_pool": 3370
+        },
+        {
+          "writer_a": "Cheng Wu",
+          "writer_b": "Huang Men",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 3212
+        },
+        {
+          "writer_a": "Cheng Wu",
+          "writer_b": "Liang Chen",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 1196
+        },
+        {
+          "writer_a": "Cheng Wu",
+          "writer_b": "Ming Xun",
+          "stratum_size": 27,
+          "hard_slots": 6,
+          "hard_replacements": 6,
+          "candidate_pool": 1541
+        },
+        {
+          "writer_a": "Cheng Wu",
+          "writer_b": "Shi Fa",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 3428
+        },
+        {
+          "writer_a": "Cheng Wu",
+          "writer_b": "Yin Zhi",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 3284
+        },
+        {
+          "writer_a": "Chu Ju",
+          "writer_b": "Chu Ju",
+          "stratum_size": 150,
+          "hard_slots": 38,
+          "hard_replacements": 38,
+          "candidate_pool": 875
+        },
+        {
+          "writer_a": "Chu Ju",
+          "writer_b": "Feng Xu Zhi Ming",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 1504
+        },
+        {
+          "writer_a": "Chu Ju",
+          "writer_b": "Guan Zhong",
+          "stratum_size": 27,
+          "hard_slots": 6,
+          "hard_replacements": 6,
+          "candidate_pool": 4400
+        },
+        {
+          "writer_a": "Chu Ju",
+          "writer_b": "Huang Men",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 4193
+        },
+        {
+          "writer_a": "Chu Ju",
+          "writer_b": "Liang Chen",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 1561
+        },
+        {
+          "writer_a": "Chu Ju",
+          "writer_b": "Ming Xun",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 2012
+        },
+        {
+          "writer_a": "Chu Ju",
+          "writer_b": "Shi Fa",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 4475
+        },
+        {
+          "writer_a": "Chu Ju",
+          "writer_b": "Yin Zhi",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 4287
+        },
+        {
+          "writer_a": "Feng Xu Zhi Ming",
+          "writer_b": "Feng Xu Zhi Ming",
+          "stratum_size": 150,
+          "hard_slots": 38,
+          "hard_replacements": 37,
+          "candidate_pool": 632
+        },
+        {
+          "writer_a": "Feng Xu Zhi Ming",
+          "writer_b": "Guan Zhong",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 3744
+        },
+        {
+          "writer_a": "Feng Xu Zhi Ming",
+          "writer_b": "Huang Men",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 3568
+        },
+        {
+          "writer_a": "Feng Xu Zhi Ming",
+          "writer_b": "Liang Chen",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 1328
+        },
+        {
+          "writer_a": "Feng Xu Zhi Ming",
+          "writer_b": "Ming Xun",
+          "stratum_size": 27,
+          "hard_slots": 6,
+          "hard_replacements": 6,
+          "candidate_pool": 1712
+        },
+        {
+          "writer_a": "Feng Xu Zhi Ming",
+          "writer_b": "Shi Fa",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 3808
+        },
+        {
+          "writer_a": "Feng Xu Zhi Ming",
+          "writer_b": "Yin Zhi",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 3648
+        },
+        {
+          "writer_a": "Guan Zhong",
+          "writer_b": "Guan Zhong",
+          "stratum_size": 149,
+          "hard_slots": 37,
+          "hard_replacements": 37,
+          "candidate_pool": 5453
+        },
+        {
+          "writer_a": "Guan Zhong",
+          "writer_b": "Huang Men",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 10437
+        },
+        {
+          "writer_a": "Guan Zhong",
+          "writer_b": "Liang Chen",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 3885
+        },
+        {
+          "writer_a": "Guan Zhong",
+          "writer_b": "Ming Xun",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 5008
+        },
+        {
+          "writer_a": "Guan Zhong",
+          "writer_b": "Shi Fa",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 11139
+        },
+        {
+          "writer_a": "Guan Zhong",
+          "writer_b": "Yin Zhi",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 10671
+        },
+        {
+          "writer_a": "Huang Men",
+          "writer_b": "Huang Men",
+          "stratum_size": 150,
+          "hard_slots": 37,
+          "hard_replacements": 37,
+          "candidate_pool": 4951
+        },
+        {
+          "writer_a": "Huang Men",
+          "writer_b": "Liang Chen",
+          "stratum_size": 27,
+          "hard_slots": 6,
+          "hard_replacements": 6,
+          "candidate_pool": 3702
+        },
+        {
+          "writer_a": "Huang Men",
+          "writer_b": "Ming Xun",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 4773
+        },
+        {
+          "writer_a": "Huang Men",
+          "writer_b": "Shi Fa",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 10615
+        },
+        {
+          "writer_a": "Huang Men",
+          "writer_b": "Yin Zhi",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 10169
+        },
+        {
+          "writer_a": "Liang Chen",
+          "writer_b": "Liang Chen",
+          "stratum_size": 150,
+          "hard_slots": 38,
+          "hard_replacements": 38,
+          "candidate_pool": 681
+        },
+        {
+          "writer_a": "Liang Chen",
+          "writer_b": "Ming Xun",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 1777
+        },
+        {
+          "writer_a": "Liang Chen",
+          "writer_b": "Shi Fa",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 3951
+        },
+        {
+          "writer_a": "Liang Chen",
+          "writer_b": "Yin Zhi",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 3785
+        },
+        {
+          "writer_a": "Ming Xun",
+          "writer_b": "Ming Xun",
+          "stratum_size": 149,
+          "hard_slots": 37,
+          "hard_replacements": 37,
+          "candidate_pool": 1135
+        },
+        {
+          "writer_a": "Ming Xun",
+          "writer_b": "Shi Fa",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 5094
+        },
+        {
+          "writer_a": "Ming Xun",
+          "writer_b": "Yin Zhi",
+          "stratum_size": 28,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 4880
+        },
+        {
+          "writer_a": "Shi Fa",
+          "writer_b": "Shi Fa",
+          "stratum_size": 150,
+          "hard_slots": 37,
+          "hard_replacements": 37,
+          "candidate_pool": 5641
+        },
+        {
+          "writer_a": "Shi Fa",
+          "writer_b": "Yin Zhi",
+          "stratum_size": 27,
+          "hard_slots": 7,
+          "hard_replacements": 7,
+          "candidate_pool": 10853
+        },
+        {
+          "writer_a": "Yin Zhi",
+          "writer_b": "Yin Zhi",
+          "stratum_size": 149,
+          "hard_slots": 37,
+          "hard_replacements": 37,
+          "candidate_pool": 5176
+        }
+      ],
+      "baseline_sha256": "420f29c7cc80a2f2941c3375efe4a51508a61d9ec85146457c90c20b0cc610ad",
+      "sha256": "a5e22655394475d286ee667fb151b35b7b4d65244a837271e335a5c1ae508a7f"
+    }
+  }
+}

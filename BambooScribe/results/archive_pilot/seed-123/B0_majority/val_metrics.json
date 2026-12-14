@@ -1,0 +1,39 @@
+{
+  "validation": {
+    "n": 1200,
+    "positives": 600,
+    "negatives": 600,
+    "threshold": 0.5,
+    "auc": 0.5,
+    "balanced_accuracy": 0.5,
+    "accuracy": 0.5,
+    "f1": 0.0,
+    "far": 0.0,
+    "frr": 1.0,
+    "eer": 0.5
+  },
+  "c": 1.0,
+  "families": [
+    "hog"
+  ],
+  "model_sha256": "10f66b4acdfd0c08770e9dbd3048e55ca6a2538cc84bd834f6674a10259c8369",
+  "model_bytes": 171,
+  "fit_select_seconds": 0.0883992500603199,
+  "val_score_seconds": 8.416012860834599e-06,
+  "search": [
+    {
+      "C": 1.0,
+      "n": 1200,
+      "positives": 600,
+      "negatives": 600,
+      "threshold": 0.5,
+      "auc": 0.5,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.5,
+      "f1": 0.0,
+      "far": 0.0,
+      "frr": 1.0,
+      "eer": 0.5
+    }
+  ]
+}

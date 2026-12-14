@@ -1,0 +1,130 @@
+[
+  {
+    "id": "fusion-e01",
+    "program": [
+      "dinov2_cosine",
+      "width_quantiles_rel_mean"
+    ],
+    "parent": null,
+    "change": "冻结与宽度",
+    "rationale": "考察冻结角度量与宽度分位概括是否互补。"
+  },
+  {
+    "id": "fusion-e02",
+    "program": [
+      "dinov2_l2_rel",
+      "contour_turn_hellinger",
+      "contour_direction_hellinger",
+      "mul(dinov2_l2_rel,contour_direction_hellinger)"
+    ],
+    "parent": null,
+    "change": "轮廓补充",
+    "rationale": "独立测试冻结欧氏量与笔迹方向转折的组合。"
+  },
+  {
+    "id": "fusion-e03",
+    "program": [
+      "dinov2_cosine",
+      "dinov2_l2_rel",
+      "mean(dinov2_cosine,dinov2_l2_rel)",
+      "hog_cosine"
+    ],
+    "parent": null,
+    "change": "冻结几何",
+    "rationale": "对比两类冻结量与传统角度量。"
+  },
+  {
+    "id": "fusion-e04",
+    "program": [
+      "dinov2_cosine",
+      "hog_center_hellinger",
+      "hog_outer_hellinger",
+      "rel(hog_center_hellinger,hog_outer_hellinger)",
+      "width_iqr_rel"
+    ],
+    "parent": null,
+    "change": "局部形状",
+    "rationale": "将径向分区与尺度变化加到冻结信号。"
+  },
+  {
+    "id": "fusion-e05",
+    "program": [
+      "dinov2_l2_rel",
+      "lbp_fine_hellinger_mean",
+      "lbp_coarse_hellinger_mean",
+      "gap(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",
+      "width_quantiles_rel_mean"
+    ],
+    "parent": null,
+    "change": "双尺度纹理",
+    "rationale": "测试大、小尺度纹理差别配合直接笔宽量。"
+  },
+  {
+    "id": "fusion-e06",
+    "program": [
+      "mul(dinov2_cosine,contour_turn_hellinger)",
+      "mul(dinov2_l2_rel,width_quantiles_rel_mean)",
+      "gap(dinov2_cosine,hog_block_hellinger_q75)"
+    ],
+    "parent": null,
+    "change": "压缩交互",
+    "rationale": "用三个跨模态组合替代多个独立刻画。"
+  },
+  {
+    "id": "fusion-e07",
+    "program": [
+      "dinov2_cosine",
+      "ink_fraction_abs",
+      "endpoint_rate_abs",
+      "junction_rate_abs",
+      "largest_component_abs",
+      "component_count_rel"
+    ],
+    "parent": null,
+    "change": "形态补充",
+    "rationale": "固定深度量后单独检查骨架及连接度。"
+  },
+  {
+    "id": "fusion-e08",
+    "program": [
+      "dinov2_cosine",
+      "width_mean_min",
+      "width_mean_max",
+      "mul(width_mean_min,dinov2_l2_rel)",
+      "mul(width_mean_max,dinov2_l2_rel)"
+    ],
+    "parent": null,
+    "change": "笔画粗细条件",
+    "rationale": "考察冻结距离在两端粗细水平上的变化。"
+  },
+  {
+    "id": "fusion-e09",
+    "program": [
+      "dinov2_l2_rel",
+      "hog_block_hellinger_q75",
+      "lbp_coarse_hellinger_q75",
+      "contour_turn_chi2",
+      "width_quantiles_rel_mean",
+      "sq(dinov2_cosine)"
+    ],
+    "parent": null,
+    "change": "局部尾部",
+    "rationale": "比较纹理与梯度的尾部差异，并加入深度非线性。"
+  },
+  {
+    "id": "fusion-e10",
+    "program": [
+      "dinov2_cosine",
+      "dinov2_l2_rel",
+      "hog_cosine",
+      "lbp_fine_hellinger_mean",
+      "lbp_coarse_hellinger_q75",
+      "width_mean_rel",
+      "contour_direction_hellinger",
+      "contour_turn_hellinger"
+    ],
+    "parent": null,
+    "change": "全面直接量",
+    "rationale": "在限制维数下以各特征族的直接量作为种群起点。"
+  }
+]

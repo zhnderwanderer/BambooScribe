@@ -1,0 +1,313 @@
+{
+  "configs": {
+    "base": {
+      "names": [
+        "o_avg6",
+        "o_cls6",
+        "o_std6",
+        "o_avg3",
+        "o_cls9",
+        "o_std3",
+        "o_avg9",
+        "i_hinge",
+        "b_avg6",
+        "b_avg9"
+      ],
+      "bandwidth": 0.0,
+      "ridge": 2.0,
+      "exponent": 1.0
+    },
+    "diffusion": {
+      "names": [
+        "o_avg6",
+        "o_cls6",
+        "o_std6",
+        "o_avg3",
+        "o_cls9",
+        "o_std3",
+        "o_avg9",
+        "i_hinge",
+        "b_avg6",
+        "b_avg9"
+      ],
+      "bandwidth": 0.0,
+      "ridge": 2.0,
+      "exponent": 1.0,
+      "k": 40,
+      "steps": 3,
+      "mix": 0.2
+    },
+    "neighbors": {
+      "names": [
+        "o_avg6",
+        "o_cls6",
+        "o_std6",
+        "o_avg3",
+        "o_cls9",
+        "o_std3",
+        "o_avg9",
+        "i_hinge",
+        "b_avg6",
+        "b_avg9"
+      ],
+      "bandwidth": 0.0,
+      "ridge": 2.0,
+      "exponent": 1.0,
+      "k": 40,
+      "steps": 0,
+      "mix": 0.2
+    },
+    "combined": {
+      "names": [
+        "o_avg6",
+        "o_cls6",
+        "o_std6",
+        "o_avg3",
+        "o_cls9",
+        "o_std3",
+        "o_avg9",
+        "i_hinge",
+        "b_avg6",
+        "b_avg9",
+        "gray_curve"
+      ],
+      "bandwidth": 0.0,
+      "ridge": 2.0,
+      "exponent": 1.0,
+      "k": 40,
+      "steps": 3,
+      "mix": 0.2
+    },
+    "walk": {
+      "names": [
+        "o_avg6",
+        "o_cls6",
+        "o_std6",
+        "o_avg3",
+        "o_cls9",
+        "o_std3",
+        "o_avg9",
+        "i_hinge",
+        "b_avg6",
+        "b_avg9",
+        "walk"
+      ],
+      "bandwidth": 0.0,
+      "ridge": 2.0,
+      "exponent": 1.0
+    },
+    "betti": {
+      "names": [
+        "o_avg6",
+        "o_cls6",
+        "o_std6",
+        "o_avg3",
+        "o_cls9",
+        "o_std3",
+        "o_avg9",
+        "i_hinge",
+        "b_avg6",
+        "b_avg9",
+        "betti"
+      ],
+      "bandwidth": 0.0,
+      "ridge": 2.0,
+      "exponent": 1.0
+    },
+    "euler": {
+      "names": [
+        "o_avg6",
+        "o_cls6",
+        "o_std6",
+        "o_avg3",
+        "o_cls9",
+        "o_std3",
+        "o_avg9",
+        "i_hinge",
+        "b_avg6",
+        "b_avg9",
+        "euler"
+      ],
+      "bandwidth": 0.0,
+      "ridge": 2.0,
+      "exponent": 1.0
+    },
+    "gray_curve": {
+      "names": [
+        "o_avg6",
+        "o_cls6",
+        "o_std6",
+        "o_avg3",
+        "o_cls9",
+        "o_std3",
+        "o_avg9",
+        "i_hinge",
+        "b_avg6",
+        "b_avg9",
+        "gray_curve"
+      ],
+      "bandwidth": 0.0,
+      "ridge": 2.0,
+      "exponent": 1.0
+    },
+    "walk+betti+euler": {
+      "names": [
+        "o_avg6",
+        "o_cls6",
+        "o_std6",
+        "o_avg3",
+        "o_cls9",
+        "o_std3",
+        "o_avg9",
+        "i_hinge",
+        "b_avg6",
+        "b_avg9",
+        "walk",
+        "betti",
+        "euler"
+      ],
+      "bandwidth": 0.0,
+      "ridge": 2.0,
+      "exponent": 1.0
+    },
+    "walk+betti+gray_curve+euler": {
+      "names": [
+        "o_avg6",
+        "o_cls6",
+        "o_std6",
+        "o_avg3",
+        "o_cls9",
+        "o_std3",
+        "o_avg9",
+        "i_hinge",
+        "b_avg6",
+        "b_avg9",
+        "walk",
+        "betti",
+        "gray_curve",
+        "euler"
+      ],
+      "bandwidth": 0.0,
+      "ridge": 2.0,
+      "exponent": 1.0
+    },
+    "conflict1": {
+      "names": [
+        "o_avg6",
+        "o_cls6",
+        "o_std6",
+        "o_avg3",
+        "o_cls9",
+        "o_std3",
+        "o_avg9",
+        "i_hinge",
+        "b_avg6",
+        "b_avg9"
+      ],
+      "bandwidth": 0.0,
+      "ridge": 2.0,
+      "exponent": 1.0,
+      "conflict": 1
+    },
+    "signed1": {
+      "names": [
+        "o_avg6",
+        "o_cls6",
+        "o_std6",
+        "o_avg3",
+        "o_cls9",
+        "o_std3",
+        "o_avg9",
+        "i_hinge",
+        "b_avg6",
+        "b_avg9"
+      ],
+      "bandwidth": 0.0,
+      "ridge": 2.0,
+      "exponent": 1.0,
+      "k": 40,
+      "steps": 3,
+      "mix": 0.2,
+      "conflict": 1
+    },
+    "conflict2": {
+      "names": [
+        "o_avg6",
+        "o_cls6",
+        "o_std6",
+        "o_avg3",
+        "o_cls9",
+        "o_std3",
+        "o_avg9",
+        "i_hinge",
+        "b_avg6",
+        "b_avg9"
+      ],
+      "bandwidth": 0.0,
+      "ridge": 2.0,
+      "exponent": 1.0,
+      "conflict": 2
+    },
+    "signed2": {
+      "names": [
+        "o_avg6",
+        "o_cls6",
+        "o_std6",
+        "o_avg3",
+        "o_cls9",
+        "o_std3",
+        "o_avg9",
+        "i_hinge",
+        "b_avg6",
+        "b_avg9"
+      ],
+      "bandwidth": 0.0,
+      "ridge": 2.0,
+      "exponent": 1.0,
+      "k": 40,
+      "steps": 3,
+      "mix": 0.2,
+      "conflict": 2
+    },
+    "conflict4": {
+      "names": [
+        "o_avg6",
+        "o_cls6",
+        "o_std6",
+        "o_avg3",
+        "o_cls9",
+        "o_std3",
+        "o_avg9",
+        "i_hinge",
+        "b_avg6",
+        "b_avg9"
+      ],
+      "bandwidth": 0.0,
+      "ridge": 2.0,
+      "exponent": 1.0,
+      "conflict": 4
+    },
+    "signed4": {
+      "names": [
+        "o_avg6",
+        "o_cls6",
+        "o_std6",
+        "o_avg3",
+        "o_cls9",
+        "o_std3",
+        "o_avg9",
+        "i_hinge",
+        "b_avg6",
+        "b_avg9"
+      ],
+      "bandwidth": 0.0,
+      "ridge": 2.0,
+      "exponent": 1.0,
+      "k": 40,
+      "steps": 3,
+      "mix": 0.2,
+      "conflict": 4
+    }
+  },
+  "rule": "best mean AUC minus 0.25 sample SD in each of glyph, conflict, signed; branches fixed separately"
+}

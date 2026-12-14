@@ -1,0 +1,23 @@
+{
+  "manifests_and_audit_files": 23,
+  "array_bytes_identical": {
+    "classic": true,
+    "resnet50": true,
+    "dinov2": true
+  },
+  "selected": {
+    "classic": "E2_classic_kissme_svm",
+    "frozen": "fusion_dinov2_svm"
+  },
+  "prediction_tables": 141,
+  "tables_by_phase": {
+    "val": 51,
+    "test_balanced": 45,
+    "test_natural": 45
+  },
+  "total_predicted_rows": 277200,
+  "prediction_files_byte_identical": 141,
+  "largest_score_difference": 0.0,
+  "exact_result_tables": 6,
+  "png_and_svg_pairs": 7
+}

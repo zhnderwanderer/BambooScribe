@@ -1,0 +1,113 @@
+{
+  "checked_at": "2026-12-08T23:30:34.840575+08:00",
+  "results": [
+    {
+      "url": "https://pan.baidu.com/s/1fV0Sbhys0KE_SzZw7ZCLWw?pwd=7ghx",
+      "http": 200,
+      "title": "百度网盘-链接不存在",
+      "verify_errno": 0,
+      "list_errno": -21,
+      "list_message": "来晚啦，该分享已被取消"
+    },
+    {
+      "url": "https://pan.baidu.com/s/19BudUNEqStoAemdKSBzGUA?pwd=9999",
+      "http": 200,
+      "title": "百度网盘-链接不存在",
+      "verify_errno": 0,
+      "list_errno": -21,
+      "list_message": "来晚啦，该分享已被取消"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1D6E47pCHbLsjhLQJjIu7UuWGumsbar_u/view?usp=drive_link",
+      "http": 401,
+      "download_http": 200,
+      "download_final_host": "accounts.google.com",
+      "download_is_html": true,
+      "connected_drive_metadata_http": 404
+    },
+    {
+      "url": "https://drive.google.com/file/d/1gtVxEnk1iBs7OP1CDIclcMa28GD3WKCr/view?usp=drive_link",
+      "http": 401,
+      "download_http": 200,
+      "download_final_host": "accounts.google.com",
+      "download_is_html": true,
+      "connected_drive_metadata_http": 404
+    }
+  ],
+  "paper": "https://www.nature.com/articles/s40494-026-02416-8",
+  "published_train_images": 12595,
+  "author_repository_commit": "19ec700915f538b40a9c5b303407345107d4da85",
+  "images_found_in_author_git_history": 0,
+  "followup_historical_train_png_decoded": 1839,
+  "followup_historical_train_counts": {
+    "Bao Xun": 99,
+    "Bie Gua": 6,
+    "Cheng Wu": 91,
+    "Chu Ju": 126,
+    "Feng Xu Zhi Ming": 102,
+    "Guan Zhong": 292,
+    "Huang Men": 288,
+    "Liang Chen": 111,
+    "Ming Xun": 134,
+    "Shi Fa": 300,
+    "Yin Zhi": 290
+  },
+  "corresponding_author_contact": "zhangyanbo@henu.edu.cn",
+  "correspondence_source": "https://www.nature.com/articles/s40494-026-02416-8#author-information",
+  "followup_repository": "https://github.com/dimiliakop/ScribeVerification",
+  "followup_checked_commits": 25,
+  "followup_code_repository": "https://github.com/dimiliakop/ScribeVerification_Code",
+  "followup_code_branches": [
+    "main",
+    "DimitrisDev",
+    "JahoDev"
+  ],
+  "followup_code_checked_commits": 14,
+  "followup_code_image_files": 0,
+  "full_training_archive_obtained": false,
+  "additional_verified_training_images": 0,
+  "additional_public_search": {
+    "checked_at": "2026-12-09T00:17+08:00",
+    "co_tuplet_repository": {
+      "url": "https://github.com/Bobi222/ScribeVerification_Tuplet/tree/d011e191e6de7bc02281c81ba2db58143d009346",
+      "commits": 7,
+      "unique_historical_paths": 49,
+      "image_or_archive_files": 0,
+      "release_assets_found": false,
+      "note": "Training and test directory names are examples in the README. Pair-generation code is present."
+    },
+    "survey_catalogue": {
+      "url": "https://github.com/LanguageIntelligence/Jiandu-Survey",
+      "result": "Lists original Wang repository for scribe verification."
+    },
+    "followup_conference": {
+      "doi": "10.1109/CVIDL70130.2026.11637434",
+      "common_authors": [
+        "Mingjun Li",
+        "Yangchen Guo",
+        "Yanbo Zhang"
+      ],
+      "result": "Checked DOI links and repository/data indices; found no verified open image package. Full text unavailable for inspection."
+    },
+    "institutions": "AUTH/IKEE through OpenArchives and the published DBKDA conference materials checked; no image archive identified.",
+    "github_readme_search": {
+      "query": "\"Tsinghua\" \"scribe verification\" in:name,description,readme",
+      "repositories": [
+        "Bobi222/ScribeVerification_Tuplet",
+        "LMJ557557/Dataset-of-Tsinghua-Bamboo-Slip-Scribe-Verification-Using-Siamese-Networks",
+        "dimiliakop/ScribeVerification",
+        "dimiliakop/ScribeVerification_Code",
+        "LanguageIntelligence/Jiandu-Survey"
+      ]
+    },
+    "additional_index_checks": [
+      "OpenAlex and Semantic Scholar citing works",
+      "ModelScope dataset search",
+      "Hugging Face dataset names/full-text cards and Kaggle records",
+      "Chinese public web indices for GitCode, AI Studio and ScienceDB"
+    ],
+    "usable_images_added": 0,
+    "original_table3_pairs_identified": false,
+    "original_split_manifest_identified": false
+  }
+}

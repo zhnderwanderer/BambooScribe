@@ -1,0 +1,17 @@
+{
+  "n": 2400,
+  "positives": 1200,
+  "negatives": 1200,
+  "threshold": -0.2277071177959442,
+  "auc": 0.8215951388888889,
+  "balanced_accuracy": 0.755,
+  "accuracy": 0.755,
+  "f1": 0.7625201938610663,
+  "far": 0.27666666666666667,
+  "frr": 0.21333333333333337,
+  "eer": 0.2466666666666667,
+  "seed": 2026,
+  "test_sha256": "6ae99d618cb7ca96e83bd79398ed9eb860ac59bbf7e8d9fa0f3c727b82e8b0b1",
+  "fit_lock_sha256": "14d25972eb792818f4c14909c9ea483332f3bff7a29202141538ff39828a2809",
+  "predictions_sha256": "c0d7a7bcca360afa27cd9d201fdb4d88bd4207e22cf7efcaaa4cb81038c8b686"
+}

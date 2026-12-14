@@ -1,0 +1,59 @@
+{
+  "image_records": 3379,
+  "distinct_scribes": 11,
+  "distinct_byte_hashes": 3379,
+  "candidate_components": 3370,
+  "candidate_edges": 9,
+  "cross_label_edges": 0,
+  "sources_per_scribe": {
+    "Bao Xun": 0,
+    "Bie Gua": 0,
+    "Cheng Wu": 0,
+    "Chu Ju": 0,
+    "Feng Xu Zhi Ming": 0,
+    "Guan Zhong": 0,
+    "Huang Men": 0,
+    "Liang Chen": 0,
+    "Ming Xun": 0,
+    "Shi Fa": 0,
+    "Yin Zhi": 0
+  },
+  "missing_values": {
+    "image_id": 0,
+    "path": 0,
+    "scribe_id": 0,
+    "character_id": 3379,
+    "manuscript_id": 3379,
+    "slip_id": 3379,
+    "source_group": 3379,
+    "original_image_id": 3379,
+    "official_split": 3379,
+    "source_split": 0,
+    "label_source": 0,
+    "sha256": 0,
+    "width": 0,
+    "height": 0,
+    "mode": 0,
+    "gray_min": 0,
+    "gray_max": 0,
+    "phash": 0,
+    "inverted_phash": 0,
+    "is_augmented": 3379,
+    "duplicate_group": 0
+  },
+  "unlisted_image_files": 0,
+  "physical_dimensions": {
+    "width": [
+      224,
+      224
+    ],
+    "height": [
+      224,
+      224
+    ]
+  },
+  "modes": {
+    "RGB": 3379
+  },
+  "labels_sha256": "07ba2f07928c54f440102e40b1edee2336d4c1d8a514f411455c652e470e1c3b"
+}

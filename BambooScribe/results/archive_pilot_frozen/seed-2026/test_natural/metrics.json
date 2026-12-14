@@ -1,0 +1,67 @@
+{
+  "models": {
+    "resnet50_svm": {
+      "n": 2400,
+      "positives": 358,
+      "negatives": 2042,
+      "threshold": -0.11725734124948847,
+      "auc": 0.596194989029268,
+      "balanced_accuracy": 0.566293588824627,
+      "accuracy": 0.59125,
+      "f1": 0.27920646583394565,
+      "far": 0.3981390793339863,
+      "frr": 0.4692737430167597,
+      "eer": 0.43575418994413406,
+      "score_seconds": 0.3377105830004439,
+      "accuracy_at_zero": 0.6279166666666667
+    },
+    "fusion_resnet50_svm": {
+      "n": 2400,
+      "positives": 358,
+      "negatives": 2042,
+      "threshold": -0.0880322453982614,
+      "auc": 0.6124034931248257,
+      "balanced_accuracy": 0.585738595636877,
+      "accuracy": 0.5675,
+      "f1": 0.2967479674796748,
+      "far": 0.44025465230166505,
+      "frr": 0.388268156424581,
+      "eer": 0.4079333986287953,
+      "score_seconds": 0.7748762079281732,
+      "accuracy_at_zero": 0.6095833333333334
+    },
+    "dinov2_svm": {
+      "n": 2400,
+      "positives": 358,
+      "negatives": 2042,
+      "threshold": -0.033547616398612784,
+      "auc": 0.5923689120645221,
+      "balanced_accuracy": 0.5759073424564591,
+      "accuracy": 0.57625,
+      "f1": 0.28831350594821553,
+      "far": 0.4236043095004897,
+      "frr": 0.4245810055865922,
+      "eer": 0.4245810055865922,
+      "score_seconds": 0.3346307079773396,
+      "accuracy_at_zero": 0.5858333333333333
+    },
+    "fusion_dinov2_svm": {
+      "n": 2400,
+      "positives": 358,
+      "negatives": 2042,
+      "threshold": 0.09403811968297318,
+      "auc": 0.6394992859448781,
+      "balanced_accuracy": 0.6100602432711932,
+      "accuracy": 0.6441666666666667,
+      "f1": 0.3200636942675159,
+      "far": 0.341332027424094,
+      "frr": 0.43854748603351956,
+      "eer": 0.3903036238981391,
+      "score_seconds": 0.6971284589963034,
+      "accuracy_at_zero": 0.6129166666666667
+    }
+  },
+  "test_pairs": "splits/archive_pilot/test_natural.csv",
+  "test_pairs_sha256": "0b0bfd09382bd7abc6761eb82d5da74dad05200166736fdcfab42513e3f0ece6",
+  "validation_lock_sha256": "dc32d68038cfa2e790e83aaa9e1c01ceec3b652de04d37ed88f4ff79e5337285"
+}

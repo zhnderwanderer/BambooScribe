@@ -1,0 +1,346 @@
+[
+  {
+    "id": "classic-o01",
+    "program": [
+      "hog_orientation_hellinger"
+    ],
+    "parent": null,
+    "change": "全局梯度",
+    "rationale": "观察抛开空间位置的方向分布。"
+  },
+  {
+    "id": "classic-o02",
+    "program": [
+      "hog_center_hellinger",
+      "hog_outer_hellinger",
+      "gap(hog_center_hellinger,hog_outer_hellinger)"
+    ],
+    "parent": null,
+    "change": "中心与边缘",
+    "rationale": "比较内外轮廓对空间错位的不同反应。"
+  },
+  {
+    "id": "classic-o03",
+    "program": [
+      "hog_block_hellinger_mean",
+      "hog_block_hellinger_q75",
+      "gap(hog_block_hellinger_mean,hog_block_hellinger_q75)"
+    ],
+    "parent": null,
+    "change": "局部失配",
+    "rationale": "局部高分位与平均距离的偏离可能反映少数特殊笔画。"
+  },
+  {
+    "id": "classic-o04",
+    "program": [
+      "lbp_fine_chi2_mean",
+      "lbp_coarse_chi2_mean",
+      "gap(lbp_fine_chi2_mean,lbp_coarse_chi2_mean)"
+    ],
+    "parent": null,
+    "change": "跨尺度纹理",
+    "rationale": "细尺度与粗尺度的卡方距离可提供两种笔迹粒度。"
+  },
+  {
+    "id": "classic-o05",
+    "program": [
+      "width_median_rel",
+      "width_iqr_rel"
+    ],
+    "parent": null,
+    "change": "宽度与离散度",
+    "rationale": "分别度量笔画中部宽度和宽度分布跨度。"
+  },
+  {
+    "id": "classic-o06",
+    "program": [
+      "width_mean_min",
+      "width_mean_max",
+      "width_mean_rel"
+    ],
+    "parent": null,
+    "change": "宽度水平",
+    "rationale": "同样的相对宽度差可能发生在粗笔和细笔两种条件。"
+  },
+  {
+    "id": "classic-o07",
+    "program": [
+      "width_q10_rel",
+      "width_median_rel",
+      "width_q90_rel",
+      "width_quantiles_rel_mean"
+    ],
+    "parent": null,
+    "change": "宽度分位",
+    "rationale": "比较细画、中位画和粗画的不一致程度。"
+  },
+  {
+    "id": "classic-o08",
+    "program": [
+      "contour_direction_hellinger",
+      "contour_turn_hellinger",
+      "gap(contour_direction_hellinger,contour_turn_hellinger)"
+    ],
+    "parent": null,
+    "change": "方向与转折",
+    "rationale": "将线段取向和曲折程度分开并测量两者差异。"
+  },
+  {
+    "id": "classic-o09",
+    "program": [
+      "ink_fraction_abs",
+      "skeleton_length_rel",
+      "largest_component_abs"
+    ],
+    "parent": null,
+    "change": "墨量与连通性",
+    "rationale": "把几何尺寸和主连通成分配合起来描述。"
+  },
+  {
+    "id": "classic-o10",
+    "program": [
+      "endpoint_rate_abs",
+      "junction_rate_abs",
+      "mul(endpoint_rate_abs,junction_rate_abs)"
+    ],
+    "parent": null,
+    "change": "骨架拓扑",
+    "rationale": "端点差和交点差共同升高时可能反映拓扑差异。"
+  },
+  {
+    "id": "classic-o11",
+    "program": [
+      "component_count_rel",
+      "largest_component_abs",
+      "gap(component_count_rel,largest_component_abs)"
+    ],
+    "parent": null,
+    "change": "连通域结构",
+    "rationale": "分散的笔迹与主笔迹块可能发生不同变化。"
+  },
+  {
+    "id": "classic-o12",
+    "program": [
+      "hog_cosine",
+      "lbp_fine_hellinger_mean",
+      "width_mean_rel"
+    ],
+    "parent": null,
+    "change": "三个特征族",
+    "rationale": "取一个梯度、一个纹理和一个宽度量作为简洁基准。"
+  },
+  {
+    "id": "classic-o13",
+    "program": [
+      "hog_orientation_hellinger",
+      "contour_direction_hellinger",
+      "mul(hog_orientation_hellinger,contour_direction_hellinger)"
+    ],
+    "parent": null,
+    "change": "两种方向测量",
+    "rationale": "比较像素梯度与墨迹边界方向的一致证据。"
+  },
+  {
+    "id": "classic-o14",
+    "program": [
+      "hog_block_hellinger_q75",
+      "contour_turn_hellinger",
+      "mul(hog_block_hellinger_q75,contour_turn_hellinger)"
+    ],
+    "parent": null,
+    "change": "局部变化与转折",
+    "rationale": "检验特殊区域和轮廓转折的联合信息。"
+  },
+  {
+    "id": "classic-o15",
+    "program": [
+      "hog_outer_hellinger",
+      "width_iqr_rel",
+      "mul(hog_outer_hellinger,width_iqr_rel)"
+    ],
+    "parent": null,
+    "change": "边缘与宽度",
+    "rationale": "外围布局变化和宽度离散性可互相调节。"
+  },
+  {
+    "id": "classic-o16",
+    "program": [
+      "hog_block_intersection_loss",
+      "lbp_fine_intersection_loss",
+      "lbp_coarse_intersection_loss"
+    ],
+    "parent": null,
+    "change": "直方图重叠",
+    "rationale": "使用同一重叠量比较空间梯度和多尺度纹理。"
+  },
+  {
+    "id": "classic-o17",
+    "program": [
+      "sqrt(hog_block_chi2_mean)",
+      "sqrt(lbp_fine_chi2_mean)",
+      "sqrt(lbp_coarse_chi2_mean)"
+    ],
+    "parent": null,
+    "change": "弱距离展开",
+    "rationale": "将局部直方图微小差异扩展到更多数值范围。"
+  },
+  {
+    "id": "classic-o18",
+    "program": [
+      "sq(hog_block_hellinger_q75)",
+      "sq(lbp_coarse_hellinger_q75)",
+      "sq(width_mean_rel)"
+    ],
+    "parent": null,
+    "change": "强差异放大",
+    "rationale": "以平方提高局部和宽度差异较大时的权重。"
+  },
+  {
+    "id": "classic-o19",
+    "program": [
+      "mean(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",
+      "gap(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",
+      "contour_direction_hellinger"
+    ],
+    "parent": null,
+    "change": "双尺度分解",
+    "rationale": "分离纹理的共同变化与尺度敏感部分。"
+  },
+  {
+    "id": "classic-o20",
+    "program": [
+      "hog_orientation_hellinger",
+      "mean(contour_direction_hellinger,contour_turn_hellinger)",
+      "width_quantiles_rel_mean",
+      "skeleton_length_rel"
+    ],
+    "parent": null,
+    "change": "整体笔迹",
+    "rationale": "汇总方向、转折、宽度和骨架长度。"
+  },
+  {
+    "id": "classic-o21",
+    "program": [
+      "mul(width_mean_rel,largest_component_abs)",
+      "mean(width_q10_rel,width_q90_rel)",
+      "ink_fraction_abs"
+    ],
+    "parent": null,
+    "change": "笔迹厚度与连接",
+    "rationale": "检查宽度变化是否主要出现在笔迹连通性变化时。"
+  },
+  {
+    "id": "classic-o22",
+    "program": [
+      "rel(hog_center_hellinger,hog_outer_hellinger)",
+      "rel(lbp_fine_hellinger_q75,lbp_coarse_hellinger_q75)",
+      "width_quantiles_rel_mean"
+    ],
+    "parent": null,
+    "change": "尺度对比",
+    "rationale": "用归一化差异衡量内外布局与局部纹理差距。"
+  },
+  {
+    "id": "classic-o23",
+    "program": [
+      "hog_orientation_hellinger",
+      "hog_block_hellinger_mean",
+      "lbp_fine_hellinger_q75",
+      "lbp_coarse_hellinger_q75",
+      "width_median_rel",
+      "contour_turn_hellinger"
+    ],
+    "parent": null,
+    "change": "纹理与轮廓并列",
+    "rationale": "同时保留局部梯度、两个纹理尺度及宽度转折。"
+  },
+  {
+    "id": "classic-o24",
+    "program": [
+      "hog_block_chi2_mean",
+      "contour_direction_chi2",
+      "contour_turn_chi2",
+      "mul(contour_direction_chi2,contour_turn_chi2)"
+    ],
+    "parent": null,
+    "change": "卡方边界",
+    "rationale": "用相同距离形式衡量梯度、方向和转折。"
+  },
+  {
+    "id": "classic-o25",
+    "program": [
+      "sqrt(ink_fraction_abs)",
+      "sqrt(endpoint_rate_abs)",
+      "sqrt(junction_rate_abs)",
+      "sqrt(width_mean_rel)"
+    ],
+    "parent": null,
+    "change": "细小形态差",
+    "rationale": "展开墨量、骨架与宽度的细微差异。"
+  },
+  {
+    "id": "classic-o26",
+    "program": [
+      "hog_outer_hellinger",
+      "lbp_fine_hellinger_q75",
+      "mul(hog_outer_hellinger,lbp_fine_hellinger_q75)",
+      "mul(hog_outer_hellinger,width_q90_rel)"
+    ],
+    "parent": null,
+    "change": "外围区域调节",
+    "rationale": "检验外围轮廓与粗笔画、细纹理的联合变化。"
+  },
+  {
+    "id": "classic-o27",
+    "program": [
+      "hog_block_hellinger_mean",
+      "lbp_fine_hellinger_mean",
+      "lbp_coarse_hellinger_mean",
+      "width_mean_rel",
+      "contour_direction_hellinger",
+      "contour_turn_hellinger",
+      "component_count_rel",
+      "largest_component_abs"
+    ],
+    "parent": null,
+    "change": "均匀覆盖",
+    "rationale": "八个直接统计分配给三个视觉特征族。"
+  },
+  {
+    "id": "classic-o28",
+    "program": [
+      "hog_cosine",
+      "gap(width_mean_min,width_mean_max)",
+      "mean(endpoint_rate_abs,junction_rate_abs)",
+      "mean(contour_direction_hellinger,contour_turn_hellinger)"
+    ],
+    "parent": null,
+    "change": "低维形态汇总",
+    "rationale": "用较少维数保留宽度范围、骨架和边界。"
+  },
+  {
+    "id": "classic-o29",
+    "program": [
+      "rel(width_q10_rel,width_q90_rel)",
+      "rel(component_count_rel,skeleton_length_rel)",
+      "gap(contour_direction_hellinger,hog_orientation_hellinger)",
+      "lbp_fine_hellinger_q75"
+    ],
+    "parent": null,
+    "change": "相对组成",
+    "rationale": "比较笔宽两尾、骨架碎裂以及不同方向估计。"
+  },
+  {
+    "id": "classic-o30",
+    "program": [
+      "sqrt(hog_block_hellinger_q75)",
+      "mean(lbp_fine_intersection_loss,lbp_coarse_intersection_loss)",
+      "mul(width_median_rel,contour_turn_hellinger)",
+      "gap(hog_center_hellinger,hog_outer_hellinger)",
+      "ink_fraction_abs"
+    ],
+    "parent": null,
+    "change": "互补几何",
+    "rationale": "分别编码分位、纹理重叠、转折与内部空间差。"
+  }
+]

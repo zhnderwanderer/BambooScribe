@@ -1,0 +1,541 @@
+{
+  "scores": {
+    "base": {
+      "config": {
+        "names": [
+          "o_avg6",
+          "o_cls6",
+          "o_std6",
+          "o_avg3",
+          "o_cls9",
+          "o_std3",
+          "o_avg9",
+          "i_hinge",
+          "b_avg6",
+          "b_avg9"
+        ],
+        "bandwidth": 0.0,
+        "ridge": 2.0,
+        "exponent": 1.0
+      },
+      "auc": [
+        0.9782555555555557,
+        0.9683333333333334,
+        0.9561222222222222
+      ],
+      "mean": 0.9675703703703703,
+      "fitness": 0.9647987767913839
+    },
+    "walk": {
+      "config": {
+        "names": [
+          "o_avg6",
+          "o_cls6",
+          "o_std6",
+          "o_avg3",
+          "o_cls9",
+          "o_std3",
+          "o_avg9",
+          "i_hinge",
+          "b_avg6",
+          "b_avg9",
+          "walk"
+        ],
+        "bandwidth": 0.0,
+        "ridge": 2.0,
+        "exponent": 1.0
+      },
+      "auc": [
+        0.9787777777777779,
+        0.9673888888888889,
+        0.9528666666666665
+      ],
+      "mean": 0.9663444444444443,
+      "fitness": 0.963097671355079
+    },
+    "only_walk": {
+      "config": {
+        "names": [
+          "walk"
+        ],
+        "bandwidth": 0.0,
+        "ridge": 2.0,
+        "exponent": 1.0
+      },
+      "auc": [
+        0.6224111111111111,
+        0.6542,
+        0.6323666666666667
+      ],
+      "mean": 0.636325925925926,
+      "fitness": 0.6322609062103445
+    },
+    "betti": {
+      "config": {
+        "names": [
+          "o_avg6",
+          "o_cls6",
+          "o_std6",
+          "o_avg3",
+          "o_cls9",
+          "o_std3",
+          "o_avg9",
+          "i_hinge",
+          "b_avg6",
+          "b_avg9",
+          "betti"
+        ],
+        "bandwidth": 0.0,
+        "ridge": 2.0,
+        "exponent": 1.0
+      },
+      "auc": [
+        0.9771333333333334,
+        0.9658666666666668,
+        0.9545666666666667
+      ],
+      "mean": 0.9658555555555556,
+      "fitness": 0.9630347211964552
+    },
+    "only_betti": {
+      "config": {
+        "names": [
+          "betti"
+        ],
+        "bandwidth": 0.0,
+        "ridge": 2.0,
+        "exponent": 1.0
+      },
+      "auc": [
+        0.6445444444444445,
+        0.6295444444444445,
+        0.6110888888888888
+      ],
+      "mean": 0.6283925925925926,
+      "fitness": 0.6242032189714591
+    },
+    "gray_curve": {
+      "config": {
+        "names": [
+          "o_avg6",
+          "o_cls6",
+          "o_std6",
+          "o_avg3",
+          "o_cls9",
+          "o_std3",
+          "o_avg9",
+          "i_hinge",
+          "b_avg6",
+          "b_avg9",
+          "gray_curve"
+        ],
+        "bandwidth": 0.0,
+        "ridge": 2.0,
+        "exponent": 1.0
+      },
+      "auc": [
+        0.9765666666666666,
+        0.9683222222222223,
+        0.9564222222222223
+      ],
+      "mean": 0.9671037037037037,
+      "fitness": 0.964571865796313
+    },
+    "only_gray_curve": {
+      "config": {
+        "names": [
+          "gray_curve"
+        ],
+        "bandwidth": 0.0,
+        "ridge": 2.0,
+        "exponent": 1.0
+      },
+      "auc": [
+        0.7099777777777778,
+        0.6933111111111111,
+        0.6975777777777779
+      ],
+      "mean": 0.7002888888888888,
+      "fitness": 0.6981244455852159
+    },
+    "euler": {
+      "config": {
+        "names": [
+          "o_avg6",
+          "o_cls6",
+          "o_std6",
+          "o_avg3",
+          "o_cls9",
+          "o_std3",
+          "o_avg9",
+          "i_hinge",
+          "b_avg6",
+          "b_avg9",
+          "euler"
+        ],
+        "bandwidth": 0.0,
+        "ridge": 2.0,
+        "exponent": 1.0
+      },
+      "auc": [
+        0.9778222222222221,
+        0.9661333333333334,
+        0.9557444444444445
+      ],
+      "mean": 0.9665666666666667,
+      "fitness": 0.9638053501641338
+    },
+    "only_euler": {
+      "config": {
+        "names": [
+          "euler"
+        ],
+        "bandwidth": 0.0,
+        "ridge": 2.0,
+        "exponent": 1.0
+      },
+      "auc": [
+        0.6221000000000001,
+        0.6151333333333333,
+        0.6258555555555555
+      ],
+      "mean": 0.6210296296296297,
+      "fitness": 0.6196694646145258
+    },
+    "walk+betti": {
+      "config": {
+        "names": [
+          "o_avg6",
+          "o_cls6",
+          "o_std6",
+          "o_avg3",
+          "o_cls9",
+          "o_std3",
+          "o_avg9",
+          "i_hinge",
+          "b_avg6",
+          "b_avg9",
+          "walk",
+          "betti"
+        ],
+        "bandwidth": 0.0,
+        "ridge": 2.0,
+        "exponent": 1.0
+      },
+      "auc": [
+        0.9774888888888889,
+        0.9649333333333334,
+        0.9520777777777778
+      ],
+      "mean": 0.9648333333333333,
+      "fitness": 0.9616568706586814
+    },
+    "walk+gray_curve": {
+      "config": {
+        "names": [
+          "o_avg6",
+          "o_cls6",
+          "o_std6",
+          "o_avg3",
+          "o_cls9",
+          "o_std3",
+          "o_avg9",
+          "i_hinge",
+          "b_avg6",
+          "b_avg9",
+          "walk",
+          "gray_curve"
+        ],
+        "bandwidth": 0.0,
+        "ridge": 2.0,
+        "exponent": 1.0
+      },
+      "auc": [
+        0.9768444444444444,
+        0.9666555555555556,
+        0.9526777777777778
+      ],
+      "mean": 0.9653925925925927,
+      "fitness": 0.9623594089203927
+    },
+    "walk+euler": {
+      "config": {
+        "names": [
+          "o_avg6",
+          "o_cls6",
+          "o_std6",
+          "o_avg3",
+          "o_cls9",
+          "o_std3",
+          "o_avg9",
+          "i_hinge",
+          "b_avg6",
+          "b_avg9",
+          "walk",
+          "euler"
+        ],
+        "bandwidth": 0.0,
+        "ridge": 2.0,
+        "exponent": 1.0
+      },
+      "auc": [
+        0.9787,
+        0.965288888888889,
+        0.9522333333333334
+      ],
+      "mean": 0.9654074074074074,
+      "fitness": 0.9620989745638002
+    },
+    "betti+gray_curve": {
+      "config": {
+        "names": [
+          "o_avg6",
+          "o_cls6",
+          "o_std6",
+          "o_avg3",
+          "o_cls9",
+          "o_std3",
+          "o_avg9",
+          "i_hinge",
+          "b_avg6",
+          "b_avg9",
+          "betti",
+          "gray_curve"
+        ],
+        "bandwidth": 0.0,
+        "ridge": 2.0,
+        "exponent": 1.0
+      },
+      "auc": [
+        0.9752888888888889,
+        0.9658333333333333,
+        0.9555777777777779
+      ],
+      "mean": 0.9655666666666667,
+      "fitness": 0.9631021014331775
+    },
+    "betti+euler": {
+      "config": {
+        "names": [
+          "o_avg6",
+          "o_cls6",
+          "o_std6",
+          "o_avg3",
+          "o_cls9",
+          "o_std3",
+          "o_avg9",
+          "i_hinge",
+          "b_avg6",
+          "b_avg9",
+          "betti",
+          "euler"
+        ],
+        "bandwidth": 0.0,
+        "ridge": 2.0,
+        "exponent": 1.0
+      },
+      "auc": [
+        0.9765444444444444,
+        0.9638888888888888,
+        0.9537888888888888
+      ],
+      "mean": 0.9647407407407407,
+      "fitness": 0.9618903233826637
+    },
+    "gray_curve+euler": {
+      "config": {
+        "names": [
+          "o_avg6",
+          "o_cls6",
+          "o_std6",
+          "o_avg3",
+          "o_cls9",
+          "o_std3",
+          "o_avg9",
+          "i_hinge",
+          "b_avg6",
+          "b_avg9",
+          "gray_curve",
+          "euler"
+        ],
+        "bandwidth": 0.0,
+        "ridge": 2.0,
+        "exponent": 1.0
+      },
+      "auc": [
+        0.9757000000000001,
+        0.9659111111111112,
+        0.9563333333333334
+      ],
+      "mean": 0.9659814814814816,
+      "fitness": 0.9635606002055278
+    },
+    "walk+betti+gray_curve": {
+      "config": {
+        "names": [
+          "o_avg6",
+          "o_cls6",
+          "o_std6",
+          "o_avg3",
+          "o_cls9",
+          "o_std3",
+          "o_avg9",
+          "i_hinge",
+          "b_avg6",
+          "b_avg9",
+          "walk",
+          "betti",
+          "gray_curve"
+        ],
+        "bandwidth": 0.0,
+        "ridge": 2.0,
+        "exponent": 1.0
+      },
+      "auc": [
+        0.976,
+        0.965,
+        0.9523
+      ],
+      "mean": 0.9644333333333334,
+      "fitness": 0.9614682939856461
+    },
+    "walk+betti+euler": {
+      "config": {
+        "names": [
+          "o_avg6",
+          "o_cls6",
+          "o_std6",
+          "o_avg3",
+          "o_cls9",
+          "o_std3",
+          "o_avg9",
+          "i_hinge",
+          "b_avg6",
+          "b_avg9",
+          "walk",
+          "betti",
+          "euler"
+        ],
+        "bandwidth": 0.0,
+        "ridge": 2.0,
+        "exponent": 1.0
+      },
+      "auc": [
+        0.9772888888888889,
+        0.9634222222222222,
+        0.9511000000000001
+      ],
+      "mean": 0.963937037037037,
+      "fitness": 0.9606615289559448
+    },
+    "walk+gray_curve+euler": {
+      "config": {
+        "names": [
+          "o_avg6",
+          "o_cls6",
+          "o_std6",
+          "o_avg3",
+          "o_cls9",
+          "o_std3",
+          "o_avg9",
+          "i_hinge",
+          "b_avg6",
+          "b_avg9",
+          "walk",
+          "gray_curve",
+          "euler"
+        ],
+        "bandwidth": 0.0,
+        "ridge": 2.0,
+        "exponent": 1.0
+      },
+      "auc": [
+        0.9762888888888889,
+        0.9650888888888889,
+        0.9532555555555555
+      ],
+      "mean": 0.9648777777777777,
+      "fitness": 0.9619982483344807
+    },
+    "betti+gray_curve+euler": {
+      "config": {
+        "names": [
+          "o_avg6",
+          "o_cls6",
+          "o_std6",
+          "o_avg3",
+          "o_cls9",
+          "o_std3",
+          "o_avg9",
+          "i_hinge",
+          "b_avg6",
+          "b_avg9",
+          "betti",
+          "gray_curve",
+          "euler"
+        ],
+        "bandwidth": 0.0,
+        "ridge": 2.0,
+        "exponent": 1.0
+      },
+      "auc": [
+        0.9747888888888889,
+        0.9643777777777777,
+        0.9551333333333333
+      ],
+      "mean": 0.9647666666666667,
+      "fitness": 0.9623082799754692
+    },
+    "walk+betti+gray_curve+euler": {
+      "config": {
+        "names": [
+          "o_avg6",
+          "o_cls6",
+          "o_std6",
+          "o_avg3",
+          "o_cls9",
+          "o_std3",
+          "o_avg9",
+          "i_hinge",
+          "b_avg6",
+          "b_avg9",
+          "walk",
+          "betti",
+          "gray_curve",
+          "euler"
+        ],
+        "bandwidth": 0.0,
+        "ridge": 2.0,
+        "exponent": 1.0
+      },
+      "auc": [
+        0.9752888888888889,
+        0.9633777777777778,
+        0.9522999999999999
+      ],
+      "mean": 0.9636555555555555,
+      "fitness": 0.9607813151835529
+    },
+    "only_walk+betti+gray_curve+euler": {
+      "config": {
+        "names": [
+          "walk",
+          "betti",
+          "gray_curve",
+          "euler"
+        ],
+        "bandwidth": 0.0,
+        "ridge": 2.0,
+        "exponent": 1.0
+      },
+      "auc": [
+        0.7377111111111112,
+        0.7359555555555555,
+        0.7420777777777778
+      ],
+      "mean": 0.7385814814814816,
+      "fitness": 0.7377933444506146
+    }
+  },
+  "chosen": "gray_curve"
+}

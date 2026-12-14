@@ -1,0 +1,263 @@
+{
+  "configs": {
+    "base": {
+      "names": [
+        "o_avg6",
+        "o_cls6",
+        "o_std6",
+        "o_avg3",
+        "o_cls9",
+        "o_std3",
+        "o_avg9",
+        "i_hinge",
+        "b_avg6",
+        "b_avg9"
+      ],
+      "bandwidth": 0.0,
+      "ridge": 2.0,
+      "exponent": 1.0
+    },
+    "diffusion": {
+      "names": [
+        "o_avg6",
+        "o_cls6",
+        "o_std6",
+        "o_avg3",
+        "o_cls9",
+        "o_std3",
+        "o_avg9",
+        "i_hinge",
+        "b_avg6",
+        "b_avg9"
+      ],
+      "bandwidth": 0.0,
+      "ridge": 2.0,
+      "exponent": 1.0,
+      "k": 40,
+      "steps": 3,
+      "mix": 0.2
+    },
+    "combined": {
+      "names": [
+        "o_avg6",
+        "o_cls6",
+        "o_std6",
+        "o_avg3",
+        "o_cls9",
+        "o_std3",
+        "o_avg9",
+        "i_hinge",
+        "b_avg6",
+        "b_avg9",
+        "gray_curve"
+      ],
+      "bandwidth": 0.0,
+      "ridge": 2.0,
+      "exponent": 1.0,
+      "k": 40,
+      "steps": 3,
+      "mix": 0.2
+    },
+    "gray_curve": {
+      "names": [
+        "o_avg6",
+        "o_cls6",
+        "o_std6",
+        "o_avg3",
+        "o_cls9",
+        "o_std3",
+        "o_avg9",
+        "i_hinge",
+        "b_avg6",
+        "b_avg9",
+        "gray_curve"
+      ],
+      "bandwidth": 0.0,
+      "ridge": 2.0,
+      "exponent": 1.0
+    },
+    "conflict4": {
+      "names": [
+        "o_avg6",
+        "o_cls6",
+        "o_std6",
+        "o_avg3",
+        "o_cls9",
+        "o_std3",
+        "o_avg9",
+        "i_hinge",
+        "b_avg6",
+        "b_avg9"
+      ],
+      "bandwidth": 0.0,
+      "ridge": 2.0,
+      "exponent": 1.0,
+      "conflict": 4
+    },
+    "signed4": {
+      "names": [
+        "o_avg6",
+        "o_cls6",
+        "o_std6",
+        "o_avg3",
+        "o_cls9",
+        "o_std3",
+        "o_avg9",
+        "i_hinge",
+        "b_avg6",
+        "b_avg9"
+      ],
+      "bandwidth": 0.0,
+      "ridge": 2.0,
+      "exponent": 1.0,
+      "k": 40,
+      "steps": 3,
+      "mix": 0.2,
+      "conflict": 4
+    },
+    "neighbors": {
+      "names": [
+        "o_avg6",
+        "o_cls6",
+        "o_std6",
+        "o_avg3",
+        "o_cls9",
+        "o_std3",
+        "o_avg9",
+        "i_hinge",
+        "b_avg6",
+        "b_avg9"
+      ],
+      "bandwidth": 0.0,
+      "ridge": 2.0,
+      "exponent": 1.0,
+      "k": 40,
+      "steps": 0,
+      "mix": 0.2
+    },
+    "walk": {
+      "names": [
+        "o_avg6",
+        "o_cls6",
+        "o_std6",
+        "o_avg3",
+        "o_cls9",
+        "o_std3",
+        "o_avg9",
+        "i_hinge",
+        "b_avg6",
+        "b_avg9",
+        "walk"
+      ],
+      "bandwidth": 0.0,
+      "ridge": 2.0,
+      "exponent": 1.0
+    },
+    "betti": {
+      "names": [
+        "o_avg6",
+        "o_cls6",
+        "o_std6",
+        "o_avg3",
+        "o_cls9",
+        "o_std3",
+        "o_avg9",
+        "i_hinge",
+        "b_avg6",
+        "b_avg9",
+        "betti"
+      ],
+      "bandwidth": 0.0,
+      "ridge": 2.0,
+      "exponent": 1.0
+    },
+    "euler": {
+      "names": [
+        "o_avg6",
+        "o_cls6",
+        "o_std6",
+        "o_avg3",
+        "o_cls9",
+        "o_std3",
+        "o_avg9",
+        "i_hinge",
+        "b_avg6",
+        "b_avg9",
+        "euler"
+      ],
+      "bandwidth": 0.0,
+      "ridge": 2.0,
+      "exponent": 1.0
+    },
+    "walk+betti+euler": {
+      "names": [
+        "o_avg6",
+        "o_cls6",
+        "o_std6",
+        "o_avg3",
+        "o_cls9",
+        "o_std3",
+        "o_avg9",
+        "i_hinge",
+        "b_avg6",
+        "b_avg9",
+        "walk",
+        "betti",
+        "euler"
+      ],
+      "bandwidth": 0.0,
+      "ridge": 2.0,
+      "exponent": 1.0
+    },
+    "walk+betti+gray_curve+euler": {
+      "names": [
+        "o_avg6",
+        "o_cls6",
+        "o_std6",
+        "o_avg3",
+        "o_cls9",
+        "o_std3",
+        "o_avg9",
+        "i_hinge",
+        "b_avg6",
+        "b_avg9",
+        "walk",
+        "betti",
+        "gray_curve",
+        "euler"
+      ],
+      "bandwidth": 0.0,
+      "ridge": 2.0,
+      "exponent": 1.0
+    }
+  },
+  "eligible": [
+    "base",
+    "diffusion",
+    "combined",
+    "gray_curve",
+    "conflict4",
+    "signed4"
+  ],
+  "rule": "max mean validation BA, then mean validation AUC, then earlier in roster",
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "hashes": {
+    "artifacts/features/topology.npz": "ba561a1ca6dbf140e8a5e405ec2ea0cc07488c8e2fb15ffa5546295934a6ee57",
+    "results/style_search/protocol.json": "9b756e6af794758f911fb3b1e649992e6324514ff265ad29822b871621d36edd",
+    "results/style_search/selection.json": "23198482d31c295b4a84da76ce5f2fce652bbd863befa1564b7c2c240f166ba1",
+    "splits/archive_pilot/protocol.json": "63a679f1736c1abddaf48e82415b7b5e008ec83ce9d8686ac24c592a396e9076",
+    "results/topology/screen_plan.json": "bdd6c41c256a48a7e8568f9f08c7f2be29ea52eaca895194a16b7fbb4175996c",
+    "results/topology/screen.json": "b0d57c24eea59cab6300c93049fd6747828cb7331e61aacf72525243e1ac9d1a",
+    "results/topology/glyph_search.json": "00cffe507028863c800656a589b7b6713d1a1656e406dbcb961426f83c504ee5",
+    "results/topology/graph_search.json": "b8a65666308d05c70bf8a6fad0432de075de3f868687c4e68dadba36aa1ee01a",
+    "bambooscribe/glyph_topology.py": "3f4c88ec48aacbc14195dc32a99297304370f6e85c127b0a66124d7b95ed2bd0",
+    "bambooscribe/topology_experiment.py": "a06adea55d55d549334c2ec95425bd82c6b33066ac7fc535a41fc96fc5f4a534",
+    "bambooscribe/topology_model.py": "b3ebdd81bd0c448cce2565e3634ef471dfd4254fbd5de68ead17b4fe02a417e3",
+    "bambooscribe/topology_screen.py": "076604e9e980d4e645c44e3d2f0807092736271ac1d0d57a004f3b9f0a39d610",
+    "bambooscribe/topology_search.py": "f97d66d4712900a21f1ac36f45e09ddf1cfbb1ceff67adc542915e3ea76dff04"
+  }
+}

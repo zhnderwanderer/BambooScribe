@@ -1,0 +1,155 @@
+[
+  {
+    "id": "fusion-e21",
+    "program": [
+      "mul(dinov2_cosine,contour_turn_hellinger)",
+      "mul(dinov2_l2_rel,width_quantiles_rel_mean)",
+      "gap(dinov2_cosine,hog_block_hellinger_q75)",
+      "lbp_fine_hellinger_mean",
+      "lbp_coarse_hellinger_mean",
+      "gap(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",
+      "contour_turn_hellinger",
+      "width_quantiles_rel_mean"
+    ],
+    "parent": "fusion-e19",
+    "change": "补入两类直接形态量",
+    "rationale": "e19 平均 AUC 0.85010 最高，e11 直接转折的平均 BA 0.78000 最高，检验两者能否结合。"
+  },
+  {
+    "id": "fusion-e22",
+    "program": [
+      "mul(dinov2_cosine,contour_turn_hellinger)",
+      "mul(dinov2_l2_rel,width_quantiles_rel_mean)",
+      "lbp_fine_hellinger_mean",
+      "lbp_coarse_hellinger_mean",
+      "gap(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)"
+    ],
+    "parent": "fusion-e19",
+    "change": "删除冻结与梯度偏差项",
+    "rationale": "e19 对 e11 仅高 0.00008，精简非纹理项检验这一名次差是否依赖该列。"
+  },
+  {
+    "id": "fusion-e23",
+    "program": [
+      "mul(dinov2_cosine,contour_turn_hellinger)",
+      "mul(dinov2_l2_rel,width_quantiles_rel_mean)",
+      "gap(dinov2_cosine,hog_block_hellinger_q75)",
+      "lbp_fine_hellinger_mean",
+      "lbp_coarse_hellinger_mean",
+      "gap(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",
+      "dinov2_l2_rel"
+    ],
+    "parent": "fusion-e19",
+    "change": "补入冻结直接距离",
+    "rationale": "e19 的冻结量只出现在组合项，追加 e11 的直接欧氏量可使 SVM 独立使用该度量。"
+  },
+  {
+    "id": "fusion-e24",
+    "program": [
+      "mul(dinov2_cosine,contour_turn_hellinger)",
+      "mul(dinov2_l2_rel,width_quantiles_rel_mean)",
+      "gap(dinov2_cosine,hog_block_hellinger_q75)",
+      "lbp_fine_hellinger_mean",
+      "lbp_coarse_hellinger_mean",
+      "gap(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",
+      "rel(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",
+      "contour_turn_chi2"
+    ],
+    "parent": "fusion-e19",
+    "change": "加入尺度相对差和转折卡方",
+    "rationale": "e18 使用转折卡方有 0.84973 的 AUC，e19 连续三个纹理项表现较好，检验互补关系。"
+  },
+  {
+    "id": "fusion-e25",
+    "program": [
+      "dinov2_l2_rel",
+      "lbp_fine_hellinger_mean",
+      "lbp_coarse_hellinger_mean",
+      "gap(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",
+      "width_quantiles_rel_mean",
+      "contour_turn_hellinger",
+      "mul(dinov2_cosine,contour_turn_hellinger)",
+      "mul(dinov2_l2_rel,width_quantiles_rel_mean)"
+    ],
+    "parent": "fusion-e11",
+    "change": "加入 e19 的两种交互",
+    "rationale": "e11 的 BA 0.78000 高于 e19，保留其六列，仅追加冻结与宽度、转折的两个乘积。"
+  },
+  {
+    "id": "fusion-e26",
+    "program": [
+      "dinov2_l2_rel",
+      "lbp_fine_hellinger_mean",
+      "lbp_coarse_hellinger_mean",
+      "gap(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",
+      "width_quantiles_rel_mean",
+      "contour_turn_hellinger",
+      "width_mean_rel"
+    ],
+    "parent": "fusion-e11",
+    "change": "增加平均笔宽相对差",
+    "rationale": "e16 包含平均笔宽、弱折 AUC 0.8342；在 e11 观察平均宽度是否补充分位汇总。"
+  },
+  {
+    "id": "fusion-e27",
+    "program": [
+      "dinov2_cosine",
+      "lbp_fine_hellinger_mean",
+      "lbp_coarse_hellinger_mean",
+      "gap(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",
+      "width_quantiles_rel_mean",
+      "contour_turn_hellinger"
+    ],
+    "parent": "fusion-e11",
+    "change": "将冻结欧氏量替换成角度",
+    "rationale": "e20 与 e05 的均 AUC 同为 0.84795；将这一替换移到有转折量且 BA 领先的家系。"
+  },
+  {
+    "id": "fusion-e28",
+    "program": [
+      "dinov2_l2_rel",
+      "lbp_coarse_hellinger_q75",
+      "contour_turn_chi2",
+      "width_quantiles_rel_mean",
+      "lbp_fine_hellinger_mean",
+      "lbp_coarse_hellinger_mean",
+      "gap(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",
+      "contour_turn_hellinger"
+    ],
+    "parent": "fusion-e18",
+    "change": "以直接转折替换冻结平方量",
+    "rationale": "e18 AUC 0.84973、BA 0.77778，尝试借用 e11 直接转折以改善关键工作点。"
+  },
+  {
+    "id": "fusion-e29",
+    "program": [
+      "dinov2_l2_rel",
+      "hog_cosine",
+      "lbp_fine_hellinger_mean",
+      "lbp_coarse_hellinger_q75",
+      "width_mean_rel",
+      "contour_direction_hellinger",
+      "contour_turn_hellinger",
+      "rel(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)"
+    ],
+    "parent": "fusion-e16",
+    "change": "把绝对尺度差改为相对尺度差",
+    "rationale": "e16 的 AUC 标准差 0.01327 小于前三中的 e11/e18；保留其测量覆盖，仅改尺度归一化。"
+  },
+  {
+    "id": "fusion-e30",
+    "program": [
+      "dinov2_l2_rel",
+      "lbp_fine_hellinger_mean",
+      "lbp_coarse_hellinger_mean",
+      "gap(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",
+      "width_quantiles_rel_mean",
+      "contour_turn_chi2",
+      "sqrt(width_mean_rel)",
+      "mul(dinov2_l2_rel,contour_turn_hellinger)"
+    ],
+    "parent": "fusion-e05",
+    "change": "从首代精英扩展笔画转折与宽度",
+    "rationale": "e05 相比 e11 有略低折间波动，保留其五列，以不同的转折距离和冻结交互探索相邻区域。"
+  }
+]

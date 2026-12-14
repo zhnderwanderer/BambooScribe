@@ -1,0 +1,7 @@
+{
+  "config_sha256": "3c7d55a51a33fcf46553a44bb34594e1aea1cca8f2dd319d1f05813f4ee944c0",
+  "candidates": {
+    "configs/efe/classic/fixed.json": "c00865489a6272f29c0b0b3808a424f17367e3d16b0e4256c68877c415eed67e",
+    "configs/efe/fusion/fixed.json": "4c4b0f1c1c7182c9792ff9b03a0bd2899dca4cae66c2e1bd3aa92032cd06a497"
+  }
+}

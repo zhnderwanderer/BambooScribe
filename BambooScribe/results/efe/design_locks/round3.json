@@ -1,0 +1,11 @@
+{
+  "config_sha256": "3c7d55a51a33fcf46553a44bb34594e1aea1cca8f2dd319d1f05813f4ee944c0",
+  "candidates": {
+    "configs/efe/classic/round3.json": "661fd22f34b606512759490a8156069ffd8747346686800016ed56f23ebbf539",
+    "configs/efe/fusion/round3.json": "e0cbb14b6d2e43913f07e923fc5aa3301aacb86c376fca46f626c28fa732dd1d"
+  },
+  "results/efe/inner/classic/round1.jsonl": "ac3384b7fa31cde055f20ca9e5b03039f3ac3b5b2563de1d86fa0cf30ef04b4c",
+  "results/efe/inner/classic/round2.jsonl": "71772c8bcc12b51bff5e51195d6b714a744fcb2a76bbc773e954bb5402c4c469",
+  "results/efe/inner/fusion/round1.jsonl": "6a424b3cbda0ce6107e0e7ca2c388bc0df047e40b13e49366b2d84adcb66fdd0",
+  "results/efe/inner/fusion/round2.jsonl": "c1a2f83b853ee07e4584ff0278a9390d02f66278325128e2e093283a7ca5bf86"
+}

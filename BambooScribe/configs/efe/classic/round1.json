@@ -1,0 +1,128 @@
+[
+  {
+    "id": "classic-e01",
+    "program": [
+      "width_mean_rel",
+      "contour_turn_hellinger"
+    ],
+    "parent": null,
+    "change": "笔宽与转折",
+    "rationale": "以两个解释明确的形态差作为可简单增删的起点。"
+  },
+  {
+    "id": "classic-e02",
+    "program": [
+      "hog_cosine",
+      "lbp_fine_hellinger_q75",
+      "width_iqr_rel",
+      "mul(lbp_fine_hellinger_q75,width_iqr_rel)"
+    ],
+    "parent": null,
+    "change": "细纹理与笔宽",
+    "rationale": "测试纹理尾部与宽度变化的耦合程度。"
+  },
+  {
+    "id": "classic-e03",
+    "program": [
+      "hog_center_hellinger",
+      "hog_outer_hellinger",
+      "hog_orientation_hellinger",
+      "rel(hog_center_hellinger,hog_outer_hellinger)"
+    ],
+    "parent": null,
+    "change": "空间分区",
+    "rationale": "考察全局和分区方向度量及内外相对差。"
+  },
+  {
+    "id": "classic-e04",
+    "program": [
+      "lbp_fine_hellinger_mean",
+      "lbp_coarse_hellinger_mean",
+      "gap(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)",
+      "width_quantiles_rel_mean",
+      "contour_direction_hellinger"
+    ],
+    "parent": null,
+    "change": "尺度与轮廓",
+    "rationale": "保留多尺度纹理基准和笔画方向。"
+  },
+  {
+    "id": "classic-e05",
+    "program": [
+      "ink_fraction_abs",
+      "endpoint_rate_abs",
+      "junction_rate_abs",
+      "component_count_rel",
+      "largest_component_abs"
+    ],
+    "parent": null,
+    "change": "形态基线",
+    "rationale": "仅用覆盖、拓扑、连通性的几何汇总。"
+  },
+  {
+    "id": "classic-e06",
+    "program": [
+      "mul(hog_orientation_hellinger,contour_direction_hellinger)",
+      "sqrt(width_median_rel)",
+      "mean(lbp_fine_hellinger_q75,lbp_coarse_hellinger_q75)"
+    ],
+    "parent": null,
+    "change": "紧凑交互",
+    "rationale": "用三个非线性项分别概括方向、笔宽和纹理。"
+  },
+  {
+    "id": "classic-e07",
+    "program": [
+      "hog_block_hellinger_mean",
+      "hog_block_hellinger_q75",
+      "lbp_fine_chi2_mean",
+      "lbp_coarse_chi2_mean",
+      "contour_turn_chi2",
+      "width_q90_rel"
+    ],
+    "parent": null,
+    "change": "宽范围直接量",
+    "rationale": "探索高分位角向变化、双尺度纹理及笔端转折。"
+  },
+  {
+    "id": "classic-e08",
+    "program": [
+      "width_mean_min",
+      "width_mean_max",
+      "mul(width_mean_min,contour_turn_hellinger)",
+      "mul(width_mean_max,contour_turn_hellinger)"
+    ],
+    "parent": null,
+    "change": "宽度条件化",
+    "rationale": "检查转折差在不同粗细笔画组合中的作用。"
+  },
+  {
+    "id": "classic-e09",
+    "program": [
+      "hog_block_intersection_loss",
+      "lbp_fine_intersection_loss",
+      "lbp_coarse_intersection_loss",
+      "gap(lbp_fine_intersection_loss,lbp_coarse_intersection_loss)",
+      "sqrt(skeleton_length_rel)"
+    ],
+    "parent": null,
+    "change": "重叠和长度",
+    "rationale": "检验交集距离的跨尺度偏离与骨架长度。"
+  },
+  {
+    "id": "classic-e10",
+    "program": [
+      "hog_block_hellinger_mean",
+      "hog_orientation_hellinger",
+      "lbp_coarse_hellinger_q75",
+      "width_mean_rel",
+      "width_q10_rel",
+      "width_q90_rel",
+      "contour_turn_hellinger",
+      "junction_rate_abs"
+    ],
+    "parent": null,
+    "change": "全族覆盖",
+    "rationale": "以满预算的原始统计为删减或替换提供起点。"
+  }
+]

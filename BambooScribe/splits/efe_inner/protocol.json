@@ -1,0 +1,86 @@
+{
+  "outer_images_sha256": "20706aab7de884e7d7cb6fd74fa5d42c4c35b7ad936d1e1c9345804748a92e83",
+  "outer_protocol_sha256": "63a679f1736c1abddaf48e82415b7b5e008ec83ce9d8686ac24c592a396e9076",
+  "seed": 64491,
+  "folds": 3,
+  "train_pairs": 1200,
+  "validation_pairs": 600,
+  "train_pair_seeds": [
+    64492,
+    64502,
+    64512
+  ],
+  "validation_pair_seeds": [
+    64493,
+    64503,
+    64513
+  ],
+  "grouping_evidence": [
+    "family",
+    "sha256",
+    "original_image_id",
+    "duplicate_group",
+    "source_group",
+    "manuscript_id",
+    "slip_id"
+  ],
+  "counts": [
+    {
+      "fold": 0,
+      "part": "train",
+      "images": 961,
+      "image_groups": 961,
+      "writers": 11,
+      "writers_with_positive_pairs": 11
+    },
+    {
+      "fold": 0,
+      "part": "val",
+      "images": 480,
+      "image_groups": 480,
+      "writers": 11,
+      "writers_with_positive_pairs": 10
+    },
+    {
+      "fold": 1,
+      "part": "train",
+      "images": 961,
+      "image_groups": 961,
+      "writers": 11,
+      "writers_with_positive_pairs": 11
+    },
+    {
+      "fold": 1,
+      "part": "val",
+      "images": 480,
+      "image_groups": 480,
+      "writers": 11,
+      "writers_with_positive_pairs": 10
+    },
+    {
+      "fold": 2,
+      "part": "train",
+      "images": 960,
+      "image_groups": 960,
+      "writers": 11,
+      "writers_with_positive_pairs": 11
+    },
+    {
+      "fold": 2,
+      "part": "val",
+      "images": 481,
+      "image_groups": 481,
+      "writers": 11,
+      "writers_with_positive_pairs": 10
+    }
+  ],
+  "sha256": {
+    "fold_0_train.csv": "439f578b96a91132cd712969c4a76da354dec08a2d329dfd7b1258dbc54ab03e",
+    "fold_0_val.csv": "24818e2ddcf48821db94c18d0d2aa586498612f2017d7b74aabaceb9b389c295",
+    "fold_1_train.csv": "ce2b0c03ff8ec758399b2b646a199bf70af1ecbf46308f03c83fb71441d7b815",
+    "fold_1_val.csv": "da0f0ffeb77fc8a62708ac4936f0950aa232927b437f855178725834b8406b4c",
+    "fold_2_train.csv": "73ca8755ce1cfc9a1f0519fb0ca417eb1d9587ad71db2b495c0cc2a1e13e518e",
+    "fold_2_val.csv": "1c4758af8c287ab8dc45a1fceca29181fa2c0af695aa21f6165ed7307018a8fb",
+    "images.csv": "05c7e56103021c92f717c01ad17451224e6b291b6ee8ec46e6abc127c20cdac0"
+  }
+}

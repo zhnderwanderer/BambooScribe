@@ -1,0 +1,7 @@
+{
+  "bambooscribe/model.py": "ba8e5411eb040629d17b692d96915cc4ec0c56fdc0165709a64e42af76775c27",
+  "bambooscribe/experiment.py": "09963ba6beb517b950d51f66f5abbc72582ab5bc5772aca76c516bc59a5f1ccb",
+  "bambooscribe/siamese.py": "dcf29814fabaef59cbe3b56006bc8aa269f56a3ffd93d0163881b12bee7b4444",
+  "bambooscribe/siamese_model.py": "d5125ec8a7c58707f805b87ed74e3d99d5b16c981ce88fa5ad4e417106d3ea42",
+  "configs/siamese.json": "74e766ca5200f784292726c1fbd64f20c88b105391daa4bd22523ea874cd757a"
+}

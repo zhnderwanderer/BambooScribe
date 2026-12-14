@@ -1,0 +1,37 @@
+{
+  "source_url": "https://raw.githubusercontent.com/dimiliakop/ScribeVerification/9fdec18844e77794de808eddd0d5a2c8043b176b/data/test_pairs.csv",
+  "sha256": "d342b914ffc20a801e45b878e19b655f67075a3ed6f7ccea55f8e355f9b59b96",
+  "manifest_bytes": 2132965,
+  "image_bytes_in_manifest": 0,
+  "rows": 30000,
+  "unique_ordered_pairs": 26835,
+  "unique_unordered_pairs": 25509,
+  "unique_paths": 3140,
+  "self_pairs": 0,
+  "mismatches_against_parent_directory": 0,
+  "same_scribe": {
+    "rows": 15000,
+    "unique_unordered_pairs": 11071,
+    "rows_beyond_first_occurrence": 3929,
+    "distinct_pairs_repeated": 1754,
+    "max_occurrences": 61,
+    "one_pair_with_max_occurrences": [
+      "data\\test\\Bie Gua\\别卦0005.png",
+      "data\\test\\Bie Gua\\别卦0007.png"
+    ]
+  },
+  "different_scribe": {
+    "rows": 15000,
+    "unique_unordered_pairs": 14438,
+    "rows_beyond_first_occurrence": 562,
+    "distinct_pairs_repeated": 499,
+    "max_occurrences": 5,
+    "one_pair_with_max_occurrences": [
+      "data\\test\\Bie Gua\\别卦0001.png",
+      "data\\test\\Feng Xu Zhi Ming\\封许0027.png"
+    ]
+  },
+  "published_wang_table2_test_images": 3150,
+  "published_wang_table2_url": "https://www.nature.com/articles/s40494-026-02416-8/tables/2",
+  "per_writer_negative_count_rule": "Count a negative pair for each of its endpoint scribes."
+}

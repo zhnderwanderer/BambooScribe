@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+data/raw/
+artifacts/
+.env
+.env.*
+*.log
+*.pt
+*.joblib
+!results/archive_pilot/seed-*/E2_classic_kissme_svm/model.joblib
+!results/efe/models/classic/evolution_kissme/seed-*/model.joblib
+!results/efe/models/fusion/evolution_kissme/seed-*/model.joblib
+!results/style_search/selected_svm/*/model.joblib
+!results/siamese/seed-*/best.pt

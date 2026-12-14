@@ -1,0 +1,12 @@
+scribe,table2_test_images,distinct_manifest_paths,distinct_paths_minus_published_count,positive_rows,positive_unique_unordered_pairs,positive_rows_beyond_first_occurrence,positive_distinct_pairs_repeated,positive_max_occurrences,negative_touching_scribe_rows,negative_touching_scribe_unique_unordered_pairs,negative_touching_scribe_rows_beyond_first_occurrence,negative_touching_scribe_distinct_pairs_repeated,negative_touching_scribe_max_occurrences
+Yin Zhi,852,850,-2,1363,1361,2,2,2,2771,2762,9,9,2
+Guan Zhong,377,377,0,1346,1338,8,8,2,2686,2665,21,21,2
+Huang Men,1071,1063,-8,1350,1348,2,2,2,2670,2660,10,10,2
+Shi Fa,420,420,0,1360,1347,13,13,2,2722,2701,21,21,2
+Bao Xun,40,40,0,1405,647,758,429,7,2701,2571,130,117,4
+Cheng Wu,53,53,0,1368,866,502,364,6,2739,2602,137,121,4
+Chu Ju,111,111,0,1379,1258,121,109,3,2737,2673,64,59,3
+Liang Chen,71,71,0,1379,1074,305,249,5,2770,2665,105,96,4
+Bie Gua,8,8,0,1404,28,1376,28,61,2689,2292,397,337,5
+Feng Xu Zhi Ming,40,40,0,1355,660,695,414,8,2808,2655,153,135,5
+Ming Xun,107,107,0,1291,1144,147,136,4,2707,2630,77,72,4

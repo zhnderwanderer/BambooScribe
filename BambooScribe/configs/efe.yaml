@@ -1,0 +1,19 @@
+{
+  "protocol": "splits/archive_pilot",
+  "routes": ["classic","fusion"],
+  "seeds": [42,123,2026],
+  "rounds": [10,10,10],
+  "random_seed": {"classic": 64012, "fusion": 64013},
+  "search_budget_per_route_and_arm": 30,
+  "inner_folds": 3,
+  "inner_train_pairs": 1200,
+  "inner_validation_pairs": 600,
+  "training": "StandardScaler + RBF SVC, C=1, gamma=scale; per-family PCA32 then row normalization",
+  "inner_order": ["mean_auc desc", "mean_balanced_accuracy_at_zero desc", "sd_auc asc", "program_length asc", "seconds asc", "id asc"],
+  "outer_models_per_route": ["raw","manual","random","oneshot","evolution","raw_kissme","evolution_kissme"],
+  "manual_program": ["hog_orientation_hellinger","hog_block_chi2_mean","lbp_fine_hellinger_mean","lbp_coarse_hellinger_mean","width_median_rel","endpoint_rate_abs","contour_direction_hellinger","contour_turn_hellinger"],
+  "outer_rule": "Fit three locked training manifests independently. Per-seed threshold maximizes validation balanced accuracy. Nominate the highest mean validation balanced accuracy per route across the seven named arms and that route's previous locked SVM; break ties by mean validation AUC then prefer existing baseline. Report all ablations on both fixed tests.",
+  "test_policy": "One locked EFE cohort before new test evaluation. Prior historical SVM test results are already known; this is a paired retrospective comparison.",
+  "random_generator": "1..8 features uniform width; per draw 1/2 primitive, 1/6 unary, 1/3 binary. Uniform primitives and operators within category; no nested or repeated token and no repeated program within arm.",
+  "resources": "Three fixed inner folds per trial. Program DSL uses bounded allowlisted numeric operations. No external inference API."
+}

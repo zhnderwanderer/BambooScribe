@@ -1,0 +1,67 @@
+fold,part,scribe_id,images,same_pairs,different_pairs_touching
+0,train,Bao Xun,53,60,109
+0,train,Bie Gua,2,1,110
+0,train,Cheng Wu,48,60,108
+0,train,Chu Ju,63,59,108
+0,train,Feng Xu Zhi Ming,53,60,110
+0,train,Guan Zhong,156,60,109
+0,train,Huang Men,148,60,108
+0,train,Liang Chen,56,60,110
+0,train,Ming Xun,71,60,109
+0,train,Shi Fa,159,60,109
+0,train,Yin Zhi,152,60,110
+0,val,Bao Xun,26,30,56
+0,val,Bie Gua,1,0,56
+0,val,Cheng Wu,24,30,55
+0,val,Chu Ju,31,30,53
+0,val,Feng Xu Zhi Ming,27,30,54
+0,val,Guan Zhong,78,30,53
+0,val,Huang Men,75,30,55
+0,val,Liang Chen,27,30,55
+0,val,Ming Xun,36,30,56
+0,val,Shi Fa,79,30,52
+0,val,Yin Zhi,76,30,55
+1,train,Bao Xun,53,60,110
+1,train,Bie Gua,2,1,108
+1,train,Cheng Wu,48,60,107
+1,train,Chu Ju,62,60,109
+1,train,Feng Xu Zhi Ming,54,60,109
+1,train,Guan Zhong,156,60,109
+1,train,Huang Men,149,59,108
+1,train,Liang Chen,55,60,110
+1,train,Ming Xun,71,60,110
+1,train,Shi Fa,159,60,110
+1,train,Yin Zhi,152,60,110
+1,val,Bao Xun,26,30,55
+1,val,Bie Gua,1,0,55
+1,val,Cheng Wu,24,30,56
+1,val,Chu Ju,32,30,56
+1,val,Feng Xu Zhi Ming,26,30,56
+1,val,Guan Zhong,78,30,52
+1,val,Huang Men,74,30,54
+1,val,Liang Chen,28,30,53
+1,val,Ming Xun,36,30,54
+1,val,Shi Fa,79,30,53
+1,val,Yin Zhi,76,30,56
+2,train,Bao Xun,52,60,110
+2,train,Bie Gua,2,1,108
+2,train,Cheng Wu,48,60,110
+2,train,Chu Ju,63,60,110
+2,train,Feng Xu Zhi Ming,53,60,110
+2,train,Guan Zhong,156,60,110
+2,train,Huang Men,149,60,107
+2,train,Liang Chen,55,60,109
+2,train,Ming Xun,72,60,109
+2,train,Shi Fa,158,59,107
+2,train,Yin Zhi,152,60,110
+2,val,Bao Xun,27,30,58
+2,val,Bie Gua,1,0,56
+2,val,Cheng Wu,24,30,54
+2,val,Chu Ju,31,30,54
+2,val,Feng Xu Zhi Ming,27,30,54
+2,val,Guan Zhong,78,30,53
+2,val,Huang Men,74,30,54
+2,val,Liang Chen,28,30,53
+2,val,Ming Xun,35,30,52
+2,val,Shi Fa,80,30,56
+2,val,Yin Zhi,76,30,56

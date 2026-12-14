@@ -1,0 +1,67 @@
+{
+  "seed": 2026,
+  "device": "mps",
+  "torch": "2.15.0",
+  "config": {
+    "architecture": "Wang 2026 MobileNet_V3+ and SE, figure-based reconstruction",
+    "seeds": [
+      42,
+      123,
+      2026
+    ],
+    "input_shape": [
+      3,
+      224,
+      224
+    ],
+    "input_scaling": "RGB uint8 / 127.5 - 1",
+    "batch_pairs": 32,
+    "learning_rate": 0.001,
+    "optimizer": "Adam",
+    "margin": 0.6,
+    "max_epochs": 12,
+    "minimum_epochs": 5,
+    "patience": 3,
+    "initialization": "random, all network parameters trainable",
+    "augmentation": "none added; identical stored pixels and fixed training manifests as SVM",
+    "selection": "highest validation balanced accuracy, then AUC, then earlier epoch",
+    "score": "negative Euclidean distance between 10-dimensional embeddings",
+    "test_manifest": "splits/archive_pilot/test_balanced.csv",
+    "precision": "bfloat16 autocast in MPS training forward; float32 parameters, loss, validation and test; CPU uses float32"
+  },
+  "code_sha256": {
+    "siamese.py": "dcf29814fabaef59cbe3b56006bc8aa269f56a3ffd93d0163881b12bee7b4444",
+    "siamese_model.py": "d5125ec8a7c58707f805b87ed74e3d99d5b16c981ce88fa5ad4e417106d3ea42"
+  },
+  "svm_cohort_sha256": "d6b69c98d2b9eb9ab879ed4d9ea1a0328ca119833c83afa4d027a944bb4c8a36",
+  "protocol_sha256": "63a679f1736c1abddaf48e82415b7b5e008ec83ce9d8686ac24c592a396e9076",
+  "config_sha256": "74e766ca5200f784292726c1fbd64f20c88b105391daa4bd22523ea874cd757a",
+  "images_sha256": "20706aab7de884e7d7cb6fd74fa5d42c4c35b7ad936d1e1c9345804748a92e83",
+  "train_sha256": "420f29c7cc80a2f2941c3375efe4a51508a61d9ec85146457c90c20b0cc610ad",
+  "val_sha256": "10fdb7485c3357cf4a9ad65677a48517fceda2ecb695b880e707d0bdef22e6c7",
+  "epoch": 6,
+  "threshold": -0.2277071177959442,
+  "selection_key": [
+    0.8408333333333333,
+    0.9176527777777779
+  ],
+  "val_metrics": {
+    "n": 1200,
+    "positives": 600,
+    "negatives": 600,
+    "threshold": -0.2277071177959442,
+    "auc": 0.9176527777777779,
+    "balanced_accuracy": 0.8408333333333333,
+    "accuracy": 0.8408333333333333,
+    "f1": 0.8448415922014623,
+    "far": 0.185,
+    "frr": 0.1333333333333333,
+    "eer": 0.17166666666666663
+  },
+  "epochs_trained": 9,
+  "number_parameters": 3068640,
+  "platform": "macOS-26.6-arm64-arm-64bit",
+  "checkpoint_sha256": "921c79356b7ac3aa8e18d6c9c857b05130a6358ff97045cde197db27bb16409d",
+  "val_predictions_sha256": "df5cb79345b4e0ae9f5a2163da9317109428ca20296c8e5426d32919b071c699",
+  "history_sha256": "df8fca0ac94cd68ac8e9903136f12612513f72c0922082942cd1b3fac7e49d8b"
+}

@@ -1,0 +1,41 @@
+{
+  "svm": "E2_classic_kissme_svm",
+  "cohort_lock_sha256": "d6b69c98d2b9eb9ab879ed4d9ea1a0328ca119833c83afa4d027a944bb4c8a36",
+  "siamese_cohort_lock_sha256": "863022e13114faebef3ef6383afe7fc6f54d7c141ba2ad118691dc135d37d6cf",
+  "test_pairs_sha256": "6ae99d618cb7ca96e83bd79398ed9eb860ac59bbf7e8d9fa0f3c727b82e8b0b1",
+  "val_pairs_sha256": "10fdb7485c3357cf4a9ad65677a48517fceda2ecb695b880e707d0bdef22e6c7",
+  "bootstrap_seed": 34501,
+  "bootstrap_replicates": 2000,
+  "fit_and_prediction_sha256": {
+    "svm/42": {
+      "lock": "32230b50f5f8e5ad791358668f78bd996d10702f7fca69c42d0bdba4d721d797",
+      "validation": "97d2dbaddc5ab237ba787809928849c8d7b1025b796326a5d6c5f529b2937d01",
+      "test": "35068c00f688cd727e787fdaebaa393c701d8544d429b6ef984be7a3954ba838"
+    },
+    "siamese/42": {
+      "lock": "5a347f15a8575b7320041a3d8e8b9f865b79cf976f427d7b027eb5165054bb70",
+      "validation": "81247772876c56758605ad2417993a505128cf8e6f1558cedb1a7d5c65d57493",
+      "test": "a9cdb19e004d1c3b9607bf64f2f7c8159e44663f6837f073d3fca904dbaafd47"
+    },
+    "svm/123": {
+      "lock": "789f9b69046fc270e59a5a9c81d3de2be0a1d6d1c3d009bfcf5dbe671d28154e",
+      "validation": "9a6bdf307b42da627d1c39776d361cc54125b630aba9889af5b7b6ec7409f7c2",
+      "test": "1727e1344799683eea3d2618c66fcd052d09aca53c333faf8ec04e93b53863c7"
+    },
+    "siamese/123": {
+      "lock": "5cea192b49f9a2e06bd0af2337de3000cf69b611f0b71dfd04534ad29c2b7089",
+      "validation": "618bbf1d3fa222a2247f0b17750dfdf658c2a3e2c3ad27d0d345ab5e329c5584",
+      "test": "677dfa3a8287164442543d5826db9bfae5d5f5e1b2c6854f14907f903bdefa31"
+    },
+    "svm/2026": {
+      "lock": "2c406d330cf531189a05eb55c3cd30cc91ab4eaf24cff0a467aff34747ba45e1",
+      "validation": "8e531f19bac786e06e63510b5e0ec78c9aa9851b05963b67af9e600563cd2fe4",
+      "test": "ffc58cd0d3d3a19fdbf7779dee161dfcb7cda51d59c14f769f44810a1598c493"
+    },
+    "siamese/2026": {
+      "lock": "14d25972eb792818f4c14909c9ea483332f3bff7a29202141538ff39828a2809",
+      "validation": "df5cb79345b4e0ae9f5a2163da9317109428ca20296c8e5426d32919b071c699",
+      "test": "c0d7a7bcca360afa27cd9d201fdb4d88bd4207e22cf7efcaaa4cb81038c8b686"
+    }
+  }
+}

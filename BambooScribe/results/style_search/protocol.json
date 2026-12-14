@@ -1,0 +1,206 @@
+{
+  "models": {
+    "selected_svm": [
+      {
+        "names": [
+          "o_avg6",
+          "o_cls6",
+          "o_std6",
+          "o_avg3",
+          "o_cls9",
+          "o_std3",
+          "o_avg9",
+          "i_hinge",
+          "b_avg6",
+          "b_avg9"
+        ],
+        "bandwidth": 0.0,
+        "ridge": 2.0,
+        "exponent": 1.0
+      },
+      "01"
+    ],
+    "selected_direct": [
+      {
+        "names": [
+          "o_avg6",
+          "o_cls6",
+          "o_std6",
+          "o_avg3",
+          "o_cls9",
+          "o_std3",
+          "o_avg9",
+          "i_hinge",
+          "b_avg6",
+          "b_avg9"
+        ],
+        "bandwidth": 0.0,
+        "ridge": 2.0,
+        "exponent": 1.0
+      },
+      ""
+    ],
+    "with_kissme": [
+      {
+        "names": [
+          "o_avg6",
+          "o_cls6",
+          "o_std6",
+          "o_avg3",
+          "o_cls9",
+          "o_std3",
+          "o_avg9",
+          "i_hinge",
+          "b_avg6",
+          "b_avg9"
+        ],
+        "bandwidth": 0.0,
+        "ridge": 2.0,
+        "exponent": 1.0
+      },
+      "013"
+    ],
+    "original_only": [
+      {
+        "names": [
+          "o_avg6",
+          "o_cls6",
+          "o_std6",
+          "o_avg3",
+          "o_cls9",
+          "o_std3",
+          "o_avg9"
+        ],
+        "bandwidth": 0.0,
+        "ridge": 2.0,
+        "exponent": 1.0
+      },
+      "01"
+    ],
+    "binary_only": [
+      {
+        "names": [
+          "i_hinge",
+          "b_avg6",
+          "b_avg9"
+        ],
+        "bandwidth": 0.0,
+        "ridge": 2.0,
+        "exponent": 1.0
+      },
+      "01"
+    ],
+    "old_features": [
+      {
+        "names": [
+          "hog",
+          "lbp",
+          "shape",
+          "dinov2"
+        ],
+        "bandwidth": 0.0,
+        "ridge": 2.0,
+        "exponent": 1.0
+      },
+      "01"
+    ],
+    "last_cls": [
+      {
+        "names": [
+          "dinov2"
+        ],
+        "bandwidth": 0.0,
+        "ridge": 2.0,
+        "exponent": 1.0
+      },
+      "01"
+    ],
+    "fixed_layer6": [
+      {
+        "names": [
+          "o_avg6"
+        ],
+        "bandwidth": 0.0,
+        "ridge": 2.0,
+        "exponent": 1.0
+      },
+      "01"
+    ],
+    "same_centers_binary": [
+      {
+        "names": [
+          "b_avg6",
+          "b_cls6",
+          "b_std6",
+          "b_avg3",
+          "b_cls9",
+          "b_std3",
+          "b_avg9"
+        ],
+        "bandwidth": 0.0,
+        "ridge": 2.0,
+        "exponent": 1.0
+      },
+      "01"
+    ],
+    "new_features_old_svm": [
+      {
+        "names": [
+          "o_avg6",
+          "o_cls6",
+          "o_std6",
+          "o_avg3",
+          "o_cls9",
+          "o_std3",
+          "o_avg9",
+          "i_hinge",
+          "b_avg6",
+          "b_avg9"
+        ],
+        "bandwidth": 0.0,
+        "ridge": 2.0,
+        "exponent": 1.0
+      },
+      "legacy"
+    ]
+  },
+  "svm": "mixed_01",
+  "direct": "mixed_direct",
+  "eligible": [
+    "selected_svm",
+    "selected_direct",
+    "with_kissme"
+  ],
+  "order": "descending mean validation BA, then mean validation AUC, then roster order",
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "hashes": {
+    "bambooscribe/style_model.py": "0a794f77eb61c9268d8a7643fc9e8abe7824fbb0212738b28e5f4f97907f528b",
+    "bambooscribe/style_search.py": "045012cfb7bdc570070d31e67e0f3fc4a48abfcd9ec0bd42f4ff8e814f611a73",
+    "bambooscribe/style_refine.py": "193d0c11f78e61a61ebafd22b78890c01d58498c15f1bdebd11f91cb39042524",
+    "bambooscribe/style_descriptors.py": "ac57f3cb4b9d9e5598d6245cf768af3a446f94b4273269d968cd69c4a2c4b37f",
+    "bambooscribe/ink_style.py": "74fc151009903c3d665b13d901873d36b5ef424494b9e6ac169906dc83d081a0",
+    "bambooscribe/style_experiment.py": "abc33887cab68c98086db291cdeea9a82505461932b61344b0a7b694f5f3fd71",
+    "bambooscribe/model.py": "ba8e5411eb040629d17b692d96915cc4ec0c56fdc0165709a64e42af76775c27",
+    "bambooscribe/metric_learning.py": "f786f614bc5a77ddaa503dd4a654e800a7ce7b07c667f94be843f9533cf0a71f",
+    "bambooscribe/efe_eval.py": "f445a6ab7a56b254e8653b32257d3b075e5e28890c01b4e63a152b0331ab6fae",
+    "splits/archive_pilot/protocol.json": "63a679f1736c1abddaf48e82415b7b5e008ec83ce9d8686ac24c592a396e9076",
+    "splits/efe_inner/protocol.json": "f9a6fefcb19622aa5cb5ec3635bdbf025611e8739217e78b03b00b13c2a65efd",
+    "artifacts/features/classic.npz": "1929103ef04bfb40a25ae9345cd16e92cc68c028a4f8ab3f9be7e212d2922f63",
+    "artifacts/features/dinov2.npz": "f1084d243ef9975d22b0d31406b5b38141fb188d826e1231564b746297bf590e",
+    "artifacts/features/style_binary.npz": "209a456feae43d78b56afeaa12a1875bee012b453fd02b5c34230d97c5df71f7",
+    "artifacts/features/style_original.npz": "6921ae1d770c0d246cd07d0f7b26a8ecd2ce4569fdd1e4cda3e0a01a6e61ba95",
+    "artifacts/features/style_ink.npz": "a9bd1c30221d95ba40121f759b60b364688ec2c0a7c1aae9a6867a23d3c053b6",
+    "results/style_search/round1.json": "b8fccadb50b06a08c8d406ffdaf584ccca22b883c95e5c73c292b53867dd6ee9",
+    "results/style_search/round2.json": "121f1d9b1db7c04b88e61f2405ab3b14b88d8334ec5afac01d35ce625224b7ed",
+    "results/style_search/design3.json": "eb180a6db22e1cc79999807e58e5c37d99d7b68a828922cc6891e7e5575b8232",
+    "results/style_search/round3.json": "cf42313b7504d7b6b190200453f9edb3681813cb34b1bc49e09f7dc580e7d4f5"
+  },
+  "test_hashes": {
+    "test_balanced": "6ae99d618cb7ca96e83bd79398ed9eb860ac59bbf7e8d9fa0f3c727b82e8b0b1",
+    "test_natural": "0b0bfd09382bd7abc6761eb82d5da74dad05200166736fdcfab42513e3f0ece6"
+  }
+}

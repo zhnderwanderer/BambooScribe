@@ -1,0 +1,40 @@
+{
+  "chubs_source": "https://huggingface.co/datasets/chen-yingfa/CHUBS/blob/c32ac9e157bf309255a6d22553fddefbac5212e8/glyphs.zip",
+  "chubs_sha256": "2933e7e61f0fd0710acecb7e38388cedced21135b53b5b0ccf917ec6157e0a0b",
+  "historical_images": 3379,
+  "chubs_tsinghua_pngs": 31468,
+  "chubs_manuscript_codes": 50,
+  "chubs_character_directories": 3999,
+  "exact_hash_overlap": {
+    "file_bytes": {
+      "historical_images_hashable": 3379,
+      "chubs_images_hashable": 31468,
+      "distinct_shared_hashes": 0,
+      "one_to_one_shared_hashes": 0
+    },
+    "native_gray": {
+      "historical_images_hashable": 3379,
+      "chubs_images_hashable": 31468,
+      "distinct_shared_hashes": 0,
+      "one_to_one_shared_hashes": 0
+    },
+    "full_gray_128": {
+      "historical_images_hashable": 3379,
+      "chubs_images_hashable": 31468,
+      "distinct_shared_hashes": 0,
+      "one_to_one_shared_hashes": 0
+    },
+    "bbox_gray_128": {
+      "historical_images_hashable": 3379,
+      "chubs_images_hashable": 31234,
+      "distinct_shared_hashes": 0,
+      "one_to_one_shared_hashes": 0
+    },
+    "bbox_binary_128": {
+      "historical_images_hashable": 3379,
+      "chubs_images_hashable": 31234,
+      "distinct_shared_hashes": 0,
+      "one_to_one_shared_hashes": 0
+    }
+  }
+}

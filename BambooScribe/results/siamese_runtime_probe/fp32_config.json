@@ -1,0 +1,41 @@
+{
+  "seed": 42,
+  "device": "mps",
+  "torch": "2.15.0",
+  "config": {
+    "architecture": "Wang 2026 MobileNet_V3+ and SE, figure-based reconstruction",
+    "seeds": [
+      42,
+      123,
+      2026
+    ],
+    "input_shape": [
+      3,
+      224,
+      224
+    ],
+    "input_scaling": "RGB uint8 / 127.5 - 1",
+    "batch_pairs": 32,
+    "learning_rate": 0.001,
+    "optimizer": "Adam",
+    "margin": 0.6,
+    "max_epochs": 12,
+    "minimum_epochs": 5,
+    "patience": 3,
+    "initialization": "random, all network parameters trainable",
+    "augmentation": "none added; identical stored pixels and fixed training manifests as SVM",
+    "selection": "highest validation balanced accuracy, then AUC, then earlier epoch",
+    "score": "negative Euclidean distance between 10-dimensional embeddings",
+    "test_manifest": "splits/archive_pilot/test_balanced.csv"
+  },
+  "code_sha256": {
+    "siamese.py": "decf0db8d62ef7e8e948399fc2cc997bc58c09466043744ce87b047ccbf9bcf7",
+    "siamese_model.py": "d5125ec8a7c58707f805b87ed74e3d99d5b16c981ce88fa5ad4e417106d3ea42"
+  },
+  "svm_cohort_sha256": "d6b69c98d2b9eb9ab879ed4d9ea1a0328ca119833c83afa4d027a944bb4c8a36",
+  "protocol_sha256": "63a679f1736c1abddaf48e82415b7b5e008ec83ce9d8686ac24c592a396e9076",
+  "config_sha256": "41791b3e301c4fbe9f2db469f91c5b9a4203f1520c74bcc1327e4d37385bc60a",
+  "images_sha256": "20706aab7de884e7d7cb6fd74fa5d42c4c35b7ad936d1e1c9345804748a92e83",
+  "train_sha256": "ed6c9cf3d1df3176e0621dc0a8003370c8856fcf6fa5e9de9258b4031b930eec",
+  "val_sha256": "10fdb7485c3357cf4a9ad65677a48517fceda2ecb695b880e707d0bdef22e6c7"
+}

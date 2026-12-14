@@ -1,0 +1,39 @@
+{
+  "validation": {
+    "n": 1200,
+    "positives": 600,
+    "negatives": 600,
+    "threshold": 0.4838630259037018,
+    "auc": 0.536,
+    "balanced_accuracy": 0.5341666666666667,
+    "accuracy": 0.5341666666666667,
+    "f1": 0.5806451612903226,
+    "far": 0.5766666666666667,
+    "frr": 0.355,
+    "eer": 0.4766666666666667
+  },
+  "c": 1.0,
+  "families": [
+    "hog"
+  ],
+  "model_sha256": "f3dbf52268d8cb096582d88b00cccacfc8231fce84f90c8ef5a934d59bd7abba",
+  "model_bytes": 177,
+  "fit_select_seconds": 0.06071600003633648,
+  "val_score_seconds": 0.029221208998933434,
+  "search": [
+    {
+      "C": 1.0,
+      "n": 1200,
+      "positives": 600,
+      "negatives": 600,
+      "threshold": 0.4838630259037018,
+      "auc": 0.536,
+      "balanced_accuracy": 0.5341666666666667,
+      "accuracy": 0.5341666666666667,
+      "f1": 0.5806451612903226,
+      "far": 0.5766666666666667,
+      "frr": 0.355,
+      "eer": 0.4766666666666667
+    }
+  ]
+}

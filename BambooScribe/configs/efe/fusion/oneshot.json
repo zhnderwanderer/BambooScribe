@@ -1,0 +1,362 @@
+[
+  {
+    "id": "fusion-o01",
+    "program": [
+      "dinov2_cosine"
+    ],
+    "parent": null,
+    "change": "冻结角度",
+    "rationale": "单独加入冻结表示的角度量作为最简对照。"
+  },
+  {
+    "id": "fusion-o02",
+    "program": [
+      "dinov2_l2_rel"
+    ],
+    "parent": null,
+    "change": "冻结模长",
+    "rationale": "单独考察冻结向量的相对欧氏距离。"
+  },
+  {
+    "id": "fusion-o03",
+    "program": [
+      "dinov2_cosine",
+      "dinov2_l2_rel",
+      "gap(dinov2_cosine,dinov2_l2_rel)"
+    ],
+    "parent": null,
+    "change": "两种冻结距离",
+    "rationale": "量化角度量与归一化欧氏量的差异。"
+  },
+  {
+    "id": "fusion-o04",
+    "program": [
+      "dinov2_cosine",
+      "hog_orientation_hellinger",
+      "mul(dinov2_cosine,hog_orientation_hellinger)"
+    ],
+    "parent": null,
+    "change": "语义与方向",
+    "rationale": "比较冻结表示和整体梯度方向的联合证据。"
+  },
+  {
+    "id": "fusion-o05",
+    "program": [
+      "dinov2_cosine",
+      "hog_cosine",
+      "gap(dinov2_cosine,hog_cosine)"
+    ],
+    "parent": null,
+    "change": "两类角度量",
+    "rationale": "考察冻结向量与 HOG 角度的偏离。"
+  },
+  {
+    "id": "fusion-o06",
+    "program": [
+      "dinov2_l2_rel",
+      "hog_block_hellinger_mean",
+      "hog_block_hellinger_q75"
+    ],
+    "parent": null,
+    "change": "深度与局部梯度",
+    "rationale": "比较冻结距离和局部梯度差异的均值及尾部。"
+  },
+  {
+    "id": "fusion-o07",
+    "program": [
+      "dinov2_cosine",
+      "hog_center_hellinger",
+      "hog_outer_hellinger",
+      "gap(hog_center_hellinger,hog_outer_hellinger)"
+    ],
+    "parent": null,
+    "change": "内外布局",
+    "rationale": "在冻结表示旁加入中央与外围的结构反差。"
+  },
+  {
+    "id": "fusion-o08",
+    "program": [
+      "dinov2_l2_rel",
+      "lbp_fine_hellinger_mean",
+      "lbp_coarse_hellinger_mean",
+      "mean(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)"
+    ],
+    "parent": null,
+    "change": "纹理双尺度",
+    "rationale": "用传统的尺度特征补充冻结全图表示。"
+  },
+  {
+    "id": "fusion-o09",
+    "program": [
+      "dinov2_cosine",
+      "gap(lbp_fine_hellinger_q75,lbp_coarse_hellinger_q75)",
+      "mul(dinov2_cosine,lbp_fine_hellinger_q75)"
+    ],
+    "parent": null,
+    "change": "纹理尾部",
+    "rationale": "高失配区域的重要性可能随冻结表示变化。"
+  },
+  {
+    "id": "fusion-o10",
+    "program": [
+      "dinov2_l2_rel",
+      "width_median_rel",
+      "width_iqr_rel",
+      "width_quantiles_rel_mean"
+    ],
+    "parent": null,
+    "change": "笔宽分布",
+    "rationale": "加入细粒度宽度分布以补充冻结表示。"
+  },
+  {
+    "id": "fusion-o11",
+    "program": [
+      "dinov2_cosine",
+      "ink_fraction_abs",
+      "skeleton_length_rel",
+      "largest_component_abs"
+    ],
+    "parent": null,
+    "change": "覆盖与骨架",
+    "rationale": "用墨迹占比和连通结构补足空间形态。"
+  },
+  {
+    "id": "fusion-o12",
+    "program": [
+      "dinov2_l2_rel",
+      "contour_direction_hellinger",
+      "contour_turn_hellinger",
+      "mul(dinov2_l2_rel,contour_turn_hellinger)"
+    ],
+    "parent": null,
+    "change": "轮廓线索",
+    "rationale": "检查深度差异是否伴随笔迹转折差异。"
+  },
+  {
+    "id": "fusion-o13",
+    "program": [
+      "dinov2_cosine",
+      "contour_direction_chi2",
+      "contour_turn_chi2"
+    ],
+    "parent": null,
+    "change": "边界的卡方差异",
+    "rationale": "用轮廓方向与转折的卡方距离做独立补充。"
+  },
+  {
+    "id": "fusion-o14",
+    "program": [
+      "dinov2_cosine",
+      "dinov2_l2_rel",
+      "rel(dinov2_cosine,dinov2_l2_rel)",
+      "width_quantiles_rel_mean",
+      "contour_direction_hellinger"
+    ],
+    "parent": null,
+    "change": "深度分歧与风格",
+    "rationale": "给冻结量之间的相对差异增添两个形态锚点。"
+  },
+  {
+    "id": "fusion-o15",
+    "program": [
+      "sqrt(dinov2_cosine)",
+      "sqrt(lbp_fine_chi2_mean)",
+      "sqrt(width_mean_rel)"
+    ],
+    "parent": null,
+    "change": "弱差异放大",
+    "rationale": "同时展开冻结量、纹理、笔宽的小数值。"
+  },
+  {
+    "id": "fusion-o16",
+    "program": [
+      "sq(dinov2_l2_rel)",
+      "sq(lbp_coarse_hellinger_q75)",
+      "sq(contour_turn_hellinger)"
+    ],
+    "parent": null,
+    "change": "大差异加权",
+    "rationale": "强调高纹理失配与轮廓转折的共现。"
+  },
+  {
+    "id": "fusion-o17",
+    "program": [
+      "mean(dinov2_cosine,width_mean_rel)",
+      "gap(dinov2_cosine,width_mean_rel)",
+      "width_iqr_rel"
+    ],
+    "parent": null,
+    "change": "深度与宽度拆解",
+    "rationale": "测量深度与笔宽两种量的平均及分歧。"
+  },
+  {
+    "id": "fusion-o18",
+    "program": [
+      "dinov2_cosine",
+      "mul(dinov2_cosine,endpoint_rate_abs)",
+      "mul(dinov2_cosine,junction_rate_abs)",
+      "mul(dinov2_cosine,component_count_rel)"
+    ],
+    "parent": null,
+    "change": "冻结量调节拓扑",
+    "rationale": "让冻结距离与骨架端点、交点和碎裂程度分别交互。"
+  },
+  {
+    "id": "fusion-o19",
+    "program": [
+      "dinov2_l2_rel",
+      "mul(dinov2_l2_rel,hog_orientation_hellinger)",
+      "mul(dinov2_l2_rel,lbp_coarse_hellinger_mean)",
+      "mul(dinov2_l2_rel,width_quantiles_rel_mean)"
+    ],
+    "parent": null,
+    "change": "三族门控",
+    "rationale": "对梯度、纹理和笔宽分别建立冻结量乘积。"
+  },
+  {
+    "id": "fusion-o20",
+    "program": [
+      "dinov2_cosine",
+      "gap(hog_orientation_hellinger,contour_direction_hellinger)",
+      "gap(width_q10_rel,width_q90_rel)",
+      "gap(lbp_fine_hellinger_mean,lbp_coarse_hellinger_mean)"
+    ],
+    "parent": null,
+    "change": "描述子分歧",
+    "rationale": "直接度量多个传统测量之间的差别。"
+  },
+  {
+    "id": "fusion-o21",
+    "program": [
+      "dinov2_l2_rel",
+      "rel(hog_center_hellinger,hog_outer_hellinger)",
+      "rel(lbp_fine_hellinger_q75,lbp_coarse_hellinger_q75)",
+      "rel(width_q10_rel,width_q90_rel)"
+    ],
+    "parent": null,
+    "change": "相对布局与尺度",
+    "rationale": "编码三组互补的归一化差异。"
+  },
+  {
+    "id": "fusion-o22",
+    "program": [
+      "dinov2_cosine",
+      "hog_block_hellinger_mean",
+      "lbp_fine_hellinger_q75",
+      "lbp_coarse_hellinger_q75",
+      "width_median_rel",
+      "contour_turn_hellinger"
+    ],
+    "parent": null,
+    "change": "多尺度联合",
+    "rationale": "保留深度距离、局部梯度尾部和笔迹特征。"
+  },
+  {
+    "id": "fusion-o23",
+    "program": [
+      "dinov2_l2_rel",
+      "hog_block_intersection_loss",
+      "lbp_fine_intersection_loss",
+      "lbp_coarse_intersection_loss",
+      "mul(dinov2_l2_rel,hog_block_intersection_loss)"
+    ],
+    "parent": null,
+    "change": "重叠测度",
+    "rationale": "用直方图重叠的空间信息补全冻结距离。"
+  },
+  {
+    "id": "fusion-o24",
+    "program": [
+      "dinov2_cosine",
+      "width_mean_min",
+      "width_mean_max",
+      "mul(dinov2_cosine,width_mean_min)",
+      "mul(dinov2_cosine,width_mean_max)"
+    ],
+    "parent": null,
+    "change": "绝对笔宽条件",
+    "rationale": "用一对图中相对粗、细的笔宽水平调节冻结信号。"
+  },
+  {
+    "id": "fusion-o25",
+    "program": [
+      "dinov2_l2_rel",
+      "sqrt(ink_fraction_abs)",
+      "sqrt(endpoint_rate_abs)",
+      "sqrt(junction_rate_abs)",
+      "sqrt(width_mean_rel)"
+    ],
+    "parent": null,
+    "change": "细小形态差",
+    "rationale": "保留多个细微笔迹统计和冻结距离。"
+  },
+  {
+    "id": "fusion-o26",
+    "program": [
+      "dinov2_cosine",
+      "dinov2_l2_rel",
+      "hog_cosine",
+      "hog_block_chi2_mean",
+      "lbp_fine_hellinger_mean",
+      "lbp_coarse_chi2_mean",
+      "contour_direction_hellinger",
+      "width_iqr_rel"
+    ],
+    "parent": null,
+    "change": "全谱直接统计",
+    "rationale": "同时采样两种冻结量和多种原生笔迹距离。"
+  },
+  {
+    "id": "fusion-o27",
+    "program": [
+      "mean(dinov2_cosine,hog_orientation_hellinger)",
+      "mean(dinov2_l2_rel,lbp_coarse_hellinger_mean)",
+      "mean(dinov2_cosine,contour_turn_hellinger)",
+      "width_quantiles_rel_mean"
+    ],
+    "parent": null,
+    "change": "低维融合",
+    "rationale": "以三种平均融合和一个独立笔宽量压缩补充表示。"
+  },
+  {
+    "id": "fusion-o28",
+    "program": [
+      "dinov2_cosine",
+      "gap(dinov2_cosine,contour_turn_hellinger)",
+      "gap(dinov2_cosine,width_mean_rel)",
+      "gap(dinov2_cosine,lbp_fine_hellinger_q75)",
+      "hog_outer_hellinger"
+    ],
+    "parent": null,
+    "change": "冻结与手工矛盾",
+    "rationale": "对三类手工测量与冻结量的分歧分别编码。"
+  },
+  {
+    "id": "fusion-o29",
+    "program": [
+      "dinov2_l2_rel",
+      "mul(hog_block_hellinger_q75,contour_turn_hellinger)",
+      "mul(lbp_coarse_hellinger_q75,width_quantiles_rel_mean)",
+      "gap(hog_center_hellinger,hog_outer_hellinger)",
+      "skeleton_length_rel"
+    ],
+    "parent": null,
+    "change": "局部特征对",
+    "rationale": "保留深度距离并组合局部梯度、曲折和宽度。"
+  },
+  {
+    "id": "fusion-o30",
+    "program": [
+      "dinov2_cosine",
+      "dinov2_l2_rel",
+      "sqrt(hog_block_hellinger_q75)",
+      "mean(lbp_fine_intersection_loss,lbp_coarse_intersection_loss)",
+      "mul(width_median_rel,contour_turn_hellinger)",
+      "rel(component_count_rel,skeleton_length_rel)",
+      "ink_fraction_abs"
+    ],
+    "parent": null,
+    "change": "混合证据",
+    "rationale": "同时覆盖局部纹理与基础形态的非线性关系。"
+  }
+]

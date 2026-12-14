@@ -1,0 +1,38 @@
+{
+  "source_sha256": "d342b914ffc20a801e45b878e19b655f67075a3ed6f7ccea55f8e355f9b59b96",
+  "mapped_paths_sha256": "e5802ac31ac62d1b06a6dbd68b11800d897c09bc83eef9dd3254241cc1d52a80",
+  "image_split_sha256": "20706aab7de884e7d7cb6fd74fa5d42c4c35b7ad936d1e1c9345804748a92e83",
+  "source_rows": 30000,
+  "source_unique_pairs": 25509,
+  "source_unique_images": 3140,
+  "source_images_in_final_holdout": 1517,
+  "images_in_eligible_pairs": 1486,
+  "eligible_rows": 17692,
+  "eligible_unique_pairs": 13975,
+  "eligible_rows_by_label": {
+    "1": 9329,
+    "0": 8363
+  },
+  "eligible_unique_by_label": {
+    "0": 7914,
+    "1": 6061
+  },
+  "source_rows_by_heldout_endpoints": {
+    "0": {
+      "0": 819,
+      "1": 5818,
+      "2": 8363
+    },
+    "1": {
+      "0": 1777,
+      "1": 3894,
+      "2": 9329
+    }
+  },
+  "original_row_order": "1-based data row, header omitted, same file order and multiplicity",
+  "unique_unordered_rule": "first occurrence of sorted final image IDs",
+  "hashes": {
+    "final_coverage_rows.csv": "54f21de4bacfc8151f083cecc149aeb7266d00011bdad3f0d53dd7b5909416c5",
+    "final_coverage_unique.csv": "1016b051005f41762be10ba1511b24736fb9c65e9c03605a2ab97f990e8a52df"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "architecture": "Wang 2026 MobileNet_V3+ and SE, figure-based reconstruction",
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "input_shape": [
+    3,
+    224,
+    224
+  ],
+  "input_scaling": "RGB uint8 / 127.5 - 1",
+  "batch_pairs": 32,
+  "learning_rate": 0.001,
+  "optimizer": "Adam",
+  "margin": 0.6,
+  "max_epochs": 12,
+  "minimum_epochs": 5,
+  "patience": 3,
+  "initialization": "random, all network parameters trainable",
+  "augmentation": "none added; identical stored pixels and fixed training manifests as SVM",
+  "selection": "highest validation balanced accuracy, then AUC, then earlier epoch",
+  "score": "negative Euclidean distance between 10-dimensional embeddings",
+  "test_manifest": "splits/archive_pilot/test_balanced.csv",
+  "precision": "bfloat16 autocast in MPS training forward; float32 parameters, loss, validation and test; CPU uses float32"
+}

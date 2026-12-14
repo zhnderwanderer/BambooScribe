@@ -1,0 +1,47 @@
+{
+  "configs": {
+    "gray": {
+      "names": [
+        "o_avg6",
+        "o_cls6",
+        "o_std6",
+        "o_avg3",
+        "o_cls9",
+        "o_std3",
+        "o_avg9"
+      ],
+      "bandwidth": 0.0,
+      "ridge": 2.0,
+      "exponent": 1.0
+    },
+    "ink": {
+      "names": [
+        "i_hinge",
+        "b_avg6",
+        "b_avg9"
+      ],
+      "bandwidth": 0.0,
+      "ridge": 0.3,
+      "exponent": 1.0
+    },
+    "mixed": {
+      "names": [
+        "o_avg6",
+        "o_cls6",
+        "o_std6",
+        "o_avg3",
+        "o_cls9",
+        "o_std3",
+        "o_avg9",
+        "i_hinge",
+        "b_avg6",
+        "b_avg9"
+      ],
+      "bandwidth": 0.0,
+      "ridge": 2.0,
+      "exponent": 1.0
+    }
+  },
+  "parent": "121f1d9b1db7c04b88e61f2405ab3b14b88d8334ec5afac01d35ce625224b7ed",
+  "criterion": "mean validation AUC minus .25 times sample SD; direct profile and SVM champions separately"
+}

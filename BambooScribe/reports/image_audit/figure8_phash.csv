@@ -1,0 +1,13 @@
+figure_row,variant,hamming,inverted_hamming,flagged_le4
+1,gray_inverse,48,16,False
+1,crop,30,32,False
+1,noise,16,48,False
+1,rotation,30,34,False
+2,gray_inverse,44,20,False
+2,crop,32,30,False
+2,noise,22,40,False
+2,rotation,28,36,False
+3,gray_inverse,46,18,False
+3,crop,34,30,False
+3,noise,18,46,False
+3,rotation,26,38,False

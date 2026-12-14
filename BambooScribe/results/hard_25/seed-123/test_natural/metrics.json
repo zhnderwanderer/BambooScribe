@@ -1,0 +1,22 @@
+{
+  "models": {
+    "E2_classic_kissme_svm": {
+      "n": 2400,
+      "positives": 358,
+      "negatives": 2042,
+      "threshold": 0.02439598853163387,
+      "auc": 0.6563178831138275,
+      "balanced_accuracy": 0.6076568048632351,
+      "accuracy": 0.6479166666666667,
+      "f1": 0.31799838579499595,
+      "far": 0.33496571988246815,
+      "frr": 0.44972067039106145,
+      "eer": 0.3966480446927374,
+      "score_seconds": 0.5284839159576222,
+      "accuracy_at_zero": 0.6345833333333334
+    }
+  },
+  "test_pairs": "splits/archive_pilot/test_natural.csv",
+  "test_pairs_sha256": "0b0bfd09382bd7abc6761eb82d5da74dad05200166736fdcfab42513e3f0ece6",
+  "validation_lock_sha256": "82a5871ad6155709f0251b4d2b5ee4e2c0310f143e6e483bdb7540aad20f7fe5"
+}

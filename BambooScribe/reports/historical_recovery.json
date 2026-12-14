@@ -1,0 +1,15 @@
+{
+  "repository": "https://github.com/dimiliakop/ScribeVerification.git",
+  "commit": "8bfcc7a9f35b9bfc537a5c0041637e1578db2670",
+  "path": "data/BambooSlipsDataset",
+  "entries": 3476,
+  "status": {
+    "ok": 3379,
+    "empty": 97
+  },
+  "usable_by_split": {
+    "test": 1540,
+    "train": 1839
+  },
+  "archive_sha256_list": "historical_inventory.csv"
+}

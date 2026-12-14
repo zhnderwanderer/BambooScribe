@@ -1,0 +1,25 @@
+[
+  {
+    "id": "fusion-raw",
+    "program": null,
+    "parent": null,
+    "change": "fixed",
+    "rationale": "Original symmetric pair features."
+  },
+  {
+    "id": "fusion-manual",
+    "program": [
+      "hog_orientation_hellinger",
+      "hog_block_chi2_mean",
+      "lbp_fine_hellinger_mean",
+      "lbp_coarse_hellinger_mean",
+      "width_median_rel",
+      "endpoint_rate_abs",
+      "contour_direction_hellinger",
+      "contour_turn_hellinger"
+    ],
+    "parent": null,
+    "change": "fixed",
+    "rationale": "Preset eight-feature texture, contour, width and skeleton panel."
+  }
+]

@@ -1,0 +1,67 @@
+{
+  "models": {
+    "resnet50_svm": {
+      "n": 2400,
+      "positives": 1200,
+      "negatives": 1200,
+      "threshold": -0.19287817298509435,
+      "auc": 0.6848611111111111,
+      "balanced_accuracy": 0.6291666666666667,
+      "accuracy": 0.6291666666666667,
+      "f1": 0.6473851030110935,
+      "far": 0.4225,
+      "frr": 0.3191666666666667,
+      "eer": 0.36,
+      "score_seconds": 0.3360814999323338,
+      "accuracy_at_zero": 0.6425
+    },
+    "fusion_resnet50_svm": {
+      "n": 2400,
+      "positives": 1200,
+      "negatives": 1200,
+      "threshold": -0.09941511743831231,
+      "auc": 0.75325625,
+      "balanced_accuracy": 0.6879166666666667,
+      "accuracy": 0.6879166666666666,
+      "f1": 0.700998003992016,
+      "far": 0.35583333333333333,
+      "frr": 0.2683333333333333,
+      "eer": 0.3141666666666667,
+      "score_seconds": 0.8027087500086054,
+      "accuracy_at_zero": 0.6929166666666666
+    },
+    "dinov2_svm": {
+      "n": 2400,
+      "positives": 1200,
+      "negatives": 1200,
+      "threshold": 0.15254319297564117,
+      "auc": 0.6787229166666667,
+      "balanced_accuracy": 0.625,
+      "accuracy": 0.625,
+      "f1": 0.6049165935030729,
+      "far": 0.32416666666666666,
+      "frr": 0.4258333333333333,
+      "eer": 0.37166666666666665,
+      "score_seconds": 0.3498850829200819,
+      "accuracy_at_zero": 0.6320833333333333
+    },
+    "fusion_dinov2_svm": {
+      "n": 2400,
+      "positives": 1200,
+      "negatives": 1200,
+      "threshold": 0.029951738001990927,
+      "auc": 0.7546958333333333,
+      "balanced_accuracy": 0.69375,
+      "accuracy": 0.69375,
+      "f1": 0.6983996717275338,
+      "far": 0.32166666666666666,
+      "frr": 0.2908333333333334,
+      "eer": 0.30666666666666664,
+      "score_seconds": 0.7099111250136048,
+      "accuracy_at_zero": 0.69375
+    }
+  },
+  "test_pairs": "splits/archive_pilot/test_balanced.csv",
+  "test_pairs_sha256": "6ae99d618cb7ca96e83bd79398ed9eb860ac59bbf7e8d9fa0f3c727b82e8b0b1",
+  "validation_lock_sha256": "4dbf0030de9a035bc812926a45434f29555ca5762152887e166eb46a6248f3e3"
+}

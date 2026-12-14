@@ -1,0 +1,9 @@
+{
+  "config_sha256": "3c7d55a51a33fcf46553a44bb34594e1aea1cca8f2dd319d1f05813f4ee944c0",
+  "candidates": {
+    "configs/efe/classic/round2.json": "80876fd0a33d0b687f26d0ebd4c3a9ae35cfe12604091c449a8bfaa0e47d5de9",
+    "configs/efe/fusion/round2.json": "76afe96d9f65bef0cd5e6e25d90f9f1f9dc262288b71c8056b635e6d5475bd7f"
+  },
+  "results/efe/inner/classic/round1.jsonl": "ac3384b7fa31cde055f20ca9e5b03039f3ac3b5b2563de1d86fa0cf30ef04b4c",
+  "results/efe/inner/fusion/round1.jsonl": "6a424b3cbda0ce6107e0e7ca2c388bc0df047e40b13e49366b2d84adcb66fdd0"
+}

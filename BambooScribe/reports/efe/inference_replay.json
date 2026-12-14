@@ -1,0 +1,72 @@
+{
+  "command": "python -m bambooscribe.efe_replay",
+  "selection": "first row of fixed validation manifest",
+  "seed": 42,
+  "images": [
+    {
+      "image_id": "af58db5ff4020dd212cdf394",
+      "path": "data/raw/followup/train/Yin Zhi/尹至0256.png",
+      "sha256": "626c487edad74d4104fd96cf77a645ed0c914a977c81c41f52335bdb96909038"
+    },
+    {
+      "image_id": "c55362408f1167ac503bc646",
+      "path": "data/raw/followup/train/Yin Zhi/尹至0201.png",
+      "sha256": "14f5fcea41296bd71e367ca8c76c8dc2f2472360ed5adf7bb23fd539ec6eb177"
+    }
+  ],
+  "validation_manifest_sha256": "10fdb7485c3357cf4a9ad65677a48517fceda2ecb695b880e707d0bdef22e6c7",
+  "efe_lock_sha256": "4093560a40d802ab4af52fbd4433156f03accd1fc9e35a5e0df62367e8d70e37",
+  "previous_cohort_sha256": "d6b69c98d2b9eb9ab879ed4d9ea1a0328ca119833c83afa4d027a944bb4c8a36",
+  "pair_id": "e01a09374278017b9cffcdf1",
+  "label": 1,
+  "results": {
+    "previous": {
+      "model": "E2_classic_kissme_svm",
+      "seed": 42,
+      "decision_score": -0.010645083366123298,
+      "validation_threshold": -0.1560642202029595,
+      "prediction": 1,
+      "predicted_label": "同书手",
+      "model_sha256": "cce1c4a11aa076570e5faee9bb951400256038967f500dee2d387ff2ee779b1f",
+      "reference": "results/archive_pilot/seed-42/E2_classic_kissme_svm/val_predictions.parquet",
+      "reference_sha256": "97d2dbaddc5ab237ba787809928849c8d7b1025b796326a5d6c5f529b2937d01",
+      "reference_score": -0.010645175912638027,
+      "reversed_score": -0.010645083366123298,
+      "absolute_score_difference": 9.254651472945241e-08
+    },
+    "efe-selected": {
+      "model": "evolution_kissme",
+      "seed": 42,
+      "decision_score": 0.0054201982823700035,
+      "validation_threshold": -0.043059206382156295,
+      "prediction": 1,
+      "predicted_label": "同书手",
+      "requested_model": "efe-selected",
+      "route": "classic",
+      "program_id": "classic-e26",
+      "model_sha256": "75f7719fe28f2e7551832cf65767bff72b4f17ec4e35920674fda84cf712e841",
+      "reference": "results/efe/models/classic/evolution_kissme/seed-42/validation.parquet",
+      "reference_sha256": "2f4a44d01254e133657b67b228045cecd5830f44f38200eada2760d4875443eb",
+      "reference_score": 0.0054201451143226775,
+      "reversed_score": 0.0054201982823700035,
+      "absolute_score_difference": 5.316804732591329e-08
+    },
+    "efe-kissme": {
+      "model": "evolution_kissme",
+      "seed": 42,
+      "decision_score": 0.0054201982823700035,
+      "validation_threshold": -0.043059206382156295,
+      "prediction": 1,
+      "predicted_label": "同书手",
+      "requested_model": "efe-kissme",
+      "route": "classic",
+      "program_id": "classic-e26",
+      "model_sha256": "75f7719fe28f2e7551832cf65767bff72b4f17ec4e35920674fda84cf712e841",
+      "reference": "results/efe/models/classic/evolution_kissme/seed-42/validation.parquet",
+      "reference_sha256": "2f4a44d01254e133657b67b228045cecd5830f44f38200eada2760d4875443eb",
+      "reference_score": 0.0054201451143226775,
+      "reversed_score": 0.0054201982823700035,
+      "absolute_score_difference": 5.316804732591329e-08
+    }
+  }
+}

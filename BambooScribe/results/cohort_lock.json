@@ -1,0 +1,129 @@
+{
+  "protocol": "splits/archive_pilot",
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "selected": {
+    "classic": "E2_classic_kissme_svm",
+    "frozen": "fusion_dinov2_svm"
+  },
+  "selection": "mean validation balanced accuracy, then mean validation AUC, then listed order",
+  "candidates": {
+    "B0_majority": {
+      "directory": "results/archive_pilot",
+      "model": "B0_majority",
+      "val_ba": 0.5,
+      "val_auc": 0.5
+    },
+    "B1_hog_cos": {
+      "directory": "results/archive_pilot",
+      "model": "B1_hog_cos",
+      "val_ba": 0.5341666666666667,
+      "val_auc": 0.536
+    },
+    "B1_hog_euclidean": {
+      "directory": "results/archive_pilot",
+      "model": "B1_hog_euclidean",
+      "val_ba": 0.5341666666666667,
+      "val_auc": 0.536
+    },
+    "B2_hog_svm": {
+      "directory": "results/archive_pilot",
+      "model": "B2_hog_svm",
+      "val_ba": 0.5650000000000001,
+      "val_auc": 0.5787981481481481
+    },
+    "B3_classic_svm": {
+      "directory": "results/archive_pilot",
+      "model": "B3_classic_svm",
+      "val_ba": 0.7419444444444444,
+      "val_auc": 0.8128203703703704
+    },
+    "B4_classic_logistic": {
+      "directory": "results/archive_pilot",
+      "model": "B4_classic_logistic",
+      "val_ba": 0.7305555555555555,
+      "val_auc": 0.7955972222222222
+    },
+    "M2_kissme_distance": {
+      "directory": "results/archive_pilot",
+      "model": "M2_kissme_distance",
+      "val_ba": 0.8291666666666667,
+      "val_auc": 0.8990342592592592
+    },
+    "E2_classic_kissme_svm": {
+      "directory": "results/archive_pilot",
+      "model": "E2_classic_kissme_svm",
+      "val_ba": 0.8211111111111111,
+      "val_auc": 0.8903925925925926
+    },
+    "B8_background_svm": {
+      "directory": "results/archive_pilot",
+      "model": "B8_background_svm",
+      "val_ba": 0.5927777777777777,
+      "val_auc": 0.6202138888888888
+    },
+    "hard25": {
+      "directory": "results/hard_25",
+      "model": "E2_classic_kissme_svm",
+      "val_ba": 0.8044444444444444,
+      "val_auc": 0.8771601851851851
+    },
+    "hard50": {
+      "directory": "results/hard_50",
+      "model": "E2_classic_kissme_svm",
+      "val_ba": 0.7602777777777778,
+      "val_auc": 0.8382157407407408
+    },
+    "resnet50_svm": {
+      "directory": "results/archive_pilot_frozen",
+      "model": "resnet50_svm",
+      "val_ba": 0.7061111111111111,
+      "val_auc": 0.7653287037037036
+    },
+    "fusion_resnet50_svm": {
+      "directory": "results/archive_pilot_frozen",
+      "model": "fusion_resnet50_svm",
+      "val_ba": 0.7702777777777778,
+      "val_auc": 0.8457907407407408
+    },
+    "dinov2_svm": {
+      "directory": "results/archive_pilot_frozen",
+      "model": "dinov2_svm",
+      "val_ba": 0.7225,
+      "val_auc": 0.7843768518518519
+    },
+    "fusion_dinov2_svm": {
+      "directory": "results/archive_pilot_frozen",
+      "model": "fusion_dinov2_svm",
+      "val_ba": 0.7761111111111111,
+      "val_auc": 0.846888888888889
+    }
+  },
+  "fit_lock_sha256": {
+    "results/archive_pilot/seed-42/locked_runs.json": "32230b50f5f8e5ad791358668f78bd996d10702f7fca69c42d0bdba4d721d797",
+    "results/archive_pilot/seed-123/locked_runs.json": "789f9b69046fc270e59a5a9c81d3de2be0a1d6d1c3d009bfcf5dbe671d28154e",
+    "results/archive_pilot/seed-2026/locked_runs.json": "2c406d330cf531189a05eb55c3cd30cc91ab4eaf24cff0a467aff34747ba45e1",
+    "results/hard_25/seed-42/locked_runs.json": "1f3d7be941147811e8d6458567991c40c11a0e35534f208b766191eeaa1167c8",
+    "results/hard_25/seed-123/locked_runs.json": "82a5871ad6155709f0251b4d2b5ee4e2c0310f143e6e483bdb7540aad20f7fe5",
+    "results/hard_25/seed-2026/locked_runs.json": "d6769d90fc346e7ef8ef14774472e01aad1ef9d55fc59618c959fb1faf1c9e11",
+    "results/hard_50/seed-42/locked_runs.json": "d1d77c99835aabb1ee58b084ecfe494ba1c9d83820cd88ed122d3f5760cc3cb7",
+    "results/hard_50/seed-123/locked_runs.json": "25ac4355cbfc5a963f3814bb40035154fb6145550fcb83cb94967470078fe277",
+    "results/hard_50/seed-2026/locked_runs.json": "c9a0f3f6c61874f53ae7334986500b5dd39ae3feec38cb01025dec6b4176496e",
+    "results/archive_pilot_frozen/seed-42/locked_runs.json": "c29778985a292df8db9d6b55dd1ee4c76549e6df3a3fb626209699fc34ec82c7",
+    "results/archive_pilot_frozen/seed-123/locked_runs.json": "4dbf0030de9a035bc812926a45434f29555ca5762152887e166eb46a6248f3e3",
+    "results/archive_pilot_frozen/seed-2026/locked_runs.json": "dc32d68038cfa2e790e83aaa9e1c01ceec3b652de04d37ed88f4ff79e5337285"
+  },
+  "protocol_sha256": "63a679f1736c1abddaf48e82415b7b5e008ec83ce9d8686ac24c592a396e9076",
+  "test_sha256": {
+    "test_balanced": "6ae99d618cb7ca96e83bd79398ed9eb860ac59bbf7e8d9fa0f3c727b82e8b0b1",
+    "test_natural": "0b0bfd09382bd7abc6761eb82d5da74dad05200166736fdcfab42513e3f0ece6"
+  },
+  "budget_dirs": {
+    "500": "results/budget_500",
+    "1500": "results/budget_1500",
+    "3000": "results/archive_pilot"
+  }
+}

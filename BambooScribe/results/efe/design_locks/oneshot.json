@@ -1,0 +1,7 @@
+{
+  "config_sha256": "3c7d55a51a33fcf46553a44bb34594e1aea1cca8f2dd319d1f05813f4ee944c0",
+  "candidates": {
+    "configs/efe/classic/oneshot.json": "005268cb63f8393ae35272cab607c4485237821c9da0355e4bc1a06b3d7c4270",
+    "configs/efe/fusion/oneshot.json": "f210272c3406ed209126047b32059d66898447c58e0d68a85e6626d0633eb88a"
+  }
+}
