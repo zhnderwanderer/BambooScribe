@@ -15,3 +15,9 @@ artifacts/
 !results/efe/models/fusion/evolution_kissme/seed-*/model.joblib
 !results/style_search/selected_svm/*/model.joblib
 !results/siamese/seed-*/best.pt
+
+# Local copies of the portable CHUBS pilot release
+/bundle/
+/output/
+/.runtime/
+/BambooID-*.zip

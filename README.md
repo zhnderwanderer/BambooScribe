@@ -4,6 +4,12 @@
 
 [10 分钟汇报（含讲稿）](BambooScribe/reports/BambooID-10min.pptx) · [运行与复现](BambooScribe/README.md) · [主实验与消融](BambooScribe/reports/style_search/report.md) · [图论与拓扑探索](BambooScribe/reports/topology/report.md)
 
+## Windows 独显一键实验
+
+[下载含 15,000 张图片的独立运行包](https://github.com/zhnderwanderer/BambooScribe/releases/download/chubs15k-v1/BambooID-4060.zip) · [一条 Codex 提示词与运行指南](BambooScribe/gpu4060/README.md) · [数据及标签依据](BambooScribe/gpu4060/BUILD.md)
+
+解压后运行 run.bat。此版本使用 CHUBS 篇目级候选书手标签，按简划分，独立于下方旧实验。
+
 ## 同一批测试对上的结果
 
 从公开历史版本恢复 3,379 张可读字图，去重后保留 3,322 张，涉及 11 个已有书手类别。先划分图像，再构造样本对。以下为三个训练配对种子在固定 2,400 对均衡测试集上的均值。

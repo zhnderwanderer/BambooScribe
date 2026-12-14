@@ -1,0 +1,20 @@
+[
+  {
+    "names": [
+      "o_avg6",
+      "o_cls6",
+      "o_std6",
+      "o_avg3",
+      "o_cls9",
+      "o_std3",
+      "o_avg9",
+      "i_hinge",
+      "b_avg6",
+      "b_avg9"
+    ],
+    "bandwidth": 0.0,
+    "ridge": 2.0,
+    "exponent": 1.0
+  },
+  "01"
+]

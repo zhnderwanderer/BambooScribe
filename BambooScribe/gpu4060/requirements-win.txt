@@ -1,0 +1,6 @@
+torch @ https://download-r2.pytorch.org/whl/cu126/torch-2.10.0%2Bcu126-cp312-cp312-win_amd64.whl#sha256=95d8409b8a15191de4c2958e86ca47f3ea8f9739b994ee4ca0e7586f37336413
+numpy==2.2.6
+scipy==1.15.3
+scikit-learn==1.7.2
+pillow==12.2.0
+threadpoolctl==3.6.0
