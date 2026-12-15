@@ -1,0 +1,17 @@
+BambooID CHUBS-15k v1 (experimental, 2026-12-14)
+
+Source: CHUBS, the THUNLP/Chujian project.
+https://github.com/thunlp/Chujian
+https://arxiv.org/abs/2409.01011
+https://huggingface.co/datasets/chen-yingfa/CHUBS/tree/c32ac9e157bf309255a6d22553fddefbac5212e8
+The source dataset card identifies Apache-2.0. See LICENSE-CHUBS.txt.
+Upstream glyphs.zip SHA256 2933e7e61f0fd0710acecb7e38388cedced21135b53b5b0ccf917ec6157e0a0b.
+
+Changes by the BambooID project: selected 15,000 entries, renamed archive paths to
+location IDs, provided proposed scribe groups, train/validation/test partitions,
+and validation and test pair manifests. PNG bytes are unchanged.
+Original member names and SHA256 hashes are in bundle/images.csv.
+CHUBS does not supply or endorse the proposed scribe assignments.
+This is not the Wang et al. original dataset, split, pair list or model weights.
+No images from the historical ScribeVerification repository are included.
+No external model weights or derived DINO features are included.
