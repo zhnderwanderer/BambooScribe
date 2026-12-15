@@ -17,6 +17,10 @@
 
 [原模型的逐对预测](../arc15k/decisions.csv)保持不变。原 2,400 对的平均准确率为 **94.22%**，剔除这 15 对后为 **94.19%**。若假设 15 对全部是异手则为 **93.60%**。后一情景只作敏感性分析。原训练、测试标签均未修改。[核查清单](test_review.csv) · [敏感性分析](sensitivity.csv) · [两卷合编文献参照](control_slips_joint.csv)
 
+## 后续研究提案
+
+[从古文字学文献中提取清华简书手标签](../../docs/scribe_evidence_agent.md)提出用 Agent 检索和核对书手归属，记录简号、字位及不同学者的意见。上述两处候选将用于事后调查，不计入独立盲测。
+
 ## 图像来源与复算
 
 报告中的 16 张 PNG 为 [CHUBS 固定版本](https://huggingface.co/datasets/chen-yingfa/CHUBS/tree/c32ac9e157bf309255a6d22553fddefbac5212e8)中的原始单字图，按字位选取并嵌入，图像字节未改动。参见[项目来源](https://github.com/thunlp/Chujian)和[Apache 2.0 许可](../../gpu4060/LICENSE-CHUBS.txt)。候选书手归属由本项目整理。
