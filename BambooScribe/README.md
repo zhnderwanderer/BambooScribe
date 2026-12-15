@@ -4,14 +4,23 @@
 
 ## 最新实验与模型下载
 
-[主模型与背景消融](reports/arc15k/README.md) · [MDR-Net 近似复现与同骨干对照](reports/mdr15k/README.md) · [数据集构建](gpu4060/BUILD.md)
+[MDR-Net K=1 同题复核](reports/mdr_k1/README.md) · [K=1 三份权重及预测](https://github.com/zhnderwanderer/BambooScribe/releases/tag/mdr-k1-results-v1) · [主模型与背景消融](reports/arc15k/README.md) · [MDR-Net 近似复现与同骨干对照](reports/mdr15k/README.md) · [数据集构建](gpu4060/BUILD.md)
 
-在 CHUBS-15k 的 2,400 个固定均衡测试对上，验证集选出的 DINOv2 + ArcFace + 自动特征工程 + 逻辑回归平均准确率为 **94.22%**。训练时使用 11 类候选书手标签。仅用配对关系的 ArcFace 对照为 88.67%。MDR-Net 按公开摘要近似实现，余弦评分为 84.82%，分布内积为 88.26%。
+在 CHUBS-15k 的 2,400 个固定均衡测试对上，验证集选出的 DINOv2 + ArcFace + 自动特征工程 + 逻辑回归平均准确率为 **94.22%**。训练时使用 11 类候选书手标签。仅用配对关系的 ArcFace 对照为 88.67%。MDR-Net K=1 按论文正文独立实现，余弦评分为 **91.58%**。早期 MDR-Net 按公开摘要近似实现，余弦评分为 84.82%，分布内积为 88.26%。
 
 1. 在本目录创建 Python 3.12 环境，安装 requirements-frozen.txt 中的依赖。
 2. 解压 [CHUBS-15k 数据包](https://github.com/zhnderwanderer/BambooScribe/releases/download/chubs15k-v1/BambooID-4060.zip)，把其中的 bundle 目录放在 artifacts/gpu-test/bundle。也可以把 CHUBS_BUNDLE 指向解压后的 bundle 路径。
-3. [下载两组实验归档](https://github.com/zhnderwanderer/BambooScribe/releases/tag/chubs15k-v2)。归档含训练代码、权重和结果清单。需要复核权重时，按归档内的相对路径放置 artifacts 下的文件。MDR-Net 可运行 python -m scripts.replay_mdr15k --device cpu 复测。ArcFace 依赖上一轮训练特征，准备方法见[复现步骤](reports/arc15k/README.md#复现)。
-4. 如需从头训练，使用单独的输出目录保留已有锁定记录。分别按两份实验报告末尾的命令运行。
+3. 复核 MDR-Net K=1 时，从上方链接下载 BambooID-MDR-K1-results.zip，按[报告末尾的命令](reports/mdr_k1/README.md)核对归档并重放权重。[Windows 训练入口](mdr4060/README.md)提供完整训练流程。
+4. [下载 ArcFace 和早期轻量版的两组实验归档](https://github.com/zhnderwanderer/BambooScribe/releases/tag/chubs15k-v2)。归档含训练代码、权重和结果清单。需要复核权重时，按归档内的相对路径放置 artifacts 下的文件。MDR-Net 可运行 python -m scripts.replay_mdr15k --device cpu 复测。ArcFace 依赖上一轮训练特征，准备方法见[复现步骤](reports/arc15k/README.md#复现)。
+5. 如需从头训练，使用单独的输出目录保留已有锁定记录。分别按两份实验报告末尾的命令运行。
+
+## 15 分钟课程汇报
+
+[最新三人汇报故事线与逐页讲稿](reports/mdr_k1/汇报故事线.md) 已加入 MDR-Net K=1 的结果和三张字图示例。下方 PPT 与 Word 讲稿保留此前的轻量近似版对照。
+
+[学院模板 PPT，含逐页备注](reports/BambooID-15min.pptx) · [三人讲稿与答辩问答](reports/简验BambooID_15分钟答辩讲稿.docx)
+
+融合模型在固定的 2,400 对上平均准确率为 94.22%。按得分排序，三次训练各自的前 500 对中有 500、499、499 对标为同手，平均精确率为 99.87%。前 500 名平均覆盖 314 对跨篇同手中的 77 对。以上均为同一平衡测试集上的结果。
 
 ## 10 分钟汇报与上一版 SVM 实验
 

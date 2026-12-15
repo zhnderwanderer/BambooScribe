@@ -2,7 +2,7 @@
 
 给定两张清华简单字图，预测它们是否属于同一位书手。当前主模型用冻结的 DINOv2 提取笔迹特征，用 ArcFace 学习书手类别的区别，用岭回归学习训练字对之间的同手关系。程序自动选出 16 项比较特征，再用逻辑回归判断同手或异手。
 
-[ArcFace 实验与背景消融](BambooScribe/reports/arc15k/README.md) · [MDR-Net 近似复现](BambooScribe/reports/mdr15k/README.md) · [下载模型权重和结果](https://github.com/zhnderwanderer/BambooScribe/releases/tag/chubs15k-v2) · [运行与复现](BambooScribe/README.md)
+[ArcFace 实验与背景消融](BambooScribe/reports/arc15k/README.md) · [MDR-Net K=1 复核](BambooScribe/reports/mdr_k1/README.md) · [K=1 权重与结果](https://github.com/zhnderwanderer/BambooScribe/releases/tag/mdr-k1-results-v1) · [早期 MDR-Net 近似复现](BambooScribe/reports/mdr15k/README.md) · [下载模型权重和结果](https://github.com/zhnderwanderer/BambooScribe/releases/tag/chubs15k-v2) · [运行与复现](BambooScribe/README.md)
 
 ## CHUBS 重建集上的 15,000 张字图
 
@@ -17,16 +17,28 @@
 | 16 项 SVM（上一版） | 88.51% | 0.9393 | 8.06% | 14.92% |
 | MDR-Net 近似版，向量余弦 | 84.82% | 0.9271 | 14.94% | 15.42% |
 | MDR-Net 近似版，分布内积 | 88.26% | 0.9532 | 11.42% | 12.06% |
+| MDR-Net K=1，向量余弦（主评分） | 91.58% | 0.9711 | 9.14% | 7.69% |
+| MDR-Net K=1，分布内积（补充评分） | 91.04% | 0.9748 | 10.50% | 7.42% |
 | DINOv2 + ArcFace，分布内积 | 92.69% | 0.9749 | 8.42% | 6.19% |
 | **DINOv2 + ArcFace + 16 项自动特征 + 逻辑回归** | **94.22%** | **0.9830** | **3.78%** | **7.78%** |
 
 主模型用 10,528 张训练图的候选类别标签训练投影。只从训练对推导匿名分组时，ArcFace 融合方案得到 88.67%。在同样使用 11 类标签的对照中，加入角度间隔后平均提高 1.35 个百分点。仅用打乱的背景小块也可达到 76.75%，说明背景和图版差异可能干扰书手判断。
 
-MDR-Net 近似版依据 [Cui 等的论文摘要](https://doi.org/10.1109/CVIDL70130.2026.11637434)独立实现，骨干、超参数和评分方式由本项目选定。原作者的实现和测试清单未取得。上述测试为已见书手、按简隔离的回顾性比较，同篇可跨集合，不能据此给已发表模型排序。
+[MDR-Net K=1](BambooScribe/mdr4060/README.md) 按论文正文独立实现，三个种子各训练 100 轮，未运行 K=200。融合模型比 K=1 主评分高 2.64 个百分点，平均少误认约 64 对异手。对 314 对跨篇同手，K=1 召回率为 92.99%，高于融合模型的 80.79%。[查看配对分析和前 500 对结果](BambooScribe/reports/mdr_k1/README.md)。
+
+早期 MDR-Net 近似版依据 [Cui 等的论文摘要](https://doi.org/10.1109/CVIDL70130.2026.11637434)独立实现，骨干、超参数和评分方式由本项目选定。原作者的实现和测试清单未取得。上述测试为已见书手、按简隔离的回顾性比较，同篇可跨集合，不能据此给已发表模型排序。
 
 [逐种子成绩](BambooScribe/reports/arc15k/by_seed.csv) · [逐对判断](BambooScribe/reports/arc15k/decisions.csv) · [配对区间](BambooScribe/reports/arc15k/paired.csv) · [模型选型记录](BambooScribe/results/arc15k/lock.json)
 
-## 课程汇报与早期对照
+## 15 分钟课程汇报
+
+[最新三人汇报故事线与逐页讲稿](BambooScribe/reports/mdr_k1/汇报故事线.md) 已加入 MDR-Net K=1 的结果和三张字图示例。下方 PPT 与 Word 讲稿保留此前的轻量近似版对照。
+
+[学院模板 PPT，含逐页备注](BambooScribe/reports/BambooID-15min.pptx) · [三人讲稿与答辩问答](BambooScribe/reports/简验BambooID_15分钟答辩讲稿.docx)
+
+融合模型在固定的 2,400 对上平均准确率为 94.22%。按得分排序，三次训练各自的前 500 对中有 500、499、499 对标为同手，平均精确率为 99.87%。前 500 名平均覆盖 314 对跨篇同手中的 77 对。以上均为同一平衡测试集上的结果。
+
+## 10 分钟汇报与早期对照
 
 下列 PPT 与讲稿对应 88.51% 的 SVM 版本。后续 ArcFace 与 MDR-Net 实验见上方报告。
 

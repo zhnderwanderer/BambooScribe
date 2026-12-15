@@ -1,0 +1,56 @@
+{
+  "archive_sha256": "5322fddd42b07745ca1e404aeeff794c91d6e5b0a374d49296065a37a95b1e0e",
+  "config": {
+    "k": 1,
+    "batch": 64,
+    "micro": 64,
+    "epochs": 100,
+    "margin": 0.25,
+    "scale": 20.0,
+    "seeds": [
+      42,
+      123,
+      2026
+    ],
+    "writers": [
+      "Bao Xun",
+      "Bie Gua",
+      "Cheng Wu",
+      "Chu Ju",
+      "Feng Xu Zhi Ming",
+      "Guan Zhong",
+      "Huang Men",
+      "Liang Chen",
+      "Ming Xun",
+      "Shi Fa",
+      "Yin Zhi"
+    ],
+    "code": {
+      "run.py": "63d9bfa8b0253e6d3dff4997363172b346ad601db2bbc8aaad585d0391e014e1",
+      "data.py": "fc0715bcc4dbbbf2bcf8b55a03c23a0fb9b3f1c0961a58eb68f52f46886030a3",
+      "network.py": "2a3a2af7242b3d14993bd326931e9123018dcef4a435e8fe876b1083fa695614",
+      "checksums.json": "db74358efd601286a1a24e265acda09001ef7a50c8ca1ab6b37bdbf0d855134c",
+      "requirements-win.txt": "bc20b6a24317a4f0ec217e73b3d0e13deda54c455e2dbf1036554e9e60dbeb5b",
+      "model.py": "ba8e5411eb040629d17b692d96915cc4ec0c56fdc0165709a64e42af76775c27",
+      "metric_learning.py": "f786f614bc5a77ddaa503dd4a654e800a7ce7b07c667f94be843f9533cf0a71f"
+    },
+    "torch": "2.10.0+cu126",
+    "torchvision": "0.25.0+cu126",
+    "cuda": "12.6",
+    "capability": [
+      8,
+      9
+    ],
+    "precision": "torch.bfloat16"
+  },
+  "gpu": {
+    "display_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "capability": [
+      8,
+      9
+    ],
+    "total_bytes": 8585216000,
+    "precision": "torch.bfloat16"
+  },
+  "test_slips": 87
+}
