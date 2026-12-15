@@ -4,7 +4,7 @@
 
 ## 最新实验与模型下载
 
-[MDR-Net K=1 同题复核](reports/mdr_k1/README.md) · [K=1 三份权重及预测](https://github.com/zhnderwanderer/BambooScribe/releases/tag/mdr-k1-results-v1) · [主模型与背景消融](reports/arc15k/README.md) · [MDR-Net 近似复现与同骨干对照](reports/mdr15k/README.md) · [数据集构建](gpu4060/BUILD.md)
+[篇内书手核查与标签敏感性分析](reports/slip_study/README.md) · [MDR-Net K=1 同题复核](reports/mdr_k1/README.md) · [K=1 三份权重及预测](https://github.com/zhnderwanderer/BambooScribe/releases/tag/mdr-k1-results-v1) · [主模型与背景消融](reports/arc15k/README.md) · [MDR-Net 近似复现与同骨干对照](reports/mdr15k/README.md) · [数据集构建](gpu4060/BUILD.md)
 
 在 CHUBS-15k 的 2,400 个固定均衡测试对上，验证集选出的 DINOv2 + ArcFace + 自动特征工程 + 逻辑回归平均准确率为 **94.22%**。训练时使用 11 类候选书手标签。仅用配对关系的 ArcFace 对照为 88.67%。MDR-Net K=1 按论文正文独立实现，余弦评分为 **91.58%**。早期 MDR-Net 按公开摘要近似实现，余弦评分为 84.82%，分布内积为 88.26%。
 
