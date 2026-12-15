@@ -1,0 +1,1243 @@
+{
+  "recipes": {
+    "head": {
+      "count": 261,
+      "selected": [
+        "mix_cos",
+        "mix_overlap",
+        "sqrt(head_affinity)",
+        "rel(mix_overlap,head_max_peak)",
+        "mul(mix_overlap,head_min_peak)",
+        "rel(head_affinity,mix_shared)",
+        "rel(head_peak_gap,mix_cos)",
+        "rel(mix_overlap,head_shared)",
+        "sq(mix_overlap)",
+        "gap(mix_min_peak,head_dist)",
+        "mul(head_affinity,mix_min_peak)",
+        "gap(head_max_peak,mix_shared)",
+        "mul(mix_overlap,head_soft_overlap)",
+        "rel(head_affinity,mix_max_peak)",
+        "gap(head_peak_gap,mix_cos)",
+        "head_min_peak"
+      ],
+      "path": [
+        {
+          "added": "sqrt(head_affinity)",
+          "gain": 0.059015637287268226,
+          "seed_gains": [
+            0.057008508180084384,
+            0.059499413472525325,
+            0.06266532447042743
+          ]
+        },
+        {
+          "added": "rel(mix_overlap,head_max_peak)",
+          "gain": 0.0029684571649746827,
+          "seed_gains": [
+            0.0035145522563117737,
+            0.00307711371775894,
+            0.002641209298471183
+          ]
+        },
+        {
+          "added": "mul(mix_overlap,head_min_peak)",
+          "gain": 0.0018373869876005206,
+          "seed_gains": [
+            0.0014628925000593938,
+            0.0025032178030654348,
+            0.0019366889302985723
+          ]
+        },
+        {
+          "added": "rel(head_affinity,mix_shared)",
+          "gain": 0.0019275022259035942,
+          "seed_gains": [
+            0.0020693162465835464,
+            0.001787825288216687,
+            0.0020417451615015406
+          ]
+        },
+        {
+          "added": "rel(head_peak_gap,mix_cos)",
+          "gain": 0.0006147202827244039,
+          "seed_gains": [
+            0.0010754637663866306,
+            0.0007626725607300169,
+            0.0002990180013735651
+          ]
+        },
+        {
+          "added": "rel(mix_overlap,head_shared)",
+          "gain": 0.0010313352124812236,
+          "seed_gains": [
+            0.0012482977279481694,
+            0.0013537925712752232,
+            0.0007386373673986896
+          ]
+        },
+        {
+          "added": "sq(mix_overlap)",
+          "gain": 0.000545928835128535,
+          "seed_gains": [
+            0.0005591526160067789,
+            0.0006030980308186528,
+            0.0005103371611468416
+          ]
+        },
+        {
+          "added": "gap(mix_min_peak,head_dist)",
+          "gain": 0.0006281785286630086,
+          "seed_gains": [
+            0.0006918607683730822,
+            0.0008054225202595821,
+            0.0005021630511742343
+          ]
+        },
+        {
+          "added": "mul(head_affinity,mix_min_peak)",
+          "gain": 0.000509816538251611,
+          "seed_gains": [
+            0.0007252871102846139,
+            0.000557366974156134,
+            0.00037731246576064705
+          ]
+        },
+        {
+          "added": "gap(head_max_peak,mix_shared)",
+          "gain": 0.00022760267434145296,
+          "seed_gains": [
+            0.00034874632895478863,
+            0.00048242553204136797,
+            2.7146664181780894e-05
+          ]
+        },
+        {
+          "added": "mul(mix_overlap,head_soft_overlap)",
+          "gain": 0.00020916777854131818,
+          "seed_gains": [
+            0.0002277383133426056,
+            0.0005962849098757684,
+            2.177726742455272e-05
+          ]
+        },
+        {
+          "added": "rel(head_affinity,mix_max_peak)",
+          "gain": 0.00025934551967835375,
+          "seed_gains": [
+            0.00027367618834140295,
+            0.0003928987514581421,
+            0.00018847395756076474
+          ]
+        },
+        {
+          "added": "gap(head_peak_gap,mix_cos)",
+          "gain": 0.00020316109194024745,
+          "seed_gains": [
+            0.00015277277162581825,
+            0.00022921073009817905,
+            0.00027320477877329063
+          ]
+        },
+        {
+          "added": "head_min_peak",
+          "gain": 0.0001590083165385518,
+          "seed_gains": [
+            0.00026423728246600947,
+            0.0001809828293577113,
+            9.519722724245093e-05
+          ]
+        }
+      ]
+    },
+    "fusion": {
+      "count": 1953,
+      "selected": [
+        "mix_cos",
+        "mix_overlap",
+        "sqrt(head_affinity)",
+        "old_gray_cos",
+        "gap(mix_cos,old_mix_sharp)",
+        "rel(mix_shared,old_gray_shared)",
+        "mul(mix_overlap,old_texture_max_peak)",
+        "mul(mix_overlap,old_mix_sharp)",
+        "mul(mix_cos,old_texture_max_peak)",
+        "mul(mix_cos,old_gray_cos)",
+        "rel(mix_cos,old_hog_orientation_hellinger)",
+        "old_mix_overlap",
+        "old_mix_affinity",
+        "mul(mix_cos,old_mix_overlap)",
+        "rel(head_peak_gap,mix_cos)",
+        "gap(head_soft,mix_shared)"
+      ],
+      "path": [
+        {
+          "added": "sqrt(head_affinity)",
+          "gain": 0.059015637287268226,
+          "seed_gains": [
+            0.057008508180084384,
+            0.059499413472525325,
+            0.06266532447042743
+          ]
+        },
+        {
+          "added": "old_gray_cos",
+          "gain": 0.01902207785223434,
+          "seed_gains": [
+            0.019911642870911374,
+            0.018304322546316046,
+            0.019473440750456122
+          ]
+        },
+        {
+          "added": "gap(mix_cos,old_mix_sharp)",
+          "gain": 0.010806345988753878,
+          "seed_gains": [
+            0.010616092627823936,
+            0.010418705195716738,
+            0.012053495377000897
+          ]
+        },
+        {
+          "added": "rel(mix_shared,old_gray_shared)",
+          "gain": 0.0065057616802754875,
+          "seed_gains": [
+            0.006826983673314705,
+            0.006804730732120459,
+            0.006166761270533383
+          ]
+        },
+        {
+          "added": "mul(mix_overlap,old_texture_max_peak)",
+          "gain": 0.0023694551701722547,
+          "seed_gains": [
+            0.0028483055650726998,
+            0.0024874580194457875,
+            0.0020661877211463325
+          ]
+        },
+        {
+          "added": "mul(mix_overlap,old_mix_sharp)",
+          "gain": 0.0019538675070416567,
+          "seed_gains": [
+            0.0017717625544499279,
+            0.002215445121635561,
+            0.0020420955325105004
+          ]
+        },
+        {
+          "added": "mul(mix_cos,old_texture_max_peak)",
+          "gain": 0.00098892840227394,
+          "seed_gains": [
+            0.0011543514171734662,
+            0.000822875751866529,
+            0.0011276791195479338
+          ]
+        },
+        {
+          "added": "mul(mix_cos,old_gray_cos)",
+          "gain": 0.0012756009001720654,
+          "seed_gains": [
+            0.001472503503155673,
+            0.0011057246129635,
+            0.0013933304989600704
+          ]
+        },
+        {
+          "added": "rel(mix_cos,old_hog_orientation_hellinger)",
+          "gain": 0.000962456549283402,
+          "seed_gains": [
+            0.0009779188059806185,
+            0.0018403843895318018,
+            0.0005590659590728753
+          ]
+        },
+        {
+          "added": "old_mix_overlap",
+          "gain": 0.0008927837239063211,
+          "seed_gains": [
+            0.0007972759533671395,
+            0.0012222191904373916,
+            0.0008352213911295127
+          ]
+        },
+        {
+          "added": "old_mix_affinity",
+          "gain": 0.0019236156846692237,
+          "seed_gains": [
+            0.002074293111193864,
+            0.002072010379526672,
+            0.001760101150187141
+          ]
+        },
+        {
+          "added": "mul(mix_cos,old_mix_overlap)",
+          "gain": 0.0006923035586650741,
+          "seed_gains": [
+            0.0005738175298643655,
+            0.0008435787574840134,
+            0.0007634121400792201
+          ]
+        },
+        {
+          "added": "rel(head_peak_gap,mix_cos)",
+          "gain": 0.0005446083071254806,
+          "seed_gains": [
+            0.001125945436304181,
+            0.0006936555774620269,
+            0.00017234362001447172
+          ]
+        },
+        {
+          "added": "gap(head_soft,mix_shared)",
+          "gain": 0.0006048653121275877,
+          "seed_gains": [
+            0.0005742902751194146,
+            0.000828534573668225,
+            0.0005320539036009665
+          ]
+        }
+      ]
+    }
+  },
+  "records": [
+    {
+      "name": "mix_25_head_efe16_lr",
+      "head": "mix_25",
+      "fusion": false,
+      "seed": 42,
+      "columns": [
+        "mix_cos",
+        "mix_overlap",
+        "sqrt(head_affinity)",
+        "rel(mix_overlap,head_max_peak)",
+        "mul(mix_overlap,head_min_peak)",
+        "rel(head_affinity,mix_shared)",
+        "rel(head_peak_gap,mix_cos)",
+        "rel(mix_overlap,head_shared)",
+        "sq(mix_overlap)",
+        "gap(mix_min_peak,head_dist)",
+        "mul(head_affinity,mix_min_peak)",
+        "gap(head_max_peak,mix_shared)",
+        "mul(mix_overlap,head_soft_overlap)",
+        "rel(head_affinity,mix_max_peak)",
+        "gap(head_peak_gap,mix_cos)",
+        "head_min_peak"
+      ],
+      "kind": "lr",
+      "n": 1200,
+      "positives": 600,
+      "negatives": 600,
+      "threshold": 0.5553653568370633,
+      "auc": 0.9866777777777779,
+      "balanced_accuracy": 0.9466666666666667,
+      "accuracy": 0.9466666666666667,
+      "f1": 0.9461279461279462,
+      "far": 0.043333333333333335,
+      "frr": 0.06333333333333335,
+      "eer": 0.05666666666666664
+    },
+    {
+      "name": "mix_25_head_efe16_lr",
+      "head": "mix_25",
+      "fusion": false,
+      "seed": 123,
+      "columns": [
+        "mix_cos",
+        "mix_overlap",
+        "sqrt(head_affinity)",
+        "rel(mix_overlap,head_max_peak)",
+        "mul(mix_overlap,head_min_peak)",
+        "rel(head_affinity,mix_shared)",
+        "rel(head_peak_gap,mix_cos)",
+        "rel(mix_overlap,head_shared)",
+        "sq(mix_overlap)",
+        "gap(mix_min_peak,head_dist)",
+        "mul(head_affinity,mix_min_peak)",
+        "gap(head_max_peak,mix_shared)",
+        "mul(mix_overlap,head_soft_overlap)",
+        "rel(head_affinity,mix_max_peak)",
+        "gap(head_peak_gap,mix_cos)",
+        "head_min_peak"
+      ],
+      "kind": "lr",
+      "n": 1200,
+      "positives": 600,
+      "negatives": 600,
+      "threshold": -0.32833834345220464,
+      "auc": 0.9876305555555556,
+      "balanced_accuracy": 0.9508333333333333,
+      "accuracy": 0.9508333333333333,
+      "f1": 0.9515201314708299,
+      "far": 0.06333333333333334,
+      "frr": 0.03500000000000003,
+      "eer": 0.053333333333333344
+    },
+    {
+      "name": "mix_25_head_efe16_lr",
+      "head": "mix_25",
+      "fusion": false,
+      "seed": 2026,
+      "columns": [
+        "mix_cos",
+        "mix_overlap",
+        "sqrt(head_affinity)",
+        "rel(mix_overlap,head_max_peak)",
+        "mul(mix_overlap,head_min_peak)",
+        "rel(head_affinity,mix_shared)",
+        "rel(head_peak_gap,mix_cos)",
+        "rel(mix_overlap,head_shared)",
+        "sq(mix_overlap)",
+        "gap(mix_min_peak,head_dist)",
+        "mul(head_affinity,mix_min_peak)",
+        "gap(head_max_peak,mix_shared)",
+        "mul(mix_overlap,head_soft_overlap)",
+        "rel(head_affinity,mix_max_peak)",
+        "gap(head_peak_gap,mix_cos)",
+        "head_min_peak"
+      ],
+      "kind": "lr",
+      "n": 1200,
+      "positives": 600,
+      "negatives": 600,
+      "threshold": -0.0020966855254801464,
+      "auc": 0.9871111111111112,
+      "balanced_accuracy": 0.9516666666666667,
+      "accuracy": 0.9516666666666667,
+      "f1": 0.9519867549668874,
+      "far": 0.055,
+      "frr": 0.04166666666666663,
+      "eer": 0.05166666666666664
+    },
+    {
+      "name": "mix_25_head_efe16_svm",
+      "head": "mix_25",
+      "fusion": false,
+      "seed": 42,
+      "columns": [
+        "mix_cos",
+        "mix_overlap",
+        "sqrt(head_affinity)",
+        "rel(mix_overlap,head_max_peak)",
+        "mul(mix_overlap,head_min_peak)",
+        "rel(head_affinity,mix_shared)",
+        "rel(head_peak_gap,mix_cos)",
+        "rel(mix_overlap,head_shared)",
+        "sq(mix_overlap)",
+        "gap(mix_min_peak,head_dist)",
+        "mul(head_affinity,mix_min_peak)",
+        "gap(head_max_peak,mix_shared)",
+        "mul(mix_overlap,head_soft_overlap)",
+        "rel(head_affinity,mix_max_peak)",
+        "gap(head_peak_gap,mix_cos)",
+        "head_min_peak"
+      ],
+      "kind": "svm",
+      "n": 1200,
+      "positives": 600,
+      "negatives": 600,
+      "threshold": 0.6455993795586088,
+      "auc": 0.9641027777777776,
+      "balanced_accuracy": 0.9483333333333334,
+      "accuracy": 0.9483333333333334,
+      "f1": 0.948073701842546,
+      "far": 0.04666666666666667,
+      "frr": 0.05666666666666664,
+      "eer": 0.05500000000000005
+    },
+    {
+      "name": "mix_25_head_efe16_svm",
+      "head": "mix_25",
+      "fusion": false,
+      "seed": 123,
+      "columns": [
+        "mix_cos",
+        "mix_overlap",
+        "sqrt(head_affinity)",
+        "rel(mix_overlap,head_max_peak)",
+        "mul(mix_overlap,head_min_peak)",
+        "rel(head_affinity,mix_shared)",
+        "rel(head_peak_gap,mix_cos)",
+        "rel(mix_overlap,head_shared)",
+        "sq(mix_overlap)",
+        "gap(mix_min_peak,head_dist)",
+        "mul(head_affinity,mix_min_peak)",
+        "gap(head_max_peak,mix_shared)",
+        "mul(mix_overlap,head_soft_overlap)",
+        "rel(head_affinity,mix_max_peak)",
+        "gap(head_peak_gap,mix_cos)",
+        "head_min_peak"
+      ],
+      "kind": "svm",
+      "n": 1200,
+      "positives": 600,
+      "negatives": 600,
+      "threshold": -0.09262724564361166,
+      "auc": 0.9672055555555557,
+      "balanced_accuracy": 0.9508333333333333,
+      "accuracy": 0.9508333333333333,
+      "f1": 0.9515201314708299,
+      "far": 0.06333333333333334,
+      "frr": 0.03500000000000003,
+      "eer": 0.053333333333333344
+    },
+    {
+      "name": "mix_25_head_efe16_svm",
+      "head": "mix_25",
+      "fusion": false,
+      "seed": 2026,
+      "columns": [
+        "mix_cos",
+        "mix_overlap",
+        "sqrt(head_affinity)",
+        "rel(mix_overlap,head_max_peak)",
+        "mul(mix_overlap,head_min_peak)",
+        "rel(head_affinity,mix_shared)",
+        "rel(head_peak_gap,mix_cos)",
+        "rel(mix_overlap,head_shared)",
+        "sq(mix_overlap)",
+        "gap(mix_min_peak,head_dist)",
+        "mul(head_affinity,mix_min_peak)",
+        "gap(head_max_peak,mix_shared)",
+        "mul(mix_overlap,head_soft_overlap)",
+        "rel(head_affinity,mix_max_peak)",
+        "gap(head_peak_gap,mix_cos)",
+        "head_min_peak"
+      ],
+      "kind": "svm",
+      "n": 1200,
+      "positives": 600,
+      "negatives": 600,
+      "threshold": -0.10950899668253945,
+      "auc": 0.9614527777777778,
+      "balanced_accuracy": 0.9525,
+      "accuracy": 0.9525,
+      "f1": 0.9529314616019818,
+      "far": 0.056666666666666664,
+      "frr": 0.03833333333333333,
+      "eer": 0.05166666666666664
+    },
+    {
+      "name": "mix_25_head_efe8_svm",
+      "head": "mix_25",
+      "fusion": false,
+      "seed": 42,
+      "columns": [
+        "mix_cos",
+        "mix_overlap",
+        "sqrt(head_affinity)",
+        "rel(mix_overlap,head_max_peak)",
+        "mul(mix_overlap,head_min_peak)",
+        "rel(head_affinity,mix_shared)",
+        "rel(head_peak_gap,mix_cos)",
+        "rel(mix_overlap,head_shared)"
+      ],
+      "kind": "svm",
+      "n": 1200,
+      "positives": 600,
+      "negatives": 600,
+      "threshold": 0.7388769107054418,
+      "auc": 0.962075,
+      "balanced_accuracy": 0.9475,
+      "accuracy": 0.9475,
+      "f1": 0.9471919530595139,
+      "far": 0.04666666666666667,
+      "frr": 0.05833333333333335,
+      "eer": 0.05500000000000005
+    },
+    {
+      "name": "mix_25_head_efe8_svm",
+      "head": "mix_25",
+      "fusion": false,
+      "seed": 123,
+      "columns": [
+        "mix_cos",
+        "mix_overlap",
+        "sqrt(head_affinity)",
+        "rel(mix_overlap,head_max_peak)",
+        "mul(mix_overlap,head_min_peak)",
+        "rel(head_affinity,mix_shared)",
+        "rel(head_peak_gap,mix_cos)",
+        "rel(mix_overlap,head_shared)"
+      ],
+      "kind": "svm",
+      "n": 1200,
+      "positives": 600,
+      "negatives": 600,
+      "threshold": -0.26430886106658846,
+      "auc": 0.970075,
+      "balanced_accuracy": 0.9508333333333334,
+      "accuracy": 0.9508333333333333,
+      "f1": 0.9516789516789517,
+      "far": 0.06666666666666667,
+      "frr": 0.03166666666666662,
+      "eer": 0.055
+    },
+    {
+      "name": "mix_25_head_efe8_svm",
+      "head": "mix_25",
+      "fusion": false,
+      "seed": 2026,
+      "columns": [
+        "mix_cos",
+        "mix_overlap",
+        "sqrt(head_affinity)",
+        "rel(mix_overlap,head_max_peak)",
+        "mul(mix_overlap,head_min_peak)",
+        "rel(head_affinity,mix_shared)",
+        "rel(head_peak_gap,mix_cos)",
+        "rel(mix_overlap,head_shared)"
+      ],
+      "kind": "svm",
+      "n": 1200,
+      "positives": 600,
+      "negatives": 600,
+      "threshold": -0.19348502162261644,
+      "auc": 0.9624944444444444,
+      "balanced_accuracy": 0.9516666666666667,
+      "accuracy": 0.9516666666666667,
+      "f1": 0.9521452145214522,
+      "far": 0.058333333333333334,
+      "frr": 0.03833333333333333,
+      "eer": 0.050000000000000044
+    },
+    {
+      "name": "mix_25_head_efe8_lr",
+      "head": "mix_25",
+      "fusion": false,
+      "seed": 42,
+      "columns": [
+        "mix_cos",
+        "mix_overlap",
+        "sqrt(head_affinity)",
+        "rel(mix_overlap,head_max_peak)",
+        "mul(mix_overlap,head_min_peak)",
+        "rel(head_affinity,mix_shared)",
+        "rel(head_peak_gap,mix_cos)",
+        "rel(mix_overlap,head_shared)"
+      ],
+      "kind": "lr",
+      "n": 1200,
+      "positives": 600,
+      "negatives": 600,
+      "threshold": 0.754986549396164,
+      "auc": 0.9853222222222222,
+      "balanced_accuracy": 0.9466666666666668,
+      "accuracy": 0.9466666666666667,
+      "f1": 0.9460370994940978,
+      "far": 0.041666666666666664,
+      "frr": 0.06499999999999995,
+      "eer": 0.05666666666666664
+    },
+    {
+      "name": "mix_25_head_efe8_lr",
+      "head": "mix_25",
+      "fusion": false,
+      "seed": 123,
+      "columns": [
+        "mix_cos",
+        "mix_overlap",
+        "sqrt(head_affinity)",
+        "rel(mix_overlap,head_max_peak)",
+        "mul(mix_overlap,head_min_peak)",
+        "rel(head_affinity,mix_shared)",
+        "rel(head_peak_gap,mix_cos)",
+        "rel(mix_overlap,head_shared)"
+      ],
+      "kind": "lr",
+      "n": 1200,
+      "positives": 600,
+      "negatives": 600,
+      "threshold": -0.08289104798040552,
+      "auc": 0.9866972222222222,
+      "balanced_accuracy": 0.95,
+      "accuracy": 0.95,
+      "f1": 0.9504132231404959,
+      "far": 0.058333333333333334,
+      "frr": 0.04166666666666663,
+      "eer": 0.05333333333333334
+    },
+    {
+      "name": "mix_25_head_efe8_lr",
+      "head": "mix_25",
+      "fusion": false,
+      "seed": 2026,
+      "columns": [
+        "mix_cos",
+        "mix_overlap",
+        "sqrt(head_affinity)",
+        "rel(mix_overlap,head_max_peak)",
+        "mul(mix_overlap,head_min_peak)",
+        "rel(head_affinity,mix_shared)",
+        "rel(head_peak_gap,mix_cos)",
+        "rel(mix_overlap,head_shared)"
+      ],
+      "kind": "lr",
+      "n": 1200,
+      "positives": 600,
+      "negatives": 600,
+      "threshold": 0.17597903083513125,
+      "auc": 0.9863583333333333,
+      "balanced_accuracy": 0.9516666666666667,
+      "accuracy": 0.9516666666666667,
+      "f1": 0.9517470881863561,
+      "far": 0.05,
+      "frr": 0.046666666666666634,
+      "eer": 0.05
+    },
+    {
+      "name": "mix_25_head_cosine",
+      "head": "mix_25",
+      "fusion": false,
+      "seed": 42,
+      "columns": [
+        "mix_overlap"
+      ],
+      "kind": null,
+      "n": 1200,
+      "positives": 600,
+      "negatives": 600,
+      "threshold": 0.6721776723861694,
+      "auc": 0.9296638888888887,
+      "balanced_accuracy": 0.8491666666666666,
+      "accuracy": 0.8491666666666666,
+      "f1": 0.855084067253803,
+      "far": 0.19166666666666668,
+      "frr": 0.10999999999999999,
+      "eer": 0.15333333333333332
+    },
+    {
+      "name": "mix_25_head_cosine",
+      "head": "mix_25",
+      "fusion": false,
+      "seed": 123,
+      "columns": [
+        "mix_overlap"
+      ],
+      "kind": null,
+      "n": 1200,
+      "positives": 600,
+      "negatives": 600,
+      "threshold": 0.6746354103088379,
+      "auc": 0.9342972222222222,
+      "balanced_accuracy": 0.8633333333333333,
+      "accuracy": 0.8633333333333333,
+      "f1": 0.8698412698412699,
+      "far": 0.18666666666666668,
+      "frr": 0.08666666666666667,
+      "eer": 0.14833333333333334
+    },
+    {
+      "name": "mix_25_head_cosine",
+      "head": "mix_25",
+      "fusion": false,
+      "seed": 2026,
+      "columns": [
+        "mix_overlap"
+      ],
+      "kind": null,
+      "n": 1200,
+      "positives": 600,
+      "negatives": 600,
+      "threshold": 0.6891059875488281,
+      "auc": 0.9316333333333333,
+      "balanced_accuracy": 0.8558333333333333,
+      "accuracy": 0.8558333333333333,
+      "f1": 0.8596918085969181,
+      "far": 0.17166666666666666,
+      "frr": 0.1166666666666667,
+      "eer": 0.15166666666666662
+    },
+    {
+      "name": "mix_25_head_posterior",
+      "head": "mix_25",
+      "fusion": false,
+      "seed": 42,
+      "columns": [
+        "mix_cos"
+      ],
+      "kind": null,
+      "n": 1200,
+      "positives": 600,
+      "negatives": 600,
+      "threshold": 0.010903784073889256,
+      "auc": 0.98735,
+      "balanced_accuracy": 0.9483333333333333,
+      "accuracy": 0.9483333333333334,
+      "f1": 0.9499192245557351,
+      "far": 0.08333333333333333,
+      "frr": 0.020000000000000018,
+      "eer": 0.05666666666666664
+    },
+    {
+      "name": "mix_25_head_posterior",
+      "head": "mix_25",
+      "fusion": false,
+      "seed": 123,
+      "columns": [
+        "mix_cos"
+      ],
+      "kind": null,
+      "n": 1200,
+      "positives": 600,
+      "negatives": 600,
+      "threshold": 0.015778543427586555,
+      "auc": 0.9874944444444445,
+      "balanced_accuracy": 0.9516666666666667,
+      "accuracy": 0.9516666666666667,
+      "f1": 0.9528455284552846,
+      "far": 0.07333333333333333,
+      "frr": 0.023333333333333317,
+      "eer": 0.05333333333333334
+    },
+    {
+      "name": "mix_25_head_posterior",
+      "head": "mix_25",
+      "fusion": false,
+      "seed": 2026,
+      "columns": [
+        "mix_cos"
+      ],
+      "kind": null,
+      "n": 1200,
+      "positives": 600,
+      "negatives": 600,
+      "threshold": 0.030546562746167183,
+      "auc": 0.9875666666666667,
+      "balanced_accuracy": 0.9516666666666667,
+      "accuracy": 0.9516666666666667,
+      "f1": 0.9521452145214522,
+      "far": 0.058333333333333334,
+      "frr": 0.03833333333333333,
+      "eer": 0.05333333333333334
+    },
+    {
+      "name": "mix_25_fusion_efe16_lr",
+      "head": "mix_25",
+      "fusion": true,
+      "seed": 42,
+      "columns": [
+        "mix_cos",
+        "mix_overlap",
+        "sqrt(head_affinity)",
+        "old_gray_cos",
+        "gap(mix_cos,old_mix_sharp)",
+        "rel(mix_shared,old_gray_shared)",
+        "mul(mix_overlap,old_texture_max_peak)",
+        "mul(mix_overlap,old_mix_sharp)",
+        "mul(mix_cos,old_texture_max_peak)",
+        "mul(mix_cos,old_gray_cos)",
+        "rel(mix_cos,old_hog_orientation_hellinger)",
+        "old_mix_overlap",
+        "old_mix_affinity",
+        "mul(mix_cos,old_mix_overlap)",
+        "rel(head_peak_gap,mix_cos)",
+        "gap(head_soft,mix_shared)"
+      ],
+      "kind": "lr",
+      "n": 1200,
+      "positives": 600,
+      "negatives": 600,
+      "threshold": 0.2928748382362266,
+      "auc": 0.9915416666666668,
+      "balanced_accuracy": 0.9608333333333333,
+      "accuracy": 0.9608333333333333,
+      "f1": 0.9608006672226855,
+      "far": 0.03833333333333333,
+      "frr": 0.040000000000000036,
+      "eer": 0.040000000000000036
+    },
+    {
+      "name": "mix_25_fusion_efe16_lr",
+      "head": "mix_25",
+      "fusion": true,
+      "seed": 123,
+      "columns": [
+        "mix_cos",
+        "mix_overlap",
+        "sqrt(head_affinity)",
+        "old_gray_cos",
+        "gap(mix_cos,old_mix_sharp)",
+        "rel(mix_shared,old_gray_shared)",
+        "mul(mix_overlap,old_texture_max_peak)",
+        "mul(mix_overlap,old_mix_sharp)",
+        "mul(mix_cos,old_texture_max_peak)",
+        "mul(mix_cos,old_gray_cos)",
+        "rel(mix_cos,old_hog_orientation_hellinger)",
+        "old_mix_overlap",
+        "old_mix_affinity",
+        "mul(mix_cos,old_mix_overlap)",
+        "rel(head_peak_gap,mix_cos)",
+        "gap(head_soft,mix_shared)"
+      ],
+      "kind": "lr",
+      "n": 1200,
+      "positives": 600,
+      "negatives": 600,
+      "threshold": 0.7068352404821082,
+      "auc": 0.9921,
+      "balanced_accuracy": 0.9591666666666667,
+      "accuracy": 0.9591666666666666,
+      "f1": 0.9587194608256108,
+      "far": 0.03,
+      "frr": 0.05166666666666664,
+      "eer": 0.041666666666666664
+    },
+    {
+      "name": "mix_25_fusion_efe16_lr",
+      "head": "mix_25",
+      "fusion": true,
+      "seed": 2026,
+      "columns": [
+        "mix_cos",
+        "mix_overlap",
+        "sqrt(head_affinity)",
+        "old_gray_cos",
+        "gap(mix_cos,old_mix_sharp)",
+        "rel(mix_shared,old_gray_shared)",
+        "mul(mix_overlap,old_texture_max_peak)",
+        "mul(mix_overlap,old_mix_sharp)",
+        "mul(mix_cos,old_texture_max_peak)",
+        "mul(mix_cos,old_gray_cos)",
+        "rel(mix_cos,old_hog_orientation_hellinger)",
+        "old_mix_overlap",
+        "old_mix_affinity",
+        "mul(mix_cos,old_mix_overlap)",
+        "rel(head_peak_gap,mix_cos)",
+        "gap(head_soft,mix_shared)"
+      ],
+      "kind": "lr",
+      "n": 1200,
+      "positives": 600,
+      "negatives": 600,
+      "threshold": 0.6191525589472077,
+      "auc": 0.991688888888889,
+      "balanced_accuracy": 0.9633333333333334,
+      "accuracy": 0.9633333333333334,
+      "f1": 0.9630872483221476,
+      "far": 0.03,
+      "frr": 0.043333333333333335,
+      "eer": 0.04
+    },
+    {
+      "name": "mix_25_fusion_efe16_svm",
+      "head": "mix_25",
+      "fusion": true,
+      "seed": 42,
+      "columns": [
+        "mix_cos",
+        "mix_overlap",
+        "sqrt(head_affinity)",
+        "old_gray_cos",
+        "gap(mix_cos,old_mix_sharp)",
+        "rel(mix_shared,old_gray_shared)",
+        "mul(mix_overlap,old_texture_max_peak)",
+        "mul(mix_overlap,old_mix_sharp)",
+        "mul(mix_cos,old_texture_max_peak)",
+        "mul(mix_cos,old_gray_cos)",
+        "rel(mix_cos,old_hog_orientation_hellinger)",
+        "old_mix_overlap",
+        "old_mix_affinity",
+        "mul(mix_cos,old_mix_overlap)",
+        "rel(head_peak_gap,mix_cos)",
+        "gap(head_soft,mix_shared)"
+      ],
+      "kind": "svm",
+      "n": 1200,
+      "positives": 600,
+      "negatives": 600,
+      "threshold": 0.7739488372135654,
+      "auc": 0.977911111111111,
+      "balanced_accuracy": 0.9583333333333333,
+      "accuracy": 0.9583333333333334,
+      "f1": 0.957983193277311,
+      "far": 0.03333333333333333,
+      "frr": 0.050000000000000044,
+      "eer": 0.043333333333333335
+    },
+    {
+      "name": "mix_25_fusion_efe16_svm",
+      "head": "mix_25",
+      "fusion": true,
+      "seed": 123,
+      "columns": [
+        "mix_cos",
+        "mix_overlap",
+        "sqrt(head_affinity)",
+        "old_gray_cos",
+        "gap(mix_cos,old_mix_sharp)",
+        "rel(mix_shared,old_gray_shared)",
+        "mul(mix_overlap,old_texture_max_peak)",
+        "mul(mix_overlap,old_mix_sharp)",
+        "mul(mix_cos,old_texture_max_peak)",
+        "mul(mix_cos,old_gray_cos)",
+        "rel(mix_cos,old_hog_orientation_hellinger)",
+        "old_mix_overlap",
+        "old_mix_affinity",
+        "mul(mix_cos,old_mix_overlap)",
+        "rel(head_peak_gap,mix_cos)",
+        "gap(head_soft,mix_shared)"
+      ],
+      "kind": "svm",
+      "n": 1200,
+      "positives": 600,
+      "negatives": 600,
+      "threshold": 0.6649347015006792,
+      "auc": 0.9745750000000001,
+      "balanced_accuracy": 0.96,
+      "accuracy": 0.96,
+      "f1": 0.9596638655462185,
+      "far": 0.03166666666666667,
+      "frr": 0.04833333333333334,
+      "eer": 0.04500000000000004
+    },
+    {
+      "name": "mix_25_fusion_efe16_svm",
+      "head": "mix_25",
+      "fusion": true,
+      "seed": 2026,
+      "columns": [
+        "mix_cos",
+        "mix_overlap",
+        "sqrt(head_affinity)",
+        "old_gray_cos",
+        "gap(mix_cos,old_mix_sharp)",
+        "rel(mix_shared,old_gray_shared)",
+        "mul(mix_overlap,old_texture_max_peak)",
+        "mul(mix_overlap,old_mix_sharp)",
+        "mul(mix_cos,old_texture_max_peak)",
+        "mul(mix_cos,old_gray_cos)",
+        "rel(mix_cos,old_hog_orientation_hellinger)",
+        "old_mix_overlap",
+        "old_mix_affinity",
+        "mul(mix_cos,old_mix_overlap)",
+        "rel(head_peak_gap,mix_cos)",
+        "gap(head_soft,mix_shared)"
+      ],
+      "kind": "svm",
+      "n": 1200,
+      "positives": 600,
+      "negatives": 600,
+      "threshold": 0.6150284248748431,
+      "auc": 0.9795444444444444,
+      "balanced_accuracy": 0.9625,
+      "accuracy": 0.9625,
+      "f1": 0.9622799664710813,
+      "far": 0.03166666666666667,
+      "frr": 0.043333333333333335,
+      "eer": 0.040000000000000036
+    },
+    {
+      "name": "mix_25_fusion_efe8_svm",
+      "head": "mix_25",
+      "fusion": true,
+      "seed": 42,
+      "columns": [
+        "mix_cos",
+        "mix_overlap",
+        "sqrt(head_affinity)",
+        "old_gray_cos",
+        "gap(mix_cos,old_mix_sharp)",
+        "rel(mix_shared,old_gray_shared)",
+        "mul(mix_overlap,old_texture_max_peak)",
+        "mul(mix_overlap,old_mix_sharp)"
+      ],
+      "kind": "svm",
+      "n": 1200,
+      "positives": 600,
+      "negatives": 600,
+      "threshold": 0.4496403557753701,
+      "auc": 0.972711111111111,
+      "balanced_accuracy": 0.9583333333333333,
+      "accuracy": 0.9583333333333334,
+      "f1": 0.9582637729549248,
+      "far": 0.04,
+      "frr": 0.043333333333333335,
+      "eer": 0.043333333333333335
+    },
+    {
+      "name": "mix_25_fusion_efe8_svm",
+      "head": "mix_25",
+      "fusion": true,
+      "seed": 123,
+      "columns": [
+        "mix_cos",
+        "mix_overlap",
+        "sqrt(head_affinity)",
+        "old_gray_cos",
+        "gap(mix_cos,old_mix_sharp)",
+        "rel(mix_shared,old_gray_shared)",
+        "mul(mix_overlap,old_texture_max_peak)",
+        "mul(mix_overlap,old_mix_sharp)"
+      ],
+      "kind": "svm",
+      "n": 1200,
+      "positives": 600,
+      "negatives": 600,
+      "threshold": 0.07044708551517798,
+      "auc": 0.9751194444444445,
+      "balanced_accuracy": 0.9575,
+      "accuracy": 0.9575,
+      "f1": 0.9579554822753503,
+      "far": 0.05333333333333334,
+      "frr": 0.03166666666666662,
+      "eer": 0.046666666666666634
+    },
+    {
+      "name": "mix_25_fusion_efe8_svm",
+      "head": "mix_25",
+      "fusion": true,
+      "seed": 2026,
+      "columns": [
+        "mix_cos",
+        "mix_overlap",
+        "sqrt(head_affinity)",
+        "old_gray_cos",
+        "gap(mix_cos,old_mix_sharp)",
+        "rel(mix_shared,old_gray_shared)",
+        "mul(mix_overlap,old_texture_max_peak)",
+        "mul(mix_overlap,old_mix_sharp)"
+      ],
+      "kind": "svm",
+      "n": 1200,
+      "positives": 600,
+      "negatives": 600,
+      "threshold": 0.6489115464415571,
+      "auc": 0.9760083333333334,
+      "balanced_accuracy": 0.96,
+      "accuracy": 0.96,
+      "f1": 0.9596638655462185,
+      "far": 0.03166666666666667,
+      "frr": 0.04833333333333334,
+      "eer": 0.045
+    },
+    {
+      "name": "mix_25_fusion_efe8_lr",
+      "head": "mix_25",
+      "fusion": true,
+      "seed": 42,
+      "columns": [
+        "mix_cos",
+        "mix_overlap",
+        "sqrt(head_affinity)",
+        "old_gray_cos",
+        "gap(mix_cos,old_mix_sharp)",
+        "rel(mix_shared,old_gray_shared)",
+        "mul(mix_overlap,old_texture_max_peak)",
+        "mul(mix_overlap,old_mix_sharp)"
+      ],
+      "kind": "lr",
+      "n": 1200,
+      "positives": 600,
+      "negatives": 600,
+      "threshold": 0.728359866665754,
+      "auc": 0.9897111111111111,
+      "balanced_accuracy": 0.9608333333333333,
+      "accuracy": 0.9608333333333333,
+      "f1": 0.9606035205364627,
+      "far": 0.03333333333333333,
+      "frr": 0.04500000000000004,
+      "eer": 0.040000000000000036
+    },
+    {
+      "name": "mix_25_fusion_efe8_lr",
+      "head": "mix_25",
+      "fusion": true,
+      "seed": 123,
+      "columns": [
+        "mix_cos",
+        "mix_overlap",
+        "sqrt(head_affinity)",
+        "old_gray_cos",
+        "gap(mix_cos,old_mix_sharp)",
+        "rel(mix_shared,old_gray_shared)",
+        "mul(mix_overlap,old_texture_max_peak)",
+        "mul(mix_overlap,old_mix_sharp)"
+      ],
+      "kind": "lr",
+      "n": 1200,
+      "positives": 600,
+      "negatives": 600,
+      "threshold": 0.5832975518918565,
+      "auc": 0.9900888888888889,
+      "balanced_accuracy": 0.9591666666666667,
+      "accuracy": 0.9591666666666666,
+      "f1": 0.9590643274853801,
+      "far": 0.03833333333333333,
+      "frr": 0.043333333333333335,
+      "eer": 0.043333333333333335
+    },
+    {
+      "name": "mix_25_fusion_efe8_lr",
+      "head": "mix_25",
+      "fusion": true,
+      "seed": 2026,
+      "columns": [
+        "mix_cos",
+        "mix_overlap",
+        "sqrt(head_affinity)",
+        "old_gray_cos",
+        "gap(mix_cos,old_mix_sharp)",
+        "rel(mix_shared,old_gray_shared)",
+        "mul(mix_overlap,old_texture_max_peak)",
+        "mul(mix_overlap,old_mix_sharp)"
+      ],
+      "kind": "lr",
+      "n": 1200,
+      "positives": 600,
+      "negatives": 600,
+      "threshold": 0.5858537201424493,
+      "auc": 0.9891166666666666,
+      "balanced_accuracy": 0.9608333333333334,
+      "accuracy": 0.9608333333333333,
+      "f1": 0.960735171261487,
+      "far": 0.03666666666666667,
+      "frr": 0.04166666666666663,
+      "eer": 0.040000000000000036
+    }
+  ],
+  "files": {
+    "artifacts/arc15k/mix_25_42_train.parquet": "06ec0cf8b402bd598cd4554f4c8b1c188ff91ddd800b802e4c785c24d1d7ccb3",
+    "artifacts/arc15k/mix_25_123_train.parquet": "60d6554cd1c7e76d93fc5e31e9a546a4986a6d808db69c51cf12e9d92e50399c",
+    "artifacts/arc15k/mix_25_2026_train.parquet": "6faf88b1025195672f7ee479540f2ce3ac9cad94c83ed0711f945df05b1a6c6b",
+    "artifacts/arc15k/mix_25_42_val.parquet": "f00bbdec245b4accabaa83053f7723ec7f011539dea3461e80c246048c068ca6",
+    "artifacts/arc15k/mix_25_123_val.parquet": "0f352e4b8384b4b14aba7767bdf354f59e98196c953769eb48238a97f9416666",
+    "artifacts/arc15k/mix_25_2026_val.parquet": "57a4648b6bb4cf600f974aac6f36aa655cc91d0cae286789c7dcab4f52fb9879",
+    "artifacts/arc15k/mix_25_head_efe16_lr_42.joblib": "bd0afd909c3e93ab2e4cfcaffec899f79d16feb82a210e48c1aa39adba8e47c2",
+    "artifacts/arc15k/mix_25_head_efe16_lr_123.joblib": "ce6e057f5b3bc6b69dade86f2586721e4fcf4ed6d956a158fb5765eb1826c814",
+    "artifacts/arc15k/mix_25_head_efe16_lr_2026.joblib": "54ad23f434a7d2e974d30ad2db7bb3a865f26d59b6f1696f478819120e9371a9",
+    "artifacts/arc15k/mix_25_head_efe16_svm_42.joblib": "b2abb8942ecb1d4d483daef7372d67aedf9d69b1b3344cefe669f1c465c8741d",
+    "artifacts/arc15k/mix_25_head_efe16_svm_123.joblib": "0364dd4076a69c93a2756de570823fb41459da28375e428614f0184e7782a7cd",
+    "artifacts/arc15k/mix_25_head_efe16_svm_2026.joblib": "983c9f3d4b3a4ef9bdfb58a865f525d90eee45e338c51e7624ef8b0a93da7cbc",
+    "artifacts/arc15k/mix_25_head_efe8_svm_42.joblib": "0652c18042a5a229d96f083e92b0d2e368a16724db8a33a4a30b69e9df69130c",
+    "artifacts/arc15k/mix_25_head_efe8_svm_123.joblib": "098fe3ef7ef26fad00f872ef4d6e90b0f1d555173405ba7ae827a8fa7cf26ce1",
+    "artifacts/arc15k/mix_25_head_efe8_svm_2026.joblib": "25b0e448542c769afdfab51ee1108896ef96b6edd98f36fefbe4972af8870380",
+    "artifacts/arc15k/mix_25_head_efe8_lr_42.joblib": "32f3dfe241f1a3e32169cf2d3ea8fdb7a961dce96209094ce326217eee9055c8",
+    "artifacts/arc15k/mix_25_head_efe8_lr_123.joblib": "5024342ae0bc270179d81395eab4a169a8dcde8cedd95c7a2dfc9c353e9828d3",
+    "artifacts/arc15k/mix_25_head_efe8_lr_2026.joblib": "2032c636e170115c806ac3ad097b6d42e4064ffdc7846b84530fb4bd607f2d5a",
+    "artifacts/efe15k/42_train.parquet": "cf343144ca0226911e43556f8addde6fc24eb9bb3c0c9e5d4abd7b99c6ed8adf",
+    "artifacts/efe15k/123_train.parquet": "4bcf96d30b7ea9e7e27e91ecf89606bb925a2e5db4e126e39582d7d7956ee437",
+    "artifacts/efe15k/2026_train.parquet": "e0d90e523a90a086cd5afaabcb43b9cce04da644350d2f72d8bcaf87a318265c",
+    "artifacts/efe15k/42_val.parquet": "d64770c58df060e273315302c1d9b677c4180014e0269d3ca52478bf84a01c6c",
+    "artifacts/efe15k/123_val.parquet": "934e9792cc44ca270658efeaa156ccf8fc08c7842f92cd7c6e37207f5e14431b",
+    "artifacts/efe15k/2026_val.parquet": "e217e9f0aa4c94fd548d05e7c7e34ea6d1d94cb42a191df0f58a7476d1cf3ec9",
+    "artifacts/arc15k/mix_25_fusion_efe16_lr_42.joblib": "782fb0fabe2f71eb0e06b5a4ea9d7ffdd2433dca36524c3acb5cb05ace6b3059",
+    "artifacts/arc15k/mix_25_fusion_efe16_lr_123.joblib": "d8d54e55b98932e25ff5c9f591256e83d54262564f9b20e5921514327203387a",
+    "artifacts/arc15k/mix_25_fusion_efe16_lr_2026.joblib": "5739126d7b264561fef3887265c0b536d7ec14a041c60cc8b64bcf779b990bca",
+    "artifacts/arc15k/mix_25_fusion_efe16_svm_42.joblib": "fb8bbb3c36b4827470befd5fd32eb0bf43f05679eccbae14124c1832fa0baf5b",
+    "artifacts/arc15k/mix_25_fusion_efe16_svm_123.joblib": "20b1f990be97ce2a0223341b0035c3743666522baf10c2035102f135c7c158a4",
+    "artifacts/arc15k/mix_25_fusion_efe16_svm_2026.joblib": "fd10b8f3263aefa5d2e0c86fd19ae7cddc7030aa0228740249498518e9ca69a0",
+    "artifacts/arc15k/mix_25_fusion_efe8_svm_42.joblib": "e371b6f8b23e880013fc44f750ee8be888169597ade850826b5dd936cfcfbe65",
+    "artifacts/arc15k/mix_25_fusion_efe8_svm_123.joblib": "92441345914e37a7f30b77ea4d0f140f908bae227bfd13555762e377f6f5dd7c",
+    "artifacts/arc15k/mix_25_fusion_efe8_svm_2026.joblib": "9cee6f7ca14d11c1370c28491a43ab8e3bc95c16a61a60f9a28bbd99c52b8645",
+    "artifacts/arc15k/mix_25_fusion_efe8_lr_42.joblib": "9b5ed8c70644aae424c4d055cdc4cb9550434e7ab3a17e4f90dc10f573ec5d3f",
+    "artifacts/arc15k/mix_25_fusion_efe8_lr_123.joblib": "33e792d4d3fe3059671139f5f7bf3fdd26d7c4c29524d859aa9c3a6242df3569",
+    "artifacts/arc15k/mix_25_fusion_efe8_lr_2026.joblib": "118d2a0048b24e58002c9bd915562a1ddc432cca62ece409132200507ba65656",
+    "artifacts/arc15k/mix_25_42.pt": "8b2b2d7bed4125148185095d73d4794df407a5aed12410d7fc635d69e9b4c723",
+    "artifacts/arc15k/mix_25_123.pt": "c8cf9471f2d1ac7c533d1da8c2c08cdbe8c582872029908cd8639b44453234b9",
+    "artifacts/arc15k/mix_25_2026.pt": "5e02781f1d0041584e44dd56c20484c1133216c8b66eb7ded2b613ce19de753f",
+    "bambooscribe/arc_head.py": "7f8157c11fdd1d016a532afb99c477c7a13088b5c239bbca8759d4f0ff20f775",
+    "bambooscribe/arc_views.py": "2c6060afdb2b79e41e8cdd2f8bc14f3e75afdee0ab0af9d2057235700dc66a44",
+    "bambooscribe/arc_pairs.py": "374bfb61f95f96a940417e136527afe7af953a6535c33e1e90d57b3fb3a974de",
+    "bambooscribe/arc_search.py": "1a5568c54f251e2b6b2dd3c8b6b8377c8fad52a9097a9c7429fdfb396bc69edc"
+  }
+}

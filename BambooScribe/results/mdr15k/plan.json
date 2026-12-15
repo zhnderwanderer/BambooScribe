@@ -1,0 +1,26 @@
+{
+  "description": "Cui et al. abstract-based approximation, not official MDR-Net",
+  "primary": "cosine",
+  "secondary": "posterior",
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "epochs": 18,
+  "batch": 192,
+  "size": 96,
+  "validation": "for each method and each seed maximize validation BA then AUC; first tie wins",
+  "arms": {
+    "full": [
+      true,
+      true
+    ],
+    "plain": [
+      false,
+      false
+    ]
+  },
+  "torch": "2.15.0",
+  "device": "mps"
+}

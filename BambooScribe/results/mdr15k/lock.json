@@ -1,0 +1,169 @@
+{
+  "plan": {
+    "description": "Cui et al. abstract-based approximation, not official MDR-Net",
+    "primary": "cosine",
+    "secondary": "posterior",
+    "seeds": [
+      42,
+      123,
+      2026
+    ],
+    "epochs": 18,
+    "batch": 192,
+    "size": 96,
+    "validation": "for each method and each seed maximize validation BA then AUC; first tie wins",
+    "arms": {
+      "full": [
+        true,
+        true
+      ],
+      "plain": [
+        false,
+        false
+      ]
+    },
+    "torch": "2.15.0",
+    "device": "mps"
+  },
+  "files": {
+    "results/mdr15k/plan.json": "42b2f2809870859839ba519c839d907c6d30a291767582837b9332940eca722a",
+    "bambooscribe/mdr_score.py": "dc1628421ceb80ea1a957c70cf1149c07e03fedef6b471d33dcf902adc26a060",
+    "results/mdr15k/full_42.json": "07f6584a9d1bcea0af2132dca4a38f22999e427e510feeeff31a8805eb556387",
+    "bambooscribe/mdr_model.py": "33436311e38174bd27083277bd5754c375381b3f74cf090f967e46f659af3f69",
+    "bambooscribe/mdr_train.py": "6f7dc62bee2027dbe9b09789f87e9de21ea638530f13797bdea7f1dec301e1e2",
+    "gpu4060/checksums.json": "b2c0d57f7a59abc1cf7dedba69c65021be4b0f87d76a14353d2df897742ef243",
+    "results/mdr15k/full_123.json": "fbad33989e7a350e88a645f6750cb721d31288c9f8be459929a70e889c9a8c70",
+    "results/mdr15k/full_2026.json": "63ec7eb8a17f8699d1221e13a43c9c11a84bfaf22340fe7441c2b69fde23a0b1",
+    "results/mdr15k/plain_42.json": "d46262a68fd47f91027168795871a47813f0a707cdd88832f7e7838331293b4f",
+    "results/mdr15k/plain_123.json": "840e89c513145c733daee5b2c627f133231f8a07e6e84d05188af49a2d9adf5d",
+    "results/mdr15k/plain_2026.json": "0263a1dcaee383e7eb79a02cee6d618d1342c5f76b4412c6933feec4adb3dae0"
+  },
+  "selections": {
+    "full_cosine_42": {
+      "epoch": 18,
+      "key": [
+        0.8833333333333333,
+        0.943861111111111
+      ],
+      "threshold": 0.4529763185972969,
+      "file": "artifacts/mdr15k/full_42_cosine.pt",
+      "sha256": "acfc1f2b1a3426e6d27bd15252659bb0d03a01507ebeab5dec5b030cb6c11a6b"
+    },
+    "full_posterior_42": {
+      "epoch": 18,
+      "key": [
+        0.9175,
+        0.9700083333333334
+      ],
+      "threshold": 0.03639717484744829,
+      "file": "artifacts/mdr15k/full_42_posterior.pt",
+      "sha256": "0943c675e0e9d55ac47d225cdc145cb5007aaba2f7704ffd13f8d8e843d30c28"
+    },
+    "full_cosine_123": {
+      "epoch": 16,
+      "key": [
+        0.8716666666666667,
+        0.939075
+      ],
+      "threshold": 0.4250839124752733,
+      "file": "artifacts/mdr15k/full_123_cosine.pt",
+      "sha256": "8e147df438a62223a67816782335cc9b9ba801c8b11df002c314ecbdc8a9c1d1"
+    },
+    "full_posterior_123": {
+      "epoch": 16,
+      "key": [
+        0.91,
+        0.97075
+      ],
+      "threshold": 0.037275997866648904,
+      "file": "artifacts/mdr15k/full_123_posterior.pt",
+      "sha256": "c7421736c1ea12543a69625ec123288c9b1f77e1e8fa23b7332561d7adf5a79f"
+    },
+    "full_cosine_2026": {
+      "epoch": 18,
+      "key": [
+        0.8691666666666666,
+        0.9394388888888889
+      ],
+      "threshold": 0.3215674433138844,
+      "file": "artifacts/mdr15k/full_2026_cosine.pt",
+      "sha256": "ef5335df4f32ec4b4902147b32f4b76fd979d396b83d338ccbe310e957b5db6d"
+    },
+    "full_posterior_2026": {
+      "epoch": 18,
+      "key": [
+        0.9016666666666666,
+        0.9626277777777777
+      ],
+      "threshold": 0.011562043739989527,
+      "file": "artifacts/mdr15k/full_2026_posterior.pt",
+      "sha256": "535ccfd4ba0e02d434e6427274a8c6ac2bf2f66dd7c9719db453aaef9b16b1c5"
+    },
+    "plain_cosine_42": {
+      "epoch": 15,
+      "key": [
+        0.8833333333333333,
+        0.9462944444444445
+      ],
+      "threshold": 0.41232966687539996,
+      "file": "artifacts/mdr15k/plain_42_cosine.pt",
+      "sha256": "1b1dc14a1a8266c6f8d1c36a2e05249c295b0e8f3d457d09f56b07b9d92e248e"
+    },
+    "plain_posterior_42": {
+      "epoch": 18,
+      "key": [
+        0.9066666666666666,
+        0.9640166666666666
+      ],
+      "threshold": 0.005482443683775248,
+      "file": "artifacts/mdr15k/plain_42_posterior.pt",
+      "sha256": "e52f7f6880ee77688a9e06947f02e961df45bcb17995489885dc8c0c8f3b63e2"
+    },
+    "plain_cosine_123": {
+      "epoch": 18,
+      "key": [
+        0.8808333333333334,
+        0.9425083333333333
+      ],
+      "threshold": 0.4590945363296901,
+      "file": "artifacts/mdr15k/plain_123_cosine.pt",
+      "sha256": "62d56c6d51b3057da128c7809839de3b27ffc0551d429ed4bfbfb126c696d3a7"
+    },
+    "plain_posterior_123": {
+      "epoch": 18,
+      "key": [
+        0.9108333333333334,
+        0.9708194444444443
+      ],
+      "threshold": 0.009574843293447365,
+      "file": "artifacts/mdr15k/plain_123_posterior.pt",
+      "sha256": "c184039c8f6d2f48bd5b0de6584a6264b7f8b00e11dc474076b6753a877be655"
+    },
+    "plain_cosine_2026": {
+      "epoch": 17,
+      "key": [
+        0.875,
+        0.946088888888889
+      ],
+      "threshold": 0.39474403426721744,
+      "file": "artifacts/mdr15k/plain_2026_cosine.pt",
+      "sha256": "01b92bea43b639178cbdeb21f47e51d2b34209b8a1fd546f8e870f1017f19632"
+    },
+    "plain_posterior_2026": {
+      "epoch": 15,
+      "key": [
+        0.9083333333333333,
+        0.9565694444444445
+      ],
+      "threshold": 0.008893186238970193,
+      "file": "artifacts/mdr15k/plain_2026_posterior.pt",
+      "sha256": "a5e4659c0885b2bd94f08cc77046112a5d47aae9d9a7c448ad31c8271766ff0a"
+    }
+  },
+  "views": [
+    "original",
+    "smooth",
+    "median",
+    "flat"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "artifacts/arc15k/smooth.npz": "41d5ecb28fe15bcfc6d1cb6fe54e286612621ef07c65d5491af63d030cf1df49",
+  "artifacts/arc15k/median.npz": "09c95a5fb8dbeaed65ccdc4b20ac161f7ff007bd17faab1f8aa9437ab6f7622f",
+  "results/arc15k/lock.json": "527dd13db1dd24d4aaeb25edb569c60959de9c70992685ba34efb6ee0aa86e86",
+  "results/arc15k/scores.parquet": "14c4d0f69d5e8ad7ebbde5d8f4f887b2636ea53f7967e8841cbb4c372e4f34ea",
+  "results/arc15k/test.csv": "cb53eec9fe69e2747b17e04194f2f56b6b8ba957678842834294719381f7f593",
+  "bambooscribe/arc_intervene.py": "31af32586eadee3fd4b861b287f7ebc6e311ddbcf605c1d41df345cdcf8f8c18",
+  "bambooscribe/arc_score.py": "a34ee48a0ce523b9d2dd6ce28907639ffbfc9579a5576532cf5592e43c36547c"
+}

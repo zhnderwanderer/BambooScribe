@@ -1,0 +1,7 @@
+{
+  "validation.parquet": "26931a1cf0e84a675b16ad5f1dcea2c77bfc8e37825f20548bc41cdc9b06bddd",
+  "scores.parquet": "ebe08df3bac03586f5abe2bb5d8751a4718e1ae45b6d8b4fc7b20f6bfcc685dd",
+  "routes.parquet": "8ee6240d818b7399830a06317c6ee5fab750bbaa6591bfd2a12fe43aadf068c6",
+  "metrics.csv": "d2090399d7098457eed14409c3632a451c4afcfd98905a99bc10196948a59f7f",
+  "lock.json": "b558abb86ba70f5886298c89413b6ec1ee5ebdfb71e6a3adcb88c39991278b4c"
+}

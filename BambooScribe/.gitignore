@@ -21,3 +21,7 @@ artifacts/
 /output/
 /.runtime/
 /BambooID-*.zip
+
+# Weight bundles distributed through GitHub Releases
+/reports/BambooID-ArcFace-15k.zip
+/reports/BambooID-MDR-approx-15k.zip

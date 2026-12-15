@@ -1,22 +1,36 @@
 # 简验 BambooID · 清华简书手鉴别
 
-给定两张清华简单字图像，预测它们是否归属于同一位书手。主模型结合冻结的 DINOv2 局部特征和训练集中的同手关系，用 RBF-SVM 做二分类。
+给定两张清华简单字图，预测它们是否属于同一位书手。当前主模型用冻结的 DINOv2 提取笔迹特征，用 ArcFace 学习书手类别的区别，用岭回归学习训练字对之间的同手关系。程序自动选出 16 项比较特征，再用逻辑回归判断同手或异手。
 
-[10 分钟汇报 PPT（含逐页备注）](BambooScribe/reports/BambooID-10min.pptx) · [三人讲稿与答辩问答（Word）](BambooScribe/reports/简验BambooID_10分钟答辩讲稿.docx) · [运行与复现](BambooScribe/README.md)
+[ArcFace 实验与背景消融](BambooScribe/reports/arc15k/README.md) · [MDR-Net 近似复现](BambooScribe/reports/mdr15k/README.md) · [下载模型权重和结果](https://github.com/zhnderwanderer/BambooScribe/releases/tag/chubs15k-v2) · [运行与复现](BambooScribe/README.md)
 
 ## CHUBS 重建集上的 15,000 张字图
 
-我们根据篇目推定 11 类书手归属，先按简划分训练、验证和测试集，再构造字对。三个训练种子共用固定的 2,400 个测试对，同手和异手各 1,200 对。下表列出三次训练的平均结果。
+主模型在固定测试集上的平均准确率为 **94.22%**，比上一版 16 项 SVM 高 5.71 个百分点，平均每次多判对 137 对。314 对跨篇同手字的召回率从 56.37% 升至 80.79%。
 
-| 模型 | 准确率 | ROC-AUC | 异手误认成同手 | 同手误判为异手 |
+我们按篇目推定 11 类书手归属，先按简划分训练、验证和测试集，再构造字对。三个种子共用 2,400 对测试样本，同手、异手各半。表中给出三次训练的平均结果。
+
+| 模型 | 准确率 | ROC-AUC | 异手误认率 | 同手漏判率 |
 | --- | ---: | ---: | ---: | ---: |
-| 按论文图示重训的孪生网络 | 80.96% | 0.8788 | 19.39% | 18.69% |
+| 按 Wang 等论文图示重训的孪生网络 | 80.96% | 0.8788 | 19.39% | 18.69% |
 | 双特征 SVM（原版） | 84.17% | 0.9022 | 12.83% | 18.83% |
-| 16 特征 SVM（验证集选定） | **88.51%** | **0.9393** | **8.06%** | **14.92%** |
+| 16 项 SVM（上一版） | 88.51% | 0.9393 | 8.06% | 14.92% |
+| MDR-Net 近似版，向量余弦 | 84.82% | 0.9271 | 14.94% | 15.42% |
+| MDR-Net 近似版，分布内积 | 88.26% | 0.9532 | 11.42% | 12.06% |
+| DINOv2 + ArcFace，分布内积 | 92.69% | 0.9749 | 8.42% | 6.19% |
+| **DINOv2 + ArcFace + 16 项自动特征 + 逻辑回归** | **94.22%** | **0.9830** | **3.78%** | **7.78%** |
 
-16 特征 SVM 比重训的孪生网络平均多判对约 181 对，按未舍入的结果计算，准确率提高 7.56 个百分点。两者在 314 对跨篇同手字上的召回率分别为 56.37% 和 58.81%。书手类别在训练中均已出现，同篇可以跨划分。原论文的完整划分和测试对尚未取得，无法直接比较原文的 90.2%。
+主模型用 10,528 张训练图的候选类别标签训练投影。只从训练对推导匿名分组时，ArcFace 融合方案得到 88.67%。在同样使用 11 类标签的对照中，加入角度间隔后平均提高 1.35 个百分点。仅用打乱的背景小块也可达到 76.75%，说明背景和图版差异可能干扰书手判断。
 
-[自动特征工程与消融](BambooScribe/reports/efe15k/README.md) · [RTX 4060 回传结果核验](BambooScribe/reports/efe15k/returned/README.md) · [逐对预测](BambooScribe/reports/efe15k/returned/decisions.csv) · [特征搜索与 SVM 模型包](BambooScribe/reports/BambooID-CHUBS15k-EFE.zip) · [对照结果包](BambooScribe/reports/efe15k/CHUBS-15k-comparison.zip)
+MDR-Net 近似版依据 [Cui 等的论文摘要](https://doi.org/10.1109/CVIDL70130.2026.11637434)独立实现，骨干、超参数和评分方式由本项目选定。原作者的实现和测试清单未取得。上述测试为已见书手、按简隔离的回顾性比较，同篇可跨集合，不能据此给已发表模型排序。
+
+[逐种子成绩](BambooScribe/reports/arc15k/by_seed.csv) · [逐对判断](BambooScribe/reports/arc15k/decisions.csv) · [配对区间](BambooScribe/reports/arc15k/paired.csv) · [模型选型记录](BambooScribe/results/arc15k/lock.json)
+
+## 课程汇报与早期对照
+
+下列 PPT 与讲稿对应 88.51% 的 SVM 版本。后续 ArcFace 与 MDR-Net 实验见上方报告。
+
+[10 分钟汇报 PPT](BambooScribe/reports/BambooID-10min.pptx) · [三人讲稿与答辩问答](BambooScribe/reports/简验BambooID_10分钟答辩讲稿.docx) · [自动特征工程与消融](BambooScribe/reports/efe15k/README.md) · [RTX 4060 回传结果核验](BambooScribe/reports/efe15k/returned/README.md) · [逐对预测](BambooScribe/reports/efe15k/returned/decisions.csv) · [特征搜索与 SVM 模型包](BambooScribe/reports/BambooID-CHUBS15k-EFE.zip) · [对照结果包](BambooScribe/reports/efe15k/CHUBS-15k-comparison.zip)
 
 ## Windows 独显一键实验
 

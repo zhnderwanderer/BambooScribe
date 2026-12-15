@@ -2,7 +2,18 @@
 
 输入两张单字裁图，模型预测它们是否归属同一书手。
 
-## 10 分钟汇报与 CHUBS 重建实验
+## 最新实验与模型下载
+
+[主模型与背景消融](reports/arc15k/README.md) · [MDR-Net 近似复现与同骨干对照](reports/mdr15k/README.md) · [数据集构建](gpu4060/BUILD.md)
+
+在 CHUBS-15k 的 2,400 个固定均衡测试对上，验证集选出的 DINOv2 + ArcFace + 自动特征工程 + 逻辑回归平均准确率为 **94.22%**。训练时使用 11 类候选书手标签。仅用配对关系的 ArcFace 对照为 88.67%。MDR-Net 按公开摘要近似实现，余弦评分为 84.82%，分布内积为 88.26%。
+
+1. 在本目录创建 Python 3.12 环境，安装 requirements-frozen.txt 中的依赖。
+2. 解压 [CHUBS-15k 数据包](https://github.com/zhnderwanderer/BambooScribe/releases/download/chubs15k-v1/BambooID-4060.zip)，把其中的 bundle 目录放在 artifacts/gpu-test/bundle。也可以把 CHUBS_BUNDLE 指向解压后的 bundle 路径。
+3. [下载两组实验归档](https://github.com/zhnderwanderer/BambooScribe/releases/tag/chubs15k-v2)。归档含训练代码、权重和结果清单。需要复核权重时，按归档内的相对路径放置 artifacts 下的文件。MDR-Net 可运行 python -m scripts.replay_mdr15k --device cpu 复测。ArcFace 依赖上一轮训练特征，准备方法见[复现步骤](reports/arc15k/README.md#复现)。
+4. 如需从头训练，使用单独的输出目录保留已有锁定记录。分别按两份实验报告末尾的命令运行。
+
+## 10 分钟汇报与上一版 SVM 实验
 
 [汇报 PPT](reports/BambooID-10min.pptx) · [三人讲稿与答辩问答](reports/简验BambooID_10分钟答辩讲稿.docx) · [重建数据与标签依据](gpu4060/BUILD.md) · [Windows 运行指南](gpu4060/README.md)
 
