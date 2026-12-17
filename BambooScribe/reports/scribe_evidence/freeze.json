@@ -1,0 +1,14 @@
+{
+  "manifest": "e74e612f2fd9840b39e1929d3fe2496bccc63f6c6ba58e0f3c916b709d56eeb4",
+  "inputs": {
+    "claims.jsonl": "7ba6d952dfe99b0d0b3de654c32ec49d9d8e46c6093640e8fe6681ebe55aaec5",
+    "full_index_check.jsonl": "59219009a890ffa8fa6c000e88c37bf8a1703a17f156c19cbd9dc6c4c6207d96",
+    "local_check.jsonl": "b0ef101fde0d197fd987f80fa709dd6c784a5108ca8fe919f40df9f91e80af1f",
+    "search_log.jsonl": "0df3c4227007cc5a9ad1cc10f611c9d0dd803954ef4052882bade3fe4ab5ddde",
+    "shi_examples.csv": "701069f241a85b5bd6aafab2a1d4d494eb643c50ed0053a122208e22b6312b8b",
+    "sources.jsonl": "9ca02834cd54cc9d91edfe0a06ac98ccf0cfb10e3aa136f38132b978101deac4",
+    "xiao_examples.csv": "3ed36c079985755e4a674b6f2e2d113120d794ba621773f289c9a9023ee05a46"
+  },
+  "pairs": "3e0faf39fc13d644d89b87371b3f4dc9d305467162cd24f6a324acc4c9a4d6c3",
+  "ledger": "6acd3dfd790dde23f4f9e61138d5b240514c4c6ff690345360ebf2b92af942b2"
+}

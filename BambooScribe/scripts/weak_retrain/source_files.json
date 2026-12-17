@@ -1,0 +1,470 @@
+{
+  "assets/bundle/features.npz": [
+    "archive",
+    "bundle/features.npz",
+    "raw",
+    "6292f1c9fbebaef6c37386a71447f9a2dd114bd14320270229683e672bab0f10"
+  ],
+  "assets/bundle/glyphs.zip": [
+    "archive",
+    "bundle/glyphs.zip",
+    "raw",
+    "3229f14c8d8eb81c35efd665ced6b4ab540d2567169eaa5f377c7ce62095324a"
+  ],
+  "assets/bundle/images.csv": [
+    "archive",
+    "bundle/images.csv",
+    "raw",
+    "0d600944aa87b92a5ed9d9d86da8e98b30e96fca4289548839f7173717de0a9b"
+  ],
+  "assets/bundle/test.csv": [
+    "archive",
+    "bundle/test.csv",
+    "raw",
+    "e0277e37826625e3750c8606e82553ad0178c3df0b973bef8916a1263db49765"
+  ],
+  "assets/bundle/train_123.csv": [
+    "archive",
+    "bundle/train_123.csv",
+    "raw",
+    "e4ac0a161722e2733f2a6a4458b06a48405cadbc3bd625af94e888a90f94c8c7"
+  ],
+  "assets/bundle/train_2026.csv": [
+    "archive",
+    "bundle/train_2026.csv",
+    "raw",
+    "e073337a771d269700fa1fa659061f95d3fe0a888fc4ba307cf6301df2f560b2"
+  ],
+  "assets/bundle/train_42.csv": [
+    "archive",
+    "bundle/train_42.csv",
+    "raw",
+    "5a6ce755426a1c1ae5698718cc13179418d47ca66e9ecbdd3915bfaaca4c487d"
+  ],
+  "assets/bundle/val.csv": [
+    "archive",
+    "bundle/val.csv",
+    "raw",
+    "1f08396d79d3fd081684ef74feb2cf109ce6d851566ea0c641274361af6ed52e"
+  ],
+  "assets/LICENSE-CHUBS.txt": [
+    "archive",
+    "LICENSE-CHUBS.txt",
+    "raw",
+    "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  ],
+  "assets/NOTICE.txt": [
+    "archive",
+    "NOTICE.txt",
+    "raw",
+    "1af40f50a03b4370d72a1976f5f3a568c346fdc8547e965147b6eb9b1cfe101c"
+  ],
+  "assets/verified.txt": [
+    "source",
+    "assets/verified.txt",
+    "crlf",
+    "c840aea9aa6502054a2f0ebea28f32163cb7859503bad11e7e676c4c2fb2a016"
+  ],
+  "background_control.py": [
+    "source",
+    "background_control.py",
+    "lf_tail",
+    "6dc7d615bfcaa6f646cff38ec4b7de6793a5675e415afd5374659745ca01fa82"
+  ],
+  "bambooscribe/__init__.py": [
+    "project",
+    "bambooscribe/__init__.py",
+    "lf",
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  ],
+  "bambooscribe/arc_head.py": [
+    "project",
+    "bambooscribe/arc_head.py",
+    "crlf",
+    "a4c942bde991468ff2497148289264b42d1e252e24f5cf5513392d07eecaa56a"
+  ],
+  "bambooscribe/arc_search.py": [
+    "project",
+    "bambooscribe/arc_search.py",
+    "crlf",
+    "e0df8e5047b1ef55e338914e2bec7ed44d3144fb9b86776d4bc5a1d67a9ef873"
+  ],
+  "bambooscribe/arc_views.py": [
+    "project",
+    "bambooscribe/arc_views.py",
+    "crlf",
+    "55990dd0e092194224d21f3d44742a6517d68e3c76a8a9c688ef5a61ebe3d922"
+  ],
+  "bambooscribe/efe15k_bank.py": [
+    "project",
+    "bambooscribe/efe15k_bank.py",
+    "crlf",
+    "29cdd9ae8ac6afe12390ad793e18f6737bc67584afd849b9b8cfa52f958a42d9"
+  ],
+  "bambooscribe/efe15k_features.py": [
+    "project",
+    "bambooscribe/efe15k_features.py",
+    "crlf",
+    "6fc49bb57ab1a033e2c84b781698f692c2bb2b346948e4f4ee98646e3988eb76"
+  ],
+  "bambooscribe/efe15k_search.py": [
+    "project",
+    "bambooscribe/efe15k_search.py",
+    "crlf",
+    "de61ef03feba93c17ba5bcb24a28066b2a02e052133f00c977acc20e8a22373f"
+  ],
+  "bambooscribe/efe_design.py": [
+    "project",
+    "bambooscribe/efe_design.py",
+    "crlf",
+    "a33a7c59655f7666dbef42f46132f8981803a639acfda4b691d1d48209ed156f"
+  ],
+  "bambooscribe/evolutionary_features.py": [
+    "project",
+    "bambooscribe/evolutionary_features.py",
+    "crlf",
+    "088539e25bb4d8c83a4e31fa512b67a6809e8d36047c14f7444173e58c417abc"
+  ],
+  "bambooscribe/experiment.py": [
+    "project",
+    "bambooscribe/experiment.py",
+    "crlf",
+    "cda89502ea4d919dccb091a4c8d57295acaa3fa10bf464cf6aa4743b80e2f71e"
+  ],
+  "bambooscribe/features.py": [
+    "project",
+    "bambooscribe/features.py",
+    "crlf",
+    "88b6462d1d9928e2b74f0bf70cf36468135ce8487265ea88abc313b60ebb39e8"
+  ],
+  "bambooscribe/ink_style.py": [
+    "project",
+    "bambooscribe/ink_style.py",
+    "crlf",
+    "50c7e0550c6358f8749a7d0cf10d32d1fa9bb604f07c6ae4fed8384108716c37"
+  ],
+  "bambooscribe/metric_learning.py": [
+    "project",
+    "bambooscribe/metric_learning.py",
+    "crlf",
+    "2504767cb902deae480d9d4189f92ef79c5e2b4dc52b03f90aa68892b8c766a9"
+  ],
+  "bambooscribe/model.py": [
+    "project",
+    "bambooscribe/model.py",
+    "crlf",
+    "9edb9c422918ac3e95f108b64addaf2e6f0c2d56b284171786f2a6bf134cb7d1"
+  ],
+  "bambooscribe/siamese_model.py": [
+    "project",
+    "bambooscribe/siamese_model.py",
+    "crlf",
+    "8b8073d5c5cc4deca66aafb9024ed3e4d77597396dc92f0df911ab97c770146e"
+  ],
+  "bambooscribe/split.py": [
+    "project",
+    "bambooscribe/split.py",
+    "crlf",
+    "2ff4522a6290f840a9ffcd207fbcf8fe9d9ac3f83ba56d5ce41f1d80db930369"
+  ],
+  "classic.py": [
+    "source",
+    "classic.py",
+    "lf_tail",
+    "45e7b62b36db8f862a8a3dee5374a5b17a1bf379e8f25e4815b25fe2c3fdee31"
+  ],
+  "deliverables/README.md": [
+    "source",
+    "deliverables/README.md",
+    "lf_tail",
+    "32523a3d6cbaf8dabb0c0dc7c834373f11d5a86191f552f0043047e9b2337c62"
+  ],
+  "evaluate_all.py": [
+    "source",
+    "evaluate_all.py",
+    "lf_tail",
+    "f7039770d15e5ad37935016265ef25a7d5c57685568f3e508b9403f99732ff69"
+  ],
+  "extra/arc_only/README.md": [
+    "source",
+    "extra/arc_only/README.md",
+    "lf_tail",
+    "178754593611f9370130856686e55022d78868e8fc7cb46d94629f242ae5662b"
+  ],
+  "extra/arc_only/run.py": [
+    "source",
+    "extra/arc_only/run.py",
+    "lf_tail",
+    "53258c85dd5613090fdd3461665bc60fa63a4e5255d1e63d27b02e668463813b"
+  ],
+  "extra/arc_only/verify.py": [
+    "source",
+    "extra/arc_only/verify.py",
+    "lf_tail",
+    "838788b7545d633f0da273010548bd70291761dcaf34395c7ce4cc0cf25004dc"
+  ],
+  "extra/fusion_svm/fit.py": [
+    "source",
+    "extra/fusion_svm/fit.py",
+    "lf_tail",
+    "caaf64d953f6e7514efe69f95367a5ba264dba48c8d3db41f45d646aece03062"
+  ],
+  "extra/fusion_svm/README.md": [
+    "source",
+    "extra/fusion_svm/README.md",
+    "lf_tail",
+    "1962c9858d51a64667f53528486decd85989859ca0046fd57db893b78c9ee997"
+  ],
+  "extra/fusion_svm/score.py": [
+    "source",
+    "extra/fusion_svm/score.py",
+    "lf_tail",
+    "96ca615d8a550eb0a3a9cf33177d634e83fee9ebee109f54ec3a2c39cf8d0303"
+  ],
+  "extra/wang123/check.py": [
+    "source",
+    "extra/wang123/check.py",
+    "lf",
+    "ccb70fe9e00b2339105364658ca299cbf4f90329d135e8011fe33baf9797ec5f"
+  ],
+  "extra/wang123/launch.py": [
+    "source",
+    "extra/wang123/launch.py",
+    "lf",
+    "9e39b6df6e9ad1c5931f250f53f0e340a3450a0ef3740a0a6030b4a3653ef33c"
+  ],
+  "extra/wang123/launch_host.py": [
+    "source",
+    "extra/wang123/launch_host.py",
+    "lf",
+    "4c6e967e001437ba1542a7463a5f8a6ee6de157b0833ac430d787743fad8d1b5"
+  ],
+  "extra/wang123/README.md": [
+    "source",
+    "extra/wang123/README.md",
+    "lf",
+    "552ad20e0f37c15f67f688f41c11b7c5228d94fcefe0f324176ed6f7d03219c2"
+  ],
+  "extra/wang123/start.ps1": [
+    "source",
+    "extra/wang123/start.ps1",
+    "lf",
+    "32f7854c907deae24b463d38a2f84fb7bf5d9874e065730e83de31e50758ff9e"
+  ],
+  "extra_report.py": [
+    "source",
+    "extra_report.py",
+    "lf_tail",
+    "70dd193ccebe97d3f2a4658e7d4f896d2c27ef3157de718ea99894f7dc909c22"
+  ],
+  "fit_ours.py": [
+    "source",
+    "fit_ours.py",
+    "lf_tail",
+    "35e8473cc3aa0379dc85cf8c91df802c48caf6639c1b2df3a1ab95ce77de6e3d"
+  ],
+  "gpu4060/build.py": [
+    "project",
+    "gpu4060/build.py",
+    "crlf",
+    "882a6f9819ddc18d64b44847497b498ef794c9287051b23b12e0c094d129e19d"
+  ],
+  "gpu4060/checksums.json": [
+    "project",
+    "gpu4060/checksums.json",
+    "lf",
+    "b2c0d57f7a59abc1cf7dedba69c65021be4b0f87d76a14353d2df897742ef243"
+  ],
+  "gpu4060/profile.py": [
+    "project",
+    "gpu4060/profile.py",
+    "lf",
+    "2c1cbca9a193cda46b36897b03c1b75658c78004916614989ddd484c637d0333"
+  ],
+  "gpu4060/run.py": [
+    "project",
+    "gpu4060/run.py",
+    "lf",
+    "501ba05b97990b21c4557e9e3b27c0da731776c95ae95d9d0cc66c01ff41ce99"
+  ],
+  "gpu4060/selected.json": [
+    "project",
+    "gpu4060/selected.json",
+    "lf",
+    "f3f02a67e0bce3dfacd7437e0b28db2e7af165dd622176009aed7284336e7be8"
+  ],
+  "gpu_queue.py": [
+    "source",
+    "gpu_queue.py",
+    "lf_tail",
+    "f9d5c52b072f5b9c440862c19d521807e8d4aba1896bbfd172b69f506eef7cd9"
+  ],
+  "inputs/glyph_links.csv": [
+    "project",
+    "reports/slip_study/glyph_links.csv",
+    "crlf",
+    "896fee5e1898e0c17e516a12aa7e5aa92d26631574c23696084a6b076c79a1dc"
+  ],
+  "inputs/pool.csv": [
+    "project",
+    "gpu4060/pool.csv",
+    "crlf",
+    "70d6f2b6fd20ed96b156302f24f3758e5d8f4c4b585257c7a8d05b321a8d4423"
+  ],
+  "inputs/round2.csv": [
+    "labels",
+    "reports/scribe_evidence/round2/weak_labels.csv",
+    "crlf",
+    "31a2727c1e9cc76be040abcc1ad58646bdf02f6f65aec8e737892b3d8f733b5c"
+  ],
+  "inputs/same_slip.csv": [
+    "labels",
+    "reports/scribe_evidence/same_slip/weak_labels.csv",
+    "crlf",
+    "13cc6aeaef631b00a7b33c1cccadf3205e1310ed1a16955e18f928d8b5b65dd0"
+  ],
+  "inputs/slip_merge.csv": [
+    "labels",
+    "reports/scribe_evidence/slip_merge/weak_labels.csv",
+    "crlf",
+    "605d7dc9ffdb9cad13ecd4f8f2f0b658ddac5d1c6795d7720c50c847254671f8"
+  ],
+  "make_data.py": [
+    "source",
+    "make_data.py",
+    "lf_tail",
+    "1472ac0ccff8998dc0761aa3ee32e2f72d9d0f31b7d27b786a8a360545a3a304"
+  ],
+  "mdr/bambooscribe/metric_learning.py": [
+    "project",
+    "bambooscribe/metric_learning.py",
+    "lf",
+    "f786f614bc5a77ddaa503dd4a654e800a7ce7b07c667f94be843f9533cf0a71f"
+  ],
+  "mdr/bambooscribe/model.py": [
+    "project",
+    "bambooscribe/model.py",
+    "lf",
+    "ba8e5411eb040629d17b692d96915cc4ec0c56fdc0165709a64e42af76775c27"
+  ],
+  "mdr/mdr4060/checksums.json": [
+    "project",
+    "mdr4060/checksums.json",
+    "lf",
+    "db74358efd601286a1a24e265acda09001ef7a50c8ca1ab6b37bdbf0d855134c"
+  ],
+  "mdr/mdr4060/data.py": [
+    "project",
+    "mdr4060/data.py",
+    "lf",
+    "fc0715bcc4dbbbf2bcf8b55a03c23a0fb9b3f1c0961a58eb68f52f46886030a3"
+  ],
+  "mdr/mdr4060/network.py": [
+    "project",
+    "mdr4060/network.py",
+    "lf",
+    "2a3a2af7242b3d14993bd326931e9123018dcef4a435e8fe876b1083fa695614"
+  ],
+  "mdr/mdr4060/run.py": [
+    "project",
+    "mdr4060/run.py",
+    "lf",
+    "63d9bfa8b0253e6d3dff4997363172b346ad601db2bbc8aaad585d0391e014e1"
+  ],
+  "mdr/replay_panels.py": [
+    "source",
+    "mdr/replay_panels.py",
+    "lf_tail",
+    "ae29eb9d4077a708907e360c8dc83517b9374806d51820f7f27eb4125bd02be8"
+  ],
+  "mdr/replay_shared.py": [
+    "source",
+    "mdr/replay_shared.py",
+    "lf_tail",
+    "f1189371c113e351645657e011136e244da4f958629e4520fe1fcd21ec5d70ae"
+  ],
+  "mdr/retrain.py": [
+    "source",
+    "mdr/retrain.py",
+    "lf_tail",
+    "86d1bddb18eb3a39f7a3a29ebc78913b0689891b8aeb094ec98cdf19a9461596"
+  ],
+  "panels_report.py": [
+    "source",
+    "panels_report.py",
+    "lf_tail",
+    "1d42c081e273a9b285e378d4fa96ef35ce56b7136009e83b3bdc4f2c94f582b0"
+  ],
+  "prepare_fresh.py": [
+    "source",
+    "prepare_fresh.py",
+    "lf_tail",
+    "24102cf0d7372a34bdcd64ea7eee5617aa4b09170eda03ee0a0b806a85ed6026"
+  ],
+  "progress.py": [
+    "source",
+    "progress.py",
+    "lf_tail",
+    "7dd23260aef3903fb42b7236ceb6ffbb16611344ed3c22d866ed0414c68b5440"
+  ],
+  "publish.py": [
+    "source",
+    "publish.py",
+    "lf_tail",
+    "00b7c5827ced3db3078dbc0779d2dd08487ab6ed9f9aa48739558af03a3637fd"
+  ],
+  "replay_arc_panels.py": [
+    "source",
+    "replay_arc_panels.py",
+    "lf_tail",
+    "ec22f3079b630c96aa1057da4d26017de1a80df0b4c7c09ead218c662d63ff0c"
+  ],
+  "requirements.txt": [
+    "source",
+    "requirements.txt",
+    "crlf",
+    "e2de8b2071142bb4a80aac9581697d87f8a8a012570e2d1fde9c7cbec66fac6d"
+  ],
+  "score_report.py": [
+    "source",
+    "score_report.py",
+    "lf_tail",
+    "4db102660c8700217788a2155d168d764af1a062323a5e3cdb01f996489b3852"
+  ],
+  "train_arc.py": [
+    "source",
+    "train_arc.py",
+    "crlf",
+    "5c437669ffa0745884c64bbf0f0635450fbaacfac60a522110a9c7cc94259241"
+  ],
+  "verify_arc.py": [
+    "source",
+    "verify_arc.py",
+    "lf_tail",
+    "dfc85119552b48aee550c5b3b8c3ac9b299ab1ec82ed91feca09d52155eff60c"
+  ],
+  "verify_ink.py": [
+    "source",
+    "verify_ink.py",
+    "crlf",
+    "f069a9a50c71eb950dd128365c2f054d33262ba09f78897eebbfb8a5111c8ffa"
+  ],
+  "verify_package.py": [
+    "source",
+    "verify_package.py",
+    "lf_tail",
+    "8ba9c5570b64bf8e89e1fae1a6a4ad3d917c39fd575dd0bec5d2d6159ce542e5"
+  ],
+  "wang/replay_panels.py": [
+    "source",
+    "wang/replay_panels.py",
+    "lf_tail",
+    "93f6d3b0c21d1913b25f05ceed7c4f93190180e537ae140283447755b44e198e"
+  ],
+  "wang/train.py": [
+    "source",
+    "wang/train.py",
+    "lf_tail",
+    "cf5d86a418e436bc2f566b2bf2ef600d1f42459b3a0594fdad3f1aacf043dab8"
+  ]
+}

@@ -1,0 +1,5 @@
+﻿image_id,previous,glyph,locator,source,similarity,delta,result,reason
+07A-02-05,0,乃,子犯子餘2-5,image327.jpg,0.1896,-0.1996,exclude,作者图为天，CHUBS为乃，横笔及下方形态明显不同
+07A-02-07,0,心,子犯子餘2-7,image372.jpg,0.48,-0.0271,exclude,作者图为交叉长笔，CHUBS为心，中央弧线与下方圈形不符
+07A-02-11,0,也,子犯子餘2-11,image358.jpg,0.3615,-0.1709,exclude,作者图有贯穿中竖和上部闭合结构，CHUBS为也，下方为长横，不符
+07A-11-30,0,方,子犯子餘11-30,image014.jpg,0.8853,0.3263,exclude,原文用来解释编号，排除

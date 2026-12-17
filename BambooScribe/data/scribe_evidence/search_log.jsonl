@@ -1,0 +1,98 @@
+{"batch": "cross", "kind": "queries", "text": "清华简 书手 黄杰 书手  李松儒 筮法 子产 同一抄手"}
+{"batch": "cross", "kind": "queries", "text": "清華簡 書手 分組 抄手 同一人 同一書手 諸篇"}
+{"batch": "cross", "kind": "queries", "text": "\"24689246-20240003\" 子产 书手 Tsinghua"}
+{"batch": "cross", "kind": "queries", "text": "清华简 书手分组 黄杰 书手 \"皇门\" \"汤处于汤丘\" 抄手"}
+{"batch": "cross", "kind": "queries", "text": "清華簡 諸篇 「皇門」 書手  同一書手 子儀  抄寫者"}
+{"batch": "cross", "kind": "queries", "text": "清华简 李松儒 抄手 \"皇门\" \"筮法\" 字迹 篇目 书手 群"}
+{"batch": "cross", "kind": "queries", "text": "\"李松儒\" \"24689246-20240003\" manuscripts Tsinghua slips handwriting Analysis"}
+{"batch": "cross", "kind": "queries", "text": "\"Shifa\" \"Zichan\" hands scribe li songru Brill Tsinhua Tsinghua bamboo manuscripts second scribe"}
+{"batch": "cross", "kind": "queries", "text": "清華簡《筮法》與《子産》 字迹 主體 簡 第 手 另一 抄手"}
+{"batch": "cross", "kind": "queries", "text": "\"談清華簡所見書手字跡和文字修改現象\" 校改 簡 \"補\""}
+{"batch": "cross", "kind": "queries", "text": "\"谈清华简所见书手字迹和文字修改现象\" 补字 简 贾连翔 主体 笔迹"}
+{"batch": "cross", "kind": "queries", "text": "清华简 \"校改\" \"书手\"  \"简\" 子产 三寿 筮法 誊抄"}
+{"batch": "cross", "kind": "queries", "text": "\"清華簡〈尹至〉類書手作品歸屬\" 賴怡璇 \"第八輯\" 年"}
+{"batch": "cross", "kind": "queries", "text": "\"第八輯\" \"出土文獻研究視野與方法\" 政大 2023  賴怡璇 出版年"}
+{"batch": "cross", "kind": "queries", "text": "\"破译字迹密码\" 李松儒 来源 2025-12-31 中国社会科学网"}
+{"batch": "cross", "kind": "queries", "text": "\"破译字迹密码\" 李松儒 site:cssn.cn"}
+{"batch": "cross", "kind": "queries", "text": "\"子产\" \"筮法\" 李松儒 \"书手\" 校补 \"简\""}
+{"batch": "cross", "kind": "queries", "text": "\"清华简\" \"筮法\" \"同一\" \"书手\"  校补 别卦"}
+{"batch": "cross", "kind": "gaps", "text": "李松儒2024英文版仅核到Crossref摘要，未核正文简号、校改例。中文仅见导言和注1。"}
+{"batch": "cross", "kind": "gaps", "text": "尚未直接取得李美辰2020与李松儒2016原文，暂以肖芸曉、賴怡璇及作者自引定位。"}
+{"batch": "cross", "kind": "gaps", "text": "《厚父》《攝命》《祭公》不在本次15k清单，十四篇说与十二篇说的核心分歧不宜用于评估。"}
+{"batch": "cross", "kind": "gaps", "text": "肖芸曉2024表1的例字来自既有书手组，照录后按篇简字对照项目，不能计作独立鉴定。没有人工复核。"}
+{"batch": "cross", "kind": "gaps", "text": "未将《保训》《参不韦》同属鲁地风格解作同手，未将《良臣》衍符、材质或编联顺序解作换手。"}
+{"batch": "yue", "kind": "queries", "text": "\"越公其事\" \"書手\" 清華簡 抄手 兩人 書寫 補寫"}
+{"batch": "yue", "kind": "queries", "text": "\"湯在啻門\" \"書手\" 清華簡 書寫 字跡 同一 抄手"}
+{"batch": "yue", "kind": "queries", "text": "\"汤在啻门\" \"抄手\" 清华简 书手 漏抄 书写 字迹"}
+{"batch": "yue", "kind": "queries", "text": "\"越公其事\" \"书手\" 清华简 书写 字迹 李松儒"}
+{"batch": "yue", "kind": "queries", "text": "\"越公其事\" \"補寫\" 簡 字 或 \"校補\""}
+{"batch": "yue", "kind": "queries", "text": "\"越公其事\" \"校補\" 書手 補字"}
+{"batch": "yue", "kind": "queries", "text": "\"越公其事\" \"补写\" 校补 书手 补入 竹简"}
+{"batch": "yue", "kind": "queries", "text": "\"越公其事\" 書手 補抄 校者 抄漏 墨跡 補字"}
+{"batch": "yue", "kind": "queries", "text": "\"湯在啻門\" \"補寫\" 字 或 \"校補\" 簡"}
+{"batch": "yue", "kind": "queries", "text": "\"湯在啻門\" \"校補\" 書手 補字 簡"}
+{"batch": "yue", "kind": "queries", "text": "\"汤在啻门\" \"补写\" 校补 书手 补入 竹简"}
+{"batch": "yue", "kind": "queries", "text": "\"湯在帝門\" \"書手\" 補抄 校者 抄漏 墨跡 補字"}
+{"batch": "yue", "kind": "queries", "text": "\"越公其事\" \"金\" 用字 34 35 68 69 书手 分章 来源 简"}
+{"batch": "yue", "kind": "queries", "text": "\"越公其事\" \"金\" 用字 使 踐 於 來源 簡 2019"}
+{"batch": "yue", "kind": "queries", "text": "\"越公其事\" \"68\" \"69\" \"抄手\" 书写 分章 笔迹"}
+{"batch": "yue", "kind": "queries", "text": "\"句践不许吴成\" \"补写\" 简 子居"}
+{"batch": "yue", "kind": "queries", "text": "\"不許吳成\" \"越公其事\" \"吳\" 簡 補"}
+{"batch": "yue", "kind": "queries", "text": "\"越公其事\" \"吳\" 補字 簡七十五"}
+{"batch": "yue", "kind": "queries", "text": "\"越公其事\" \"吳\" \"補寫\" 句踐"}
+{"batch": "yue", "kind": "queries", "text": "\"Tang zai Chimen\" scribe bamboo manuscripts correction Tang zai dimen"}
+{"batch": "yue", "kind": "queries", "text": "\"Tang zai dimen\" same scribe correction Tsinghua"}
+{"batch": "yue", "kind": "queries", "text": "\"yue gong qi shi\" same scribe bamboo scribal corrections 72"}
+{"batch": "yue", "kind": "queries", "text": "\"Yue gong qi shi\" \"scribe\" slips handwriting ancient text"}
+{"batch": "yue", "kind": "queries", "text": "\"汤在啻门\" \"同一书手\" \"管仲\" \"书手\" 李松儒 书写 清华简 书风"}
+{"batch": "yue", "kind": "queries", "text": "\"汤在啻门\" \"字迹\" \"校补\" 算表 管仲 清华简 贾连翔 "}
+{"batch": "yue", "kind": "queries", "text": "\"汤在啻门\" \"字迹\" 书手 合卷 清华大学藏战国竹简 伍 site:tsinghua.edu.cn"}
+{"batch": "yue", "kind": "queries", "text": "\"湯在啻門\" \"書手\" 管仲 算表 筆跡 墨跡"}
+{"batch": "yue", "kind": "queries", "text": "\"湯在啻門\" \"抄手\" 同一人 抄写"}
+{"batch": "yue", "kind": "queries", "text": "清華簡『越公其事』の文献形成初探 金卓 2019 年 23"}
+{"batch": "yue", "kind": "queries", "text": "\"讀清華簡\" \"設九事之人\" 沈建華 2017 2016 年"}
+{"batch": "yue", "kind": "queries", "text": "\"清華簡“《尹至》書手”字迹的擴大\" 李松儒 年 清华"}
+{"batch": "yue", "kind": "queries", "text": "\"中国书法报\" 280 期 清华简 专辑 贾连翔 2021 年"}
+{"batch": "yue", "kind": "queries", "text": "\"设九事之人\" 沈建华 唐丘 出土文献 第 2017 2016"}
+{"batch": "yue", "kind": "queries", "text": "\"設九事之人\" 《湯處於唐丘》 沈建華 2017 出土文獻"}
+{"batch": "yue", "kind": "queries", "text": "\"设九事之人\" 沈建华 site:ctwx.tsinghua.edu.cn"}
+{"batch": "yue", "kind": "gaps", "text": "《汤在啻门》已找到跨篇同手判断，本轮未定位到明确针对本篇某一简号或某一字的换手、补写论断。"}
+{"batch": "yue", "kind": "gaps", "text": "金卓2019认为《越公其事》分批抄录并讨论重排，第二组尾界不清。另参日文同题论文 https://repository.dl.itc.u-tokyo.ac.jp/record/55006/files/cc023001.pdf ，不重计。"}
+{"batch": "yue", "kind": "gaps", "text": "《清華大學藏戰國竹簡（柒）》整理说明只经金卓、尤锐等核到转引。已核子居所指简72吴字裁片，仍缺原简全图。"}
+{"batch": "yue", "kind": "gaps", "text": "史楨英2018与论坛一人说及贾连翔注12对清华七四篇是否一人抄写有分歧，不能将史氏例字坐标直接视为已审核的书手标签。"}
+{"batch": "yue", "kind": "gaps", "text": "《越公其事》第七辑整理者的二人说由史楨英引言引述，保留为叙述背景。松鼠旧帖楼号、后续版本和学者真实身份不据以合并。"}
+{"batch": "yue", "kind": "gaps", "text": "《天下之道》第6简与《八气五味五祀五行之属》的刻划衔接另见程薇第177页，论证偏重编联问题，本案不据此单独计逐简归属。"}
+{"batch": "zheng", "kind": "queries", "text": "治邦之道 治政之道 书手 第43简 校补"}
+{"batch": "zheng", "kind": "queries", "text": "治邦之道 治政之道 書手 校補 李松儒"}
+{"batch": "zheng", "kind": "queries", "text": "治邦之道 15 書手 寫手 筆跡 校改"}
+{"batch": "zheng", "kind": "queries", "text": "从《治邦之道》《治政之道》看战国竹书 同篇异制 贾连翔 PDF"}
+{"batch": "zheng", "kind": "queries", "text": "清华简 隐秘文字 治邦之道 校补 书手 李松儒 pdf"}
+{"batch": "zheng", "kind": "queries", "text": "治政之道 刘子源 书体风格 编连问题"}
+{"batch": "zheng", "kind": "queries", "text": "治政之道 简43 42 编号 43号 简文 清华简"}
+{"batch": "zheng", "kind": "queries", "text": "刘思源 治邦之道 中国书法 清华简 编连问题刍议 191 195"}
+{"batch": "zheng", "kind": "queries", "text": "同篇异制 贾连翔 清华大学学报 DOI 书手 site:tsinghua.edu.cn"}
+{"batch": "zheng", "kind": "gaps", "text": "《治政》《治邦》为15k外的争议测试。黄德宽官网发言、任敏报道和中国社会科学网转载 https://m.thepaper.cn/newsDetail_forward_5085118 追溯到同一整理团队。自编42与整理序位43有相容解释，尚不可跨所有版本合并。"}
+{"batch": "zheng", "kind": "gaps", "text": "未取得贾连翔2020《清华大学学报》哲社版第1期43至47页、李松儒2021《文史》第2辑和《中国书法》2021第7期191至195页三篇原文。译注所列《治邦》简43的篇名、刘文署名及简15校补图版仍须复核。"}
+{"batch": "zheng", "kind": "gaps", "text": "该组没有进入训练或独立评测。分篇分卷争议、可能的刮削、字形歧读不折算为反向书手标签。"}
+{"batch": "own", "kind": "queries", "text": "清華簡 書手 不同 兩位 抄手 簡 清華大學藏戰國竹簡 書手 分析"}
+{"batch": "own", "kind": "queries", "text": "清華簡 \"補寫\" \"書手\" 簡 文字 校改 漏字"}
+{"batch": "own", "kind": "queries", "text": "清華簡 \"校補\" 字跡 筮法 簡 校改者 李松儒 簡"}
+{"batch": "own", "kind": "queries", "text": "清華簡 \"補寫\" 尹至 尹誥 保訓 金縢 楚居 耆夜 皇門 簡 漏寫"}
+{"batch": "own", "kind": "queries", "text": "清華簡 \"補寫\" 簡 \"命訓\" 說命 良臣 芮良夫毖 子產 管仲"}
+{"batch": "own", "kind": "queries", "text": "清華簡 \"補寫\" 筮法 別卦 周公之琴舞 補字 清華"}
+{"batch": "own", "kind": "queries", "text": "清華簡 \"補寫\" 鄭文公問太伯 乙本 簡 編聯 漏抄 甲本"}
+{"batch": "own", "kind": "queries", "text": "清華簡 \"補寫\" 《鄭武夫人規孺子》 \"簡\" 清華六 子儀 子產"}
+{"batch": "own", "kind": "queries", "text": "清華簡 \"補寫\" 殷高宗問於三壽 湯處於湯丘 校 改 寫 簡"}
+{"batch": "own", "kind": "queries", "text": "清華簡 筆跡 改寫 錯字 書手 清華簡 尚書 擦除 重寫 塗改 改字"}
+{"batch": "own", "kind": "queries", "text": "\"天下之道\" \"虞夏殷周之治\" 清華八 同一書手 \"八氣\" 筆跡"}
+{"batch": "own", "kind": "queries", "text": "清華簡 \"同一書手\" 管仲 湯處於湯丘 子儀 鄭 8 甲乙"}
+{"batch": "own", "kind": "queries", "text": "《別卦》 清華簡 \"同一\" 抄手 筮法 書手 不同 一人 字迹"}
+{"batch": "own", "kind": "queries", "text": "\"談清華簡所見書手字跡和文字修改現象\" pdf 賈連翔 簡 改"}
+{"batch": "own", "kind": "queries", "text": "\"清華簡\" \"改正\" 書手 從 改正 A 改正字形 简号"}
+{"batch": "own", "kind": "gaps", "text": "贾连翔《談清華簡所見書手字跡和文字修改現象》仅定位到转引和书目，待查《簡帛研究二〇一五（秋冬卷）》38–52页。"}
+{"batch": "own", "kind": "gaps", "text": "《別卦》未在此次查阅材料中发现可用的直接关系。风格相近、同卷和书写时代不能单独作同手依据。"}
+{"batch": "own", "kind": "gaps", "text": "萧顺杰的研究可读正文，未取到可逐项复查表10、11的图像。"}
+{"batch": "own", "kind": "queries", "text": "\"《別卦》\" \"書手\" 清華簡 筮法 書寫者 字跡 風格 另外 一人"}
+{"batch": "own", "kind": "queries", "text": "\"別卦\" \"抄手\" 清華簡 筮法 算表 同一 抄手 兩種"}
+{"batch": "own", "kind": "queries", "text": "\"别卦\" \"同一书手\" 字迹 清华简 书手《别卦》"}
+{"batch": "own", "kind": "queries", "text": "\"別卦\" \"字迹\" 清華簡 寫手 特徵 書法 李松儒 第九類"}

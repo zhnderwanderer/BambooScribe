@@ -1,0 +1,4 @@
+﻿"pair_id","image_a","image_b","label","model","seed","prediction","scored_correct","correct_on_2400","image_b_same_slip_hold","anchor_ids","note","source_git"
+"9bedf7a128834d500c3a12e9","06F-14-03","07D-72-21","0","mix_25_fusion_efe16_lr_42","42","1","False","2262","True","07D-72-31","Y10 补写明确，书者未定","85ec07059a6953d50489d561a9f388fc26faa26b"
+"9bedf7a128834d500c3a12e9","06F-14-03","07D-72-21","0","mix_25_fusion_efe16_lr_123","123","1","False","2266","True","07D-72-31","Y10 补写明确，书者未定","85ec07059a6953d50489d561a9f388fc26faa26b"
+"9bedf7a128834d500c3a12e9","06F-14-03","07D-72-21","0","mix_25_fusion_efe16_lr_2026","2026","1","False","2256","True","07D-72-31","Y10 补写明确，书者未定","85ec07059a6953d50489d561a9f388fc26faa26b"

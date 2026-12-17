@@ -1,0 +1,7 @@
+﻿dataset,panel,images,slips,same_slip,same_article,cross_positive,disputed,title_baseline,article_train_lookup
+mined,test,143,41,104,467,733,400,0.6945833333333333,1.0
+mined,shared_test,143,41,104,467,733,400,0.6945833333333333,1.0
+propagated,test,1069,41,132,564,636,400,0.735,1.0
+propagated,shared_test,143,41,104,467,733,400,0.6945833333333333,1.0
+merged,test,1189,68,567,1020,180,16,0.925,1.0
+merged,shared_test,143,41,104,467,733,400,0.6945833333333333,1.0

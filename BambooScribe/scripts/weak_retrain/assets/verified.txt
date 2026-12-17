@@ -1,0 +1,3 @@
+ae57008427c4e3ea4f7e78165a74c38fc6af0f05a2ee318afa0f47235ddd0b1f  BambooID-4060.zip
+6292f1c9fbebaef6c37386a71447f9a2dd114bd14320270229683e672bab0f10  bundle\features.npz
+15000 images matched. All published bundle SHA256 checks passed.

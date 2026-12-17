@@ -1,0 +1,132 @@
+{
+  "pool": 15000,
+  "held_ids": [
+    "07D-72-21"
+  ],
+  "hit_counts": {
+    "same_slip_extra": 85,
+    "in_15k": 655,
+    "outside_slips": 27,
+    "non_numeric": 1
+  },
+  "slips_in_15k": {
+    "repeated": 130,
+    "single_type": 76,
+    "unlinked": 386
+  },
+  "slips_expanded": {
+    "repeated": 138,
+    "single_type": 80,
+    "unlinked": 374
+  },
+  "by_policy": {
+    "literature": {
+      "total": 6749,
+      "added": 0,
+      "percent": 44.99,
+      "slips": 250,
+      "articles": 17,
+      "reference_categories": 3,
+      "split": {
+        "test": 1106,
+        "train": 4669,
+        "val": 974
+      }
+    },
+    "matched_images_only": {
+      "total": 7285,
+      "added": 536,
+      "percent": 48.57,
+      "slips": 410,
+      "articles": 32,
+      "reference_categories": 11,
+      "split": {
+        "test": 1190,
+        "train": 5045,
+        "val": 1050
+      }
+    },
+    "repo_two_types": {
+      "total": 9625,
+      "added": 2876,
+      "percent": 64.17,
+      "slips": 354,
+      "articles": 27,
+      "reference_categories": 10,
+      "split": {
+        "test": 1578,
+        "train": 6603,
+        "val": 1444
+      }
+    },
+    "extended_two_types": {
+      "total": 9749,
+      "added": 3000,
+      "percent": 64.99,
+      "slips": 360,
+      "articles": 27,
+      "reference_categories": 10,
+      "split": {
+        "test": 1622,
+        "train": 6683,
+        "val": 1444
+      }
+    },
+    "recommended": {
+      "total": 9800,
+      "added": 3051,
+      "percent": 65.33,
+      "slips": 410,
+      "articles": 32,
+      "reference_categories": 11,
+      "split": {
+        "test": 1631,
+        "train": 6717,
+        "val": 1452
+      }
+    },
+    "repo_one_type": {
+      "total": 10842,
+      "added": 4093,
+      "percent": 72.28,
+      "slips": 410,
+      "articles": 32,
+      "reference_categories": 11,
+      "split": {
+        "test": 1781,
+        "train": 7440,
+        "val": 1621
+      }
+    },
+    "extended_one_type": {
+      "total": 11118,
+      "added": 4369,
+      "percent": 74.12,
+      "slips": 422,
+      "articles": 33,
+      "reference_categories": 11,
+      "split": {
+        "test": 1823,
+        "train": 7647,
+        "val": 1648
+      }
+    }
+  },
+  "added_by_tier": {
+    "repo_two_types": 2876,
+    "single_direct": 51,
+    "extra_two_types": 124
+  },
+  "added_by_method": {
+    "two_types": 2515,
+    "match": 536
+  },
+  "added_by_split": {
+    "val": 478,
+    "train": 2048,
+    "test": 525
+  },
+  "overlap_slips": 28,
+  "overlap_images": 786,
+  "historical_reference_mismatches": 0
+}

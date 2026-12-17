@@ -1,0 +1,74 @@
+{
+  "view": "A",
+  "output_sha256": "da0f4c85b8bc02725e90a71fdd92dc5425d9e8fae7baeee4dbb154da06ae821b",
+  "published_sha256": "6292f1c9fbebaef6c37386a71447f9a2dd114bd14320270229683e672bab0f10",
+  "features": {
+    "o_avg6": {
+      "max_abs": 2.002716064453125e-05,
+      "mean_abs": 9.53134077465418e-07,
+      "mean_cosine": 0.9999999999974535,
+      "min_cosine": 0.9999999999584761,
+      "worst_cosine_image": "07D-37-04"
+    },
+    "o_cls6": {
+      "max_abs": 9.5367431640625e-06,
+      "mean_abs": 5.81706763610302e-07,
+      "mean_cosine": 0.9999999999997138,
+      "min_cosine": 0.999999999998753,
+      "worst_cosine_image": "06B-13-23"
+    },
+    "o_std6": {
+      "max_abs": 2.193450927734375e-05,
+      "mean_abs": 6.05660731283327e-07,
+      "mean_cosine": 0.9999999999994824,
+      "min_cosine": 0.9999999999892458,
+      "worst_cosine_image": "05E-02-17"
+    },
+    "o_avg3": {
+      "max_abs": 4.7266483306884766e-05,
+      "mean_abs": 8.346698385985796e-07,
+      "mean_cosine": 0.999999999998282,
+      "min_cosine": 0.9999999999730291,
+      "worst_cosine_image": "03E-03-12"
+    },
+    "o_cls9": {
+      "max_abs": 1.615285873413086e-05,
+      "mean_abs": 9.238921921160529e-07,
+      "mean_cosine": 0.9999999999992392,
+      "min_cosine": 0.9999999999896502,
+      "worst_cosine_image": "04A-62-25"
+    },
+    "o_std3": {
+      "max_abs": 1.5914440155029297e-05,
+      "mean_abs": 4.7162780020799895e-07,
+      "mean_cosine": 0.9999999999995602,
+      "min_cosine": 0.9999999999919206,
+      "worst_cosine_image": "05E-02-17"
+    },
+    "o_avg9": {
+      "max_abs": 2.3752450942993164e-05,
+      "mean_abs": 1.0959907308814663e-06,
+      "mean_cosine": 0.9999999999969618,
+      "min_cosine": 0.999999999963284,
+      "worst_cosine_image": "05D-13-15"
+    },
+    "b_avg6": {
+      "max_abs": 1.049041748046875e-05,
+      "mean_abs": 1.0330706259133473e-06,
+      "mean_cosine": 0.999999999998021,
+      "min_cosine": 0.9999999999947039,
+      "worst_cosine_image": "06F-12-20"
+    },
+    "b_avg9": {
+      "max_abs": 1.0967254638671875e-05,
+      "mean_abs": 7.212001134373874e-07,
+      "mean_cosine": 0.9999999999989652,
+      "min_cosine": 0.999999999991379,
+      "worst_cosine_image": "06F-12-20"
+    }
+  },
+  "total_vectors": 135000,
+  "max_abs": 4.7266483306884766e-05,
+  "mean_abs": 8.023280970570977e-07,
+  "min_cosine": 0.9999999999584761
+}

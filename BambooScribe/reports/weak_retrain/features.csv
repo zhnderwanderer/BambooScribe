@@ -1,0 +1,97 @@
+﻿dataset,model,candidates,position,feature,selected_by
+mined,fusion_16_lr,1953,1,mix_cos,fixed
+mined,fusion_16_lr,1953,2,mix_overlap,fixed
+mined,fusion_16_lr,1953,3,sq(old_mix_cos),training folds
+mined,fusion_16_lr,1953,4,"gap(mix_min_peak,old_texture_shared)",training folds
+mined,fusion_16_lr,1953,5,"mul(mix_overlap,old_local_agreement)",training folds
+mined,fusion_16_lr,1953,6,"gap(mix_overlap,old_texture_overlap)",training folds
+mined,fusion_16_lr,1953,7,"mul(mix_overlap,old_contour_turn_chi2)",training folds
+mined,fusion_16_lr,1953,8,sqrt(old_width_mean_min),training folds
+mined,fusion_16_lr,1953,9,"rel(mix_overlap,old_mix_agreement)",training folds
+mined,fusion_16_lr,1953,10,sq(old_mix_peak_gap),training folds
+mined,fusion_16_lr,1953,11,old_mix_overlap,training folds
+mined,fusion_16_lr,1953,12,"gap(mix_overlap,old_local_min_peak)",training folds
+mined,fusion_16_lr,1953,13,"gap(mix_cos,old_hog_center_hellinger)",training folds
+mined,fusion_16_lr,1953,14,sq(old_mix_affinity),training folds
+mined,fusion_16_lr,1953,15,sq(old_width_q10_rel),training folds
+mined,fusion_16_lr,1953,16,sqrt(old_lbp_coarse_hellinger_mean),training folds
+mined,efe_16_svm,1647,1,mix_cos,fixed
+mined,efe_16_svm,1647,2,mix_overlap,fixed
+mined,efe_16_svm,1647,3,sq(mix_common_peak),training folds
+mined,efe_16_svm,1647,4,"mul(mix_cos,contour_turn_chi2)",training folds
+mined,efe_16_svm,1647,5,"gap(mix_shared,texture_agreement)",training folds
+mined,efe_16_svm,1647,6,"gap(mix_max_peak,width_mean_min)",training folds
+mined,efe_16_svm,1647,7,"rel(mix_min_peak,texture_common_peak)",training folds
+mined,efe_16_svm,1647,8,"mul(mix_cos,texture_min_peak)",training folds
+mined,efe_16_svm,1647,9,"rel(mix_overlap,texture_min_peak)",training folds
+mined,efe_16_svm,1647,10,sq(local_sharp),training folds
+mined,efe_16_svm,1647,11,"mul(mix_shared,gray_affinity)",training folds
+mined,efe_16_svm,1647,12,"mul(mix_shared,width_q10_rel)",training folds
+mined,efe_16_svm,1647,13,"mul(mix_min_peak,hog_center_hellinger)",training folds
+mined,efe_16_svm,1647,14,"gap(mix_overlap,mix_affinity)",training folds
+mined,efe_16_svm,1647,15,"gap(mix_min_peak,pixel_i_hinge)",training folds
+mined,efe_16_svm,1647,16,"gap(mix_cos,gray_affinity)",training folds
+propagated,fusion_16_lr,1953,1,mix_cos,fixed
+propagated,fusion_16_lr,1953,2,mix_overlap,fixed
+propagated,fusion_16_lr,1953,3,"rel(mix_min_peak,old_gray_overlap)",training folds
+propagated,fusion_16_lr,1953,4,sq(old_gray_max_peak),training folds
+propagated,fusion_16_lr,1953,5,sq(old_mix_shared),training folds
+propagated,fusion_16_lr,1953,6,"mul(mix_cos,old_gray_peak_gap)",training folds
+propagated,fusion_16_lr,1953,7,sq(old_local_shared),training folds
+propagated,fusion_16_lr,1953,8,"rel(mix_shared,old_gray_common_peak)",training folds
+propagated,fusion_16_lr,1953,9,"gap(mix_min_peak,old_texture_max_peak)",training folds
+propagated,fusion_16_lr,1953,10,sq(old_gray_affinity),training folds
+propagated,fusion_16_lr,1953,11,"gap(mix_max_peak,head_dist)",training folds
+propagated,fusion_16_lr,1953,12,"gap(mix_shared,old_mix_agreement)",training folds
+propagated,fusion_16_lr,1953,13,"mul(mix_cos,old_gray_overlap)",training folds
+propagated,fusion_16_lr,1953,14,"gap(mix_max_peak,old_texture_max_peak)",training folds
+propagated,fusion_16_lr,1953,15,sqrt(old_gray_peak_gap),training folds
+propagated,fusion_16_lr,1953,16,old_mix_overlap,training folds
+propagated,efe_16_svm,1647,1,mix_cos,fixed
+propagated,efe_16_svm,1647,2,mix_overlap,fixed
+propagated,efe_16_svm,1647,3,"gap(mix_cos,gray_max_peak)",training folds
+propagated,efe_16_svm,1647,4,"rel(mix_shared,mix_affinity)",training folds
+propagated,efe_16_svm,1647,5,sq(mix_affinity),training folds
+propagated,efe_16_svm,1647,6,"mul(mix_overlap,mix_peak_gap)",training folds
+propagated,efe_16_svm,1647,7,"gap(mix_max_peak,local_cos)",training folds
+propagated,efe_16_svm,1647,8,"rel(mix_overlap,pixel_b_avg9)",training folds
+propagated,efe_16_svm,1647,9,"gap(mix_cos,mix_agreement)",training folds
+propagated,efe_16_svm,1647,10,"mul(mix_max_peak,local_max_peak)",training folds
+propagated,efe_16_svm,1647,11,"rel(mix_min_peak,local_shared)",training folds
+propagated,efe_16_svm,1647,12,"rel(mix_overlap,local_agreement)",training folds
+propagated,efe_16_svm,1647,13,"rel(mix_overlap,mix_shared)",training folds
+propagated,efe_16_svm,1647,14,"gap(mix_shared,width_mean_max)",training folds
+propagated,efe_16_svm,1647,15,"rel(mix_cos,lbp_coarse_chi2_mean)",training folds
+propagated,efe_16_svm,1647,16,"mul(mix_shared,gray_peak_gap)",training folds
+merged,fusion_16_lr,1953,1,mix_cos,fixed
+merged,fusion_16_lr,1953,2,mix_overlap,fixed
+merged,fusion_16_lr,1953,3,sqrt(head_affinity),training folds
+merged,fusion_16_lr,1953,4,old_gray_cos,training folds
+merged,fusion_16_lr,1953,5,"mul(mix_overlap,old_mix_max_peak)",training folds
+merged,fusion_16_lr,1953,6,"gap(mix_cos,old_mix_sharp)",training folds
+merged,fusion_16_lr,1953,7,"rel(mix_overlap,old_gray_shared)",training folds
+merged,fusion_16_lr,1953,8,"mul(mix_overlap,old_local_cos)",training folds
+merged,fusion_16_lr,1953,9,"rel(mix_cos,head_dist)",training folds
+merged,fusion_16_lr,1953,10,sq(old_pixel_o_std6),training folds
+merged,fusion_16_lr,1953,11,"mul(mix_cos,old_mix_max_peak)",training folds
+merged,fusion_16_lr,1953,12,"mul(mix_cos,old_local_cos)",training folds
+merged,fusion_16_lr,1953,13,"rel(mix_min_peak,old_mix_overlap)",training folds
+merged,fusion_16_lr,1953,14,"mul(mix_overlap,old_texture_max_peak)",training folds
+merged,fusion_16_lr,1953,15,"gap(mix_min_peak,old_mix_affinity)",training folds
+merged,fusion_16_lr,1953,16,"gap(mix_min_peak,old_gray_cos)",training folds
+merged,efe_16_svm,1647,1,mix_cos,fixed
+merged,efe_16_svm,1647,2,mix_overlap,fixed
+merged,efe_16_svm,1647,3,"gap(mix_max_peak,gray_cos)",training folds
+merged,efe_16_svm,1647,4,"mul(mix_min_peak,mix_affinity)",training folds
+merged,efe_16_svm,1647,5,"rel(mix_overlap,gray_shared)",training folds
+merged,efe_16_svm,1647,6,"rel(mix_overlap,pixel_o_avg3)",training folds
+merged,efe_16_svm,1647,7,"rel(mix_shared,ink_affinity)",training folds
+merged,efe_16_svm,1647,8,"gap(mix_cos,width_mean_min)",training folds
+merged,efe_16_svm,1647,9,"rel(mix_overlap,gray_cos)",training folds
+merged,efe_16_svm,1647,10,"rel(mix_max_peak,local_overlap)",training folds
+merged,efe_16_svm,1647,11,"gap(mix_shared,local_overlap)",training folds
+merged,efe_16_svm,1647,12,"rel(mix_overlap,ink_max_peak)",training folds
+merged,efe_16_svm,1647,13,sq(pixel_o_std6),training folds
+merged,efe_16_svm,1647,14,"rel(mix_cos,local_shared)",training folds
+merged,efe_16_svm,1647,15,"gap(mix_max_peak,contour_turn_chi2)",training folds
+merged,efe_16_svm,1647,16,"mul(mix_min_peak,ink_max_peak)",training folds

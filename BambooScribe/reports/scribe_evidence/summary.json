@@ -1,0 +1,97 @@
+{
+  "sources": 24,
+  "raw": 68,
+  "categories": {
+    "计入": 50,
+    "同链": 9,
+    "背景": 7,
+    "存疑": 2
+  },
+  "counted": 50,
+  "scope": {
+    "内": 30,
+    "混合": 13,
+    "外": 7
+  },
+  "relations": {
+    "same": 36,
+    "different": 9,
+    "correction": 5
+  },
+  "levels": {
+    "篇目": 39,
+    "局部": 3,
+    "字位": 5,
+    "简组": 1,
+    "简号": 1,
+    "跨媒介": 1
+  },
+  "in_set": {
+    "same": 25,
+    "different": 2,
+    "correction": 3
+  },
+  "in_set_levels": {
+    "篇目": 25,
+    "字位": 3,
+    "简组": 1,
+    "跨媒介": 1
+  },
+  "in_set_chapters": {
+    "same": 23,
+    "different": 2
+  },
+  "in_set_used": 11,
+  "in_set_posthoc": 16,
+  "in_set_other": 7,
+  "pair_status": {
+    "冲突": 10,
+    "异手": 26,
+    "同手": 115,
+    "未知": 479
+  },
+  "articles_touched": 35,
+  "articles_projected": 31,
+  "articles_in_set": 31,
+  "examples": 449,
+  "example_slips": 203,
+  "example_titles": 15,
+  "example_groups": {
+    "xiao2024:A": 272,
+    "yue_shi2018:A": 52,
+    "yue_shi2018:B": 125
+  },
+  "shi_mentions": 527,
+  "shi_coordinates": 492,
+  "shi_status": {
+    "仅坐标命中": 221,
+    "坐标与释字吻合": 177,
+    "15k无该坐标": 90,
+    "坐标命中但释字待核": 3,
+    "原文编号异常": 1
+  },
+  "xiao_examples": 517,
+  "xiao_status": {
+    "unique": 272,
+    "set_only": 144,
+    "count_mismatch": 43,
+    "unresolved": 15,
+    "verso": 5,
+    "variant_review": 36,
+    "no_slip": 2
+  },
+  "pair_claims": 28,
+  "weak_glyphs": 450,
+  "weak_groups": {
+    "xiao2024:A": 273,
+    "yue_shi2018:A": 52,
+    "yue_shi2018:B": 125
+  },
+  "weak_slips": 203,
+  "direct_local_images": 2,
+  "direct_local_slips": 2,
+  "direct_whole_slips": 0,
+  "approved": 0,
+  "evaluation_eligible": 0,
+  "inferred": 0
+}

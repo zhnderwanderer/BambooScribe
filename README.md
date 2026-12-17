@@ -1,5 +1,15 @@
 # 简验 BambooID · 清华简书手鉴别
 
+## 研究归档 · 2026-12-17
+
+[研究总览](BambooScribe/reports/research_overview/README.md) · [文献挖掘与逐简标注](BambooScribe/docs/scribe_evidence_agent.md) · [三套数据重训](BambooScribe/reports/weak_retrain/README.md) · [消融实验](BambooScribe/reports/research_overview/l2_ablation/README.md) · [数据、代码与权重下载](BambooScribe/reports/research_overview/ARCHIVE.md)
+
+在 15,000 张字图上，原融合模型按简划分时准确率为 **94.22%**，测试中的候选书手组均在训练中出现过。改为整组留出后，定稿模型在至少一端所属组未见时准确率为 **77.08%**，在跨篇且两端组均未见的 641 对上平衡准确率为 **63.04%**。这些指标衡量模型与候选分组的一致性。对比 Wang 和 MDR-Net K=1 时，三种模型统一采用[随机种子 42 的三轮留组结果](BambooScribe/reports/research_overview/comparison_seed42.csv)。
+
+[答辩 PPTX](BambooScribe/reports/基于度量学习的清华简书手鉴别_答辩.pptx) · [讲人话版 PPTX](BambooScribe/reports/基于度量学习的清华简书手鉴别_答辩_讲人话版.pptx) · [讲稿与案例](BambooScribe/reports/research_overview/story/defense.md)
+
+## 项目简介
+
 给定两张清华简单字图，预测它们是否属于同一位书手。当前主模型用冻结的 DINOv2 提取笔迹特征，用 ArcFace 学习书手类别的区别，用岭回归学习训练字对之间的同手关系。程序自动选出 16 项比较特征，再用逻辑回归判断同手或异手。
 
 [ArcFace 实验与背景消融](BambooScribe/reports/arc15k/README.md) · [MDR-Net K=1 复核](BambooScribe/reports/mdr_k1/README.md) · [K=1 权重与结果](https://github.com/zhnderwanderer/BambooScribe/releases/tag/mdr-k1-results-v1) · [早期 MDR-Net 近似复现](BambooScribe/reports/mdr15k/README.md) · [下载模型权重和结果](https://github.com/zhnderwanderer/BambooScribe/releases/tag/chubs15k-v2) · [运行与复现](BambooScribe/README.md)
@@ -26,7 +36,9 @@
 
 [篇内书手核查与标签敏感性分析](BambooScribe/reports/slip_study/README.md)发现《汤在啻门》和《越公其事》两处值得复核的风格变化。暂时剔除横跨这两处分界的 15 对后，三次平均准确率为 **94.19%**。同手对照也能出现明显分界，因此保留原标签。
 
-**研究提案**　[用文献挖掘 Agent 提取清华简书手标签](BambooScribe/docs/scribe_evidence_agent.md)。计划从古文字学文献中提取有出处的同手、异手与校补记录，检验有多少判断能落实到简号或字位。尚未实施。
+**文献挖掘 Agent**　[第二轮字例索引](BambooScribe/reports/scribe_evidence/round2/README.md) · [首轮证据](BambooScribe/reports/scribe_evidence/README.md) · [提案和复现](BambooScribe/docs/scribe_evidence_agent.md)。首轮从 24 个来源整理出 50 条候选判断，第二轮把能逐字定位的弱标签从 450 张扩至 914 张。另有 28 张只确认到同简同字集合。文献组号只在各自来源内有效，尚待专家核准。原分组和测试集保持不变。
+
+[逐简合并](BambooScribe/reports/scribe_evidence/slip_merge/README.md)将历史书手图与文献同简扩展合并，覆盖 9,800 张候选字图。[三套弱标签的模型重训](BambooScribe/reports/weak_retrain/README.md)分别使用 914、6,749 和 9,800 张版，并让各模型交叉评测三套相同的题目。
 
 [MDR-Net K=1](BambooScribe/mdr4060/README.md) 按论文正文独立实现，三个种子各训练 100 轮，未运行 K=200。融合模型比 K=1 主评分高 2.64 个百分点，平均少误认约 64 对异手。对 314 对跨篇同手，K=1 召回率为 92.99%，高于融合模型的 80.79%。[查看配对分析和前 500 对结果](BambooScribe/reports/mdr_k1/README.md)。
 

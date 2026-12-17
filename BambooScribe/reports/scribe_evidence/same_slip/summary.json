@@ -1,0 +1,27 @@
+{
+  "pool": 15000,
+  "slips": 592,
+  "anchors": 914,
+  "covered_slips": 250,
+  "articles": 17,
+  "assuming_all": 6750,
+  "extra_assumed": 5836,
+  "percent": 45.0,
+  "held": [
+    "07D-72-21"
+  ],
+  "retained": 6749,
+  "extra_retained": 5835,
+  "multi_source_slips": 21,
+  "multi_source_images": 591,
+  "single_anchor_slips": 34,
+  "retain_originals_and_propagate_with_2plus": 6024,
+  "retained_by_split": {
+    "train": 4669,
+    "test": 1106,
+    "val": 974
+  },
+  "train_direct": 646,
+  "train_positives_all_slips": 136079,
+  "all_splits_unfiltered_pairs": 195171
+}

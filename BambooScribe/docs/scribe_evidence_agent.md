@@ -1,6 +1,8 @@
 # 从古文字学文献中提取清华简书手标签
 
-**研究提案 · 2026-12-15**　文献挖掘 Agent 尚未实现。下文的案例来自前期人工检索，原有数据集、标签和测试结果均保持不变。
+**研究提案 · 2026-12-15，试采与扩采 · 2026-12-16**　[首轮结果](../reports/scribe_evidence/README.md)记录 50 条文献判断与 450 个例字。[第二轮](../reports/scribe_evidence/round2/README.md)把可逐字定位的弱标签增至 914 张，另有 28 张仅确认到同简同字集合。原有数据集、标签和测试结果均保持不变。下文保留原方案与首轮步骤。
+
+[同简扩展](../reports/scribe_evidence/same_slip/README.md)覆盖 6,749 张，[逐简历史图匹配](../reports/scribe_evidence/slip_merge/README.md)将覆盖增至 9,800 张。[重训与交叉测试](../reports/weak_retrain/README.md)给出三套分组上的结果与篇别对照。全部结果均使用研究用弱标签。
 
 ## 先回答一个可以验证的问题
 
@@ -58,3 +60,53 @@
 | 人工成本是否下降？ | 比较纯人工检索与 Agent 辅助复核每条有效新证据的用时，并记录全文不可得、编号冲突等失败原因。 |
 
 如果新增证据主要停留在篇目级，优先发布可检索的文献索引和争议清单。若能取得足够多经独立复核的简级同手与异手关系，再建立单独的评测子集，说明其覆盖偏差。原有 2,400 对测试集保留作历史对照，不按图像模型分数筛选或修改答案。
+
+## 复现本次试采
+
+本轮用 Codex 作为检索和阅读 Agent，同步开展跨篇、篇内和合编案例检索。开放检索、追引、阅读原文及按语义拆分观点由 Agent 进行。Python 负责生成检索材料、召回段落、对齐字例、检查关系并汇总。命令行重放已经抽取的记录，无需 API 密钥，不会自动调用网络模型或复现开放网页排序。
+
+在仓库根目录进入内层 `BambooScribe`，使用 Python 3.10 及以上版本。以下流程只用标准库。
+
+```bash
+python -m bambooscribe.scribe_evidence freeze
+python -m bambooscribe.scribe_evidence compare
+python -m bambooscribe.scribe_index
+python -m unittest discover -s tests -p test_scribe_evidence.py -v
+```
+
+- `freeze` 从 `reports/slip_study/glyph_links.csv` 的篇名、简号、字位、释字等定位字段建立索引。核对来源和范围后，生成 [证据表](../reports/scribe_evidence/evidence.csv)、[弱标签](../reports/scribe_evidence/weak_labels.csv) 和 [冻结摘要](../reports/scribe_evidence/freeze.json)。人工决定应另存，重跑会重新生成复核空表。
+- `compare` 检查冻结输入、证据表及篇对表后才读取 `gpu4060/pool.csv` 的候选分组。发现同手路径两端存在异手意见时，输出路径及来源编号。不会按图推导新标签，不读预测，不重训模型。
+- `scribe_index` 把 CSV 编入 [本地索引](../reports/scribe_evidence/index.html)，下载后可离线检索。来源页面仍需联网。
+
+### 新一轮怎样检索
+
+先单独生成检索材料，默认写到忽略版本控制的 `output/scribe_search`。无参数时只生成清单与查询建议。可传入本地文献，UTF-8 文本无额外依赖，解析 PDF 需要 PyMuPDF，HTML 需要 BeautifulSoup4。请使用已获准读取的材料。
+
+```bash
+python -m bambooscribe.scribe_retrieve
+python -m bambooscribe.scribe_retrieve path/to/paper.pdf path/to/study.html
+```
+
+`manifest.csv` 只含定位字段。按 36 个篇目标识提供 108 个搜索建议，`queries.jsonl` 不代表已经执行的检索。实际试采见 [search_log.jsonl](../data/scribe_evidence/search_log.jsonl)。`windows.jsonl` 记录文件、页序、归一化文字偏移、篇目标识及语境，按定位词与简号、篇名的共同出现排序。词法检索会漏掉图表、异写和跨页论证，必须回看原页。
+
+给下一轮检索 Agent 的任务可直接使用下段。
+
+> 仅读取检索清单、篇名异写及候选语境。用篇名搭配书手、抄手、笔迹、校补等词做开放检索。命中转引后追查第一出处，换繁简和异名补查反例。回到原文及邻段，分别记录作者意见、引述和反驳。一项分组一行，主体、局部、校补分开，未给终点的区间不补齐。保留题名、作者、年份、可见范围、网址、页段和短引文，无法核实的列为缺口。输出与本次 sources.jsonl、claims.jsonl 相同的字段。不要查看原分组、模型得分或评测答案。把检索词和失败原因一并记入 search_log.jsonl。
+
+将 Agent 记录置于 [data/scribe_evidence](../data/scribe_evidence) 的独立副本。每条 `id` 唯一，`source` 引用文献，`origin` 表示原始主张者，`stance` 表示当前作者态度，`duplicate_of` 指向同链计数项。`scope` 以篇名为界，`codes` 只列项目内的对象。`structure` 的 group、distinct、1:4、2:2 分别表示整体同手、全组互异和按列出的先后次序分成两组对比。混合范围的异手判断若一侧全部集外，不在项目内展开。within 和 participation 不生成跨篇对。新增分组方式需先补充范围检查和测试。
+
+本轮 [documents.json](../data/scribe_evidence/documents.json) 是已取到的 15 份文件名与来源标识的对应表。[retrieval.json](../data/scribe_evidence/retrieval.json) 记录文件哈希与命中数。按对应文件名准备本地全文后，运行 `python -m bambooscribe.scribe_retrieve --verify 文件路径列表` 可复查短引文。摘要、转引和无法取得的材料均保留限制说明。引文命中不等同于关系判对。
+
+### 复查字图映射
+
+以下三个步骤均可选，原始论文、网页与图片不随结果分发。图像固定版本为 [CHUBS c32ac9e](https://huggingface.co/datasets/chen-yingfa/CHUBS/tree/c32ac9e157bf309255a6d22553fddefbac5212e8)。
+
+```bash
+python scripts/extract_shi.py --html shi.html --glyphs reports/slip_study/glyph_links.csv --out data/scribe_evidence/shi_examples.csv
+python scripts/xiao_match.py data/scribe_evidence/xiao_index.txt reports/slip_study/glyph_links.csv data/scribe_evidence/xiao_examples.csv
+python scripts/check_scribe_glyphs.py glyphs.zip
+```
+
+第一项可省去 `--html shi.html` 直接读取公开网页。第二项重放表 1 的图注转录，保留原文顺序、背面、重文附记和同字多次出现。第三项对同简基础释字唯一性及三个关键字图的 SHA-256 复核。仅提供压缩包中央目录时只能核目录。初筛字例与图版补核的字图按编号去重。请把来源前缀与组号一起使用。
+
+尚未开展双人独立审阅、第三人裁决、各检索策略的盲测和人工工时比较。当前流程不把任何候选自动提升为核准标签。

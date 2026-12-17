@@ -1,0 +1,73 @@
+{
+  "pool": {
+    "image_id": 15000,
+    "slip_id": 592,
+    "article": 36,
+    "glyph": 2638
+  },
+  "previous": {
+    "image_id": 450,
+    "slip_id": 203,
+    "article": 15,
+    "glyph": 38
+  },
+  "direct": {
+    "image_id": 914,
+    "slip_id": 250,
+    "article": 17,
+    "glyph": 143
+  },
+  "added": {
+    "image_id": 464,
+    "slip_id": 194,
+    "article": 17,
+    "glyph": 124
+  },
+  "set_only": {
+    "image_id": 28,
+    "slip_id": 18,
+    "article": 5,
+    "glyph": 6
+  },
+  "including_sets": {
+    "image_id": 942,
+    "slip_id": 250,
+    "article": 17,
+    "glyph": 143
+  },
+  "reserve": {
+    "image_id": 87,
+    "slip_id": 54,
+    "article": 16,
+    "glyph": 43
+  },
+  "reserve_rows": 87,
+  "reserve_only": 87,
+  "added_by_batch": {
+    "史桢英": 220,
+    "李松儒": 11,
+    "肖芸晓增补": 20,
+    "肖芸晓表1": 186,
+    "赖怡璇": 27
+  },
+  "added_by_alignment": {
+    "图形自动": 346,
+    "逐图复核": 60,
+    "释字定位": 58
+  },
+  "direct_by_alignment": {
+    "图形自动": 701,
+    "逐图复核": 65,
+    "释字定位": 148
+  },
+  "by_source_group": {
+    "lai2023:尹至": 27,
+    "li2020b:良臣祝辞": 11,
+    "xiao2024:A": 479,
+    "yue_shi2018:A": 112,
+    "yue_shi2018:B": 285
+  },
+  "reused": 490,
+  "disputed": 397,
+  "expert_verified": 0
+}

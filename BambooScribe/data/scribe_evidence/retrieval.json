@@ -1,0 +1,92 @@
+[
+  {
+    "document": "xiao.pdf",
+    "sha256": "f2074e270cce080e0ad66701776a35658ed17ef33ece17efa186d537b6cb4bf5",
+    "pages": 36,
+    "hits": 65
+  },
+  {
+    "document": "tokyo.pdf",
+    "sha256": "b4429ce6e73e30603d3a329fd843b8feb1689c630c6b8e537966df9d9fe2d99e",
+    "pages": 116,
+    "hits": 21
+  },
+  {
+    "document": "qinghua.htm",
+    "sha256": "6c5f0e730d7bece09efd00657d8fdc95e0bfcd2860e35f5d95725bfa58f974d5",
+    "pages": 1,
+    "hits": 2
+  },
+  {
+    "document": "huang.htm",
+    "sha256": "d21250cef518c9c6bdcb83756b8fbd01709644644e1546778648fc6567ef9f68",
+    "pages": 1,
+    "hits": 6
+  },
+  {
+    "document": "guo.pdf",
+    "sha256": "13eefe6de39a4228c47964bf5c3754915ee7a1e472c1ece1e4a7c332720908ae",
+    "pages": 33,
+    "hits": 24
+  },
+  {
+    "document": "nopss.htm",
+    "sha256": "704c4aa91ee3ef61f18f6c5deff00f507fcc5658a4ee8a36f53b081806c7e3f2",
+    "pages": 1,
+    "hits": 25
+  },
+  {
+    "document": "shi.html",
+    "sha256": "78c0f126fc0cb4fb1e2dd36f2c5ed0aa6294ade642475e00357e3be1b5ec1e7b",
+    "pages": 1,
+    "hits": 90
+  },
+  {
+    "document": "zi.html",
+    "sha256": "2bd5af59db7ddfeaee1c4947c9718235a04a2ca588151d0d5292d0d1be20a0e7",
+    "pages": 1,
+    "hits": 9
+  },
+  {
+    "document": "songshu.html",
+    "sha256": "0249c551d25b8e0e11a667e2a26341bc4ea8564d01dd4e0ff2ac393d4804985c",
+    "pages": 1,
+    "hits": 4
+  },
+  {
+    "document": "kim.html",
+    "sha256": "2f17ce4ecd4f2d4df18c8d7f99710f9b083eb4f7ae5cad8511ef70d032cc786f",
+    "pages": 1,
+    "hits": 10
+  },
+  {
+    "document": "jia.pdf",
+    "sha256": "7a0631e116b2721e1e3b8fc1ff13be781dfccc9bf32c2fae0f20095fa3acaf61",
+    "pages": 19,
+    "hits": 47
+  },
+  {
+    "document": "su.pdf",
+    "sha256": "54d0d61814e46c33d8dba54af06b34aa26e2a3fa864cc787ab05eed6d9708112",
+    "pages": 14,
+    "hits": 12
+  },
+  {
+    "document": "cheng.pdf",
+    "sha256": "a0f6e6d5e5928e26a2e38fb3919033dca21bf5d61b5ca03e4e65c3e569097206",
+    "pages": 5,
+    "hits": 3
+  },
+  {
+    "document": "another.pdf",
+    "sha256": "c461d3c5ecd8315919edda7308093663e47ad4ca120c60b9f61810b8235e9d9a",
+    "pages": 5,
+    "hits": 2
+  },
+  {
+    "document": "shen.pdf",
+    "sha256": "a098ad13e32c569ca3b5075630eac60670f111a25dffa6e87b5ad47cefde0b4b",
+    "pages": 4,
+    "hits": 1
+  }
+]

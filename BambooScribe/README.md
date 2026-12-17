@@ -1,5 +1,15 @@
 # BambooScribe · 清华简单字书手验证
 
+## 研究归档 · 2026-12-17
+
+[研究总览](reports/research_overview/README.md) · [文献挖掘与逐简标注](docs/scribe_evidence_agent.md) · [三套数据重训](reports/weak_retrain/README.md) · [消融实验](reports/research_overview/l2_ablation/README.md) · [数据、代码与权重下载](reports/research_overview/ARCHIVE.md)
+
+在 15,000 张字图上，原融合模型按简划分时准确率为 **94.22%**，测试中的候选书手组均在训练中出现过。改为整组留出后，定稿模型在至少一端所属组未见时准确率为 **77.08%**，在跨篇且两端组均未见的 641 对上平衡准确率为 **63.04%**。这些指标衡量模型与候选分组的一致性。对比 Wang 和 MDR-Net K=1 时，三种模型统一采用[随机种子 42 的三轮留组结果](reports/research_overview/comparison_seed42.csv)。
+
+[答辩 PPTX](reports/基于度量学习的清华简书手鉴别_答辩.pptx) · [讲人话版 PPTX](reports/基于度量学习的清华简书手鉴别_答辩_讲人话版.pptx) · [讲稿与案例](reports/research_overview/story/defense.md)
+
+## 项目简介
+
 输入两张单字裁图，模型预测它们是否归属同一书手。
 
 ## 最新实验与模型下载

@@ -1,0 +1,10 @@
+﻿dataset,subset,images,slips,articles,groups
+mined,train,646,173,17,4
+mined,val,125,36,13,3
+mined,test,143,41,13,3
+propagated,train,4669,173,17,4
+propagated,val,974,36,13,3
+propagated,test,1106,41,13,3
+merged,train,6717,281,31,12
+merged,val,1452,61,25,11
+merged,test,1631,68,26,13
